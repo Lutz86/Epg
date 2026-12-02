@@ -14,7 +14,7 @@ http://213.163.13.122:1559/udp/239.1.10.143:2000
 #EXTINF:0 type="stream" channelId="-1" name="Roofman – A besurranó" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Oxygen%20music.png" size="Big", Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Canal+ Action" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big", Canal+ Action
-http://193.33.39.108:9016/play/a02n
+http://goldsystems.online:8080/live/RestreamRoyal/c7Zwp8VSQt1zd5vv/7000d23e-8688-4dae-8232-8ee63ff42061.m3u
 #EXTINF:0 type="stream" channelId="-1" name="Cinemaster" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big", Cinemaster
 http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
 #EXTINF:0 type="stream" channelId="1330" name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big", HBO HD
