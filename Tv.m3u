@@ -18,7 +18,7 @@ http://goldsystems.online:8080/live/RestreamRoyal/c7Zwp8VSQt1zd5vv/7000d23e-8688
 #EXTINF:0 type="stream" channelId="-1" name="Cinemaster" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big", Cinemaster
 http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
 #EXTINF:0 type="stream" channelId="1330" name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big", HBO HD
-http://141.94.193.53:80/HBO_HD/index.m3u8
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=3236&extension=ts
 #EXTINF:0 type="stream" channelId="935" name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big", HBO 2
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=3235&extension=ts
 #EXTINF:0 type="stream" channelId="3184" name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big", HBO 3
