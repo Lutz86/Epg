@@ -42,7 +42,7 @@ http://213.163.13.122:1559/udp/239.1.10.125:2000
 #EXTINF:0 type="stream" channelId="4718" name="Super TV2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Supertv2.png" size="Big", Super TV2
 http://213.163.13.122:1559/udp/239.1.10.113:2000
 #EXTINF:0 type="stream" channelId="1783" name="Prime" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Prime.png" size="Big", Prime
-http://213.163.13.122:1559/udp/239.1.10.63:2000
+http://141.94.193.53:80/PRIME_HD/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="RTL Kettő" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL2.png" size="Big", RTL Kettő
 http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="RTL Három" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL3.png" size="Big", RTL Három
