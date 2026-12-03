@@ -72,7 +72,7 @@ http://84.17.50.115:81/live/mozi_plusz/index.m3u8
 #EXTINF:0 type="stream" channelId="4732" name="Moziverzum" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Moziverzum.png" size="Big", Moziverzum
 http://84.17.50.115:81/live/moziverzum/index.m3u8
 #EXTINF:0 type="stream" channelId="4727" name="Film Mánia" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Film%20mania.png" size="Big", Film Mánia
-http://141.94.193.53:80/Film_Mania_HD/index.m3u8
+http://4kpro2.com:80/live/WSET2024/SADF5566/337406.ts
 #EXTINF:0 type="stream" channelId="4488" name="Film Café" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Filmcafe.png", Film Café
 http://84.17.50.115:81/live/film_cafe/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Mozi Klub" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Moziklub.png" size="Big", Mozi Klub
