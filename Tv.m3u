@@ -38,7 +38,7 @@ http://88.212.7.14/live/viasat3/index.m3u8
 #EXTINF:0 type="stream" channelId="4709" name="Viasat 6" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat6.png" size="Big", Viasat 6
 http://84.17.50.115:81/live/viasat6/index.m3u8
 #EXTINF:0 type="stream" channelId="3949" name="Cool TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cool.png" size="Big", Cool TV
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:90:50:70&stream=74276&extension=ts&play_token=Qsj4IAGf90
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=3238&extension=ts
 #EXTINF:0 type="stream" channelId="4718" name="Super TV2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Supertv2.png" size="Big", Super TV2
 http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTINF:0 type="stream" channelId="1783" name="Prime" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Prime.png" size="Big", Prime
