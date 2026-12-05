@@ -20,7 +20,7 @@ http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
 #EXTINF:0 type="stream" channelId="1330" name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big", HBO HD
 http://newserv3.torba.fun/4bavqMBhtr/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 type="stream" channelId="935" name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big", HBO 2
-http://newserv3.torba.fun/a88omVq3Dt/mpegts?token=nOEt4if0zymSWFPa
+http://newserv3.torba.fun/RmvTNHLsxT/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 type="stream" channelId="3184" name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big", HBO 3
 http://newserv3.torba.fun/UDBQ31PaMI/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 type="stream" channelId="2888" name="Cinemax HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax.png" size="Big", Cinemax HD
