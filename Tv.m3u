@@ -22,7 +22,7 @@ http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=3236&extensi
 #EXTINF:0 type="stream" channelId="935" name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big", HBO 2
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=3235&extension=ts
 #EXTINF:0 type="stream" channelId="3184" name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big", HBO 3
-http://newserv3.torba.fun/UDBQ31PaMI/mpegts?token=nOEt4if0zymSWFPa
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=3234&extension=ts
 #EXTINF:0 type="stream" channelId="2888" name="Cinemax HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax.png" size="Big", Cinemax HD
 http://213.163.13.122:1559/udp/239.1.10.40:2000
 #EXTINF:0 type="stream" channelId="1547" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax2.png" size="Big", *Cinemax2*
