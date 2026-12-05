@@ -32,7 +32,7 @@ http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="TV2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/TV2.png" size="Big", TV2
 http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Viasat 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat2.png" size="Big", Viasat 2
-http://mmttss.com:8080/47963def765a9249/KingaVarga/60955
+http://newserv3.torba.fun/qaivms94AE/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 type="stream" channelId="4705" name="Viasat 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat3v2.png" size="Big", Viasat 3
 http://88.212.7.14/live/viasat3/index.m3u8
 #EXTINF:0 type="stream" channelId="4709" name="Viasat 6" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat6.png" size="Big", Viasat 6
