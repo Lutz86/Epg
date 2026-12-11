@@ -113367,6 +113367,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="TV2.hu">
     <title lang="hu">TV2 Híradó</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-hirado-tv2.jpg" />
     <desc lang="hu">A TV2 Híradó kiemelt hangsúlyt fektet arra, hogy a nézők nap mint nap megfelelően tájékozódhassanak a hazai közélet és a nagyvilág történéseiről - gyorsan, érthetően, modern formában.</desc>
   </programme>
   <programme start="20261211113000 +0000" stop="20261211123000 +0000" channel="TV2.hu">
@@ -113443,6 +113444,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261211170000 +0000" stop="20261211174500 +0000" channel="TV2.hu">
     <title lang="hu">TV2 Híradó</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-hirado-tv2.jpg" />
     <desc lang="hu">A TV2 Híradó kiemelt hangsúlyt fektet arra, hogy a nézők nap mint nap megfelelően tájékozódhassanak a hazai közélet és a nagyvilág történéseiről - gyorsan, érthetően, modern formában.</desc>
   </programme>
   <programme start="20261211174500 +0000" stop="20261211190000 +0000" channel="TV2.hu">
@@ -113873,6 +113875,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261212170000 +0000" stop="20261212175500 +0000" channel="TV2.hu">
     <title lang="hu">TV2 Híradó</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-hirado-tv2.jpg" />
     <desc lang="hu">A TV2 Híradó kiemelt hangsúlyt fektet arra, hogy a nézők nap mint nap megfelelően tájékozódhassanak a hazai közélet és a nagyvilág történéseiről - gyorsan, érthetően, modern formában.</desc>
   </programme>
   <programme start="20261212175500 +0000" stop="20261212183000 +0000" channel="TV2.hu">
