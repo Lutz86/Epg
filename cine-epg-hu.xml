@@ -660,7 +660,7 @@
   </programme>
   <programme start="20261210180231 +0100" stop="20261210201840 +0100" channel="besthits">
     <title lang="hu">SZTÁRBAN SZTÁR, VIII/9.</title>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/404/1010083.jpg" />
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-sztarban-sztar.jpg" />
     <desc lang="hu">A TV2 sztár-utánzó show-ja: hazai előadók világhírű énekesek bőrébe bújnak, és élőben adják elő dalaikat. Nyolcadik évad, 9. rész.</desc>
   </programme>
   <programme start="20261210181412 +0100" stop="20261210182020 +0100" channel="cinemaster">
