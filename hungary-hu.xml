@@ -3458,7 +3458,7 @@
   </programme>
   <programme start="20261212101000 +0000" stop="20261212123500 +0000" channel="AMC.hu">
     <title lang="hu">Piedone Hongkongban</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-piedone-hongkongban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/pQuv3NrVxFFAtkVrcoHtNM8qHSt.jpg" />
     <desc lang="hu">A Nápoly városában dolgozó Rizzo felügyelőt kábítószer-kereskedéssel vádolják. Annak érdekében, hogy tisztára mossa nevét, meg kell találnia azt az embert, aki maffia-köreiből épült be a rendőrség hálózatába.
 Év: 1975 | Korhatár: 12 | Szereplők: Bud Spencer, Al Lettieri, Enzo Cannavale</desc>
     <credits>
@@ -3473,7 +3473,7 @@
   </programme>
   <programme start="20261212123500 +0000" stop="20261212143500 +0000" channel="AMC.hu">
     <title lang="hu">A titkok könyvtára - A Szent Lándzsa küldetés</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-titkok-konyvtara-a-szent-landzsa-kuldetes.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/cJZu1gtoiSxTVKnlsoREjwpWURn.jpg" />
     <desc lang="hu">Nem gyakran fordul elő, hogy a világ megmentése könyvtárosok kezébe kerüljön, de most pontosan ez történik Flynn Carsennel.
 Év: 2004 | Szereplők: Noah Wyle, Kyle MacLachlan, Sonya Walger, Jane Curtin, Olympia Dukakis</desc>
     <credits>
@@ -3671,7 +3671,7 @@
   <programme start="20261211050000 +0000" stop="20261211055000 +0000" channel="AnimalPlanet.hu">
     <title lang="hu">Ausztrál állatkert - Steve Irwin öröksége</title>
     <episode-num system="xmltv_ns">3.3.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ausztral-allatkert-steve-irwin-oroksege.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/9GilRQl4TU6qXcmSpi3yLG1ZLvi.jpg" />
     <desc lang="hu">Puggle-áradat Chandlernek egy koalavészhelyzetet kell kezelnie, Terri pedig az érkező puggle kutyák gondozásában nyújt segítséget. Egy Billy nevű teknősbéka kritikus műtéten esik át.</desc>
   </programme>
   <programme start="20261211055000 +0000" stop="20261211064000 +0000" channel="AnimalPlanet.hu">
@@ -3805,7 +3805,7 @@
   <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="AnimalPlanet.hu">
     <title lang="hu">Ausztrál állatkert - Steve Irwin öröksége</title>
     <episode-num system="xmltv_ns">3.3.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ausztral-allatkert-steve-irwin-oroksege.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/9GilRQl4TU6qXcmSpi3yLG1ZLvi.jpg" />
     <desc lang="hu">Puggle-áradat Chandlernek egy koalavészhelyzetet kell kezelnie, Terri pedig az érkező puggle kutyák gondozásában nyújt segítséget. Egy Billy nevű teknősbéka kritikus műtéten esik át.</desc>
   </programme>
   <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="AnimalPlanet.hu">
@@ -3893,7 +3893,7 @@
   <programme start="20261211230000 +0000" stop="20261211234500 +0000" channel="AnimalPlanet.hu">
     <title lang="hu">Dave Salmoni: gyilkos szigetek</title>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-dave-salmoni-gyilkos-szigetek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/lpMKOze2D8ksNopIlY1KsGuJrnH.jpg" />
     <desc lang="hu">A cápák szigete A ragadozókra szakosodott Dave Salmoni biológus ellátogat egy óceániai szigetre, amelynek környékén szokatlanul sok cápa él. Vajon megtalálja ennek az okát?</desc>
   </programme>
   <programme start="20261211234500 +0000" stop="20261212003000 +0000" channel="AnimalPlanet.hu">
@@ -4079,13 +4079,13 @@
   <programme start="20261212111000 +0000" stop="20261212120500 +0000" channel="AnimalPlanet.hu">
     <title lang="hu">Ausztrál állatkert - Steve Irwin öröksége</title>
     <episode-num system="xmltv_ns">2.0.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ausztral-allatkert-steve-irwin-oroksege.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/9GilRQl4TU6qXcmSpi3yLG1ZLvi.jpg" />
     <desc lang="hu">1. rész Az Irwin család - Terry, Bindi és Robert - folytatja az állatvédő Steve Irwin örökségét, és tovább dolgoznak az Australia Zoo állatkert fejlesztésén.</desc>
   </programme>
   <programme start="20261212120500 +0000" stop="20261212130000 +0000" channel="AnimalPlanet.hu">
     <title lang="hu">Ausztrál állatkert - Steve Irwin öröksége</title>
     <episode-num system="xmltv_ns">2.1.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ausztral-allatkert-steve-irwin-oroksege.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/9GilRQl4TU6qXcmSpi3yLG1ZLvi.jpg" />
     <desc lang="hu">Hármas tigrisikrek Bindi és a család meglepetést tervez Terrinek a Crocoseumban. Robert mindent elkövet, hogy segítsen az állatkert három imádnivaló új tigriskölyökének.</desc>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212140000 +0000" channel="AnimalPlanet.hu">
@@ -21083,7 +21083,7 @@
   </programme>
   <programme start="20261212023500 +0000" stop="20261212043500 +0000" channel="CanalPlusAction.hu">
     <title lang="hu">Steamboy: Gőzfiú</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-steamboy-gozfiu.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/o6WsW5QFh3YaDdAJkyVUweTpUtr.jpg" />
     <desc lang="hu">A fiatal Ray Steam nagy múltú feltalálócsalád sarja. Apja és nagyapja soha ki nem apadó erőforrást hozott létre, a gőzlabdát, amely felkelti a nagyhatalmak érdeklődését.
 Év: 2004 | Szereplők: Anne Suzuki, Manami Konishi, Katsuo Nakamura, Masane Tsukayama</desc>
     <credits>
@@ -25841,13 +25841,13 @@
   <programme start="20261211105000 +0000" stop="20261211110000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261211110000 +0000" stop="20261211112000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.13.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261211112000 +0000" stop="20261211113000 +0000" channel="CartoonNetwork.hu">
@@ -26221,13 +26221,13 @@
   <programme start="20261211161500 +0000" stop="20261211162500 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.14.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261211162500 +0000" stop="20261211164000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.19.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Autók csatája Finn és Jake egy gokarttal versenyeznek az elszánt Marcona ellen. Jake motorként egyre veszélyesebb sebességre pörög fel a győzelemért.</desc>
   </programme>
   <programme start="20261211164000 +0000" stop="20261211165000 +0000" channel="CartoonNetwork.hu">
@@ -26575,13 +26575,13 @@
   <programme start="20261211210000 +0000" stop="20261211211000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261211211000 +0000" stop="20261211212500 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.18.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">A prófécia Finn és Jake bedőlenek a próféciának, ami megjövendölte Ooo királyának és két hősnek az érkezését a Manók közösségébe.</desc>
   </programme>
   <programme start="20261211212500 +0000" stop="20261211213500 +0000" channel="CartoonNetwork.hu">
@@ -27701,25 +27701,25 @@
   <programme start="20261212102000 +0000" stop="20261212103000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212103000 +0000" stop="20261212105000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212105000 +0000" stop="20261212110000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212110000 +0000" stop="20261212112000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212112000 +0000" stop="20261212113000 +0000" channel="CartoonNetwork.hu">
@@ -28111,13 +28111,13 @@
   <programme start="20261212161000 +0000" stop="20261212162500 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212162500 +0000" stop="20261212164000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.13.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212164000 +0000" stop="20261212165000 +0000" channel="CartoonNetwork.hu">
@@ -28465,13 +28465,13 @@
   <programme start="20261212210000 +0000" stop="20261212211000 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.12.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212211000 +0000" stop="20261212212500 +0000" channel="CartoonNetwork.hu">
     <title lang="hu">Kalandra fel! Mellékküldetések</title>
     <episode-num system="xmltv_ns">0.14.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kalandra-fel-mellekkuldetesek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/xCYGeormpb78G4ZG5wOcESZLFss.jpg" />
     <desc lang="hu">Finnre, az ifjú hősre, és legjobb barátjára, Jake kutyára még több kaland vár Ooo földjén, ahol felhők közt buliznak, és elbánnak a gonoszokkal.</desc>
   </programme>
   <programme start="20261212212500 +0000" stop="20261212213500 +0000" channel="CartoonNetwork.hu">
@@ -28832,7 +28832,7 @@
   </programme>
   <programme start="20261211024000 +0000" stop="20261211050000 +0000" channel="Cinemax.hu">
     <title lang="hu">Kilenc királynő</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kilenc-kiralyno.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/boCFMkfoGWKQuDEXKCTuS3G0nFu.jpg" />
     <desc lang="hu">Rendőrnek adva ki magát megmenti a letartóztatástól az ügyeskezű, de tapasztalatlan Juant (Gastón Pauls) és összefogást ajánl neki.
 Év: 2000 | Szereplők: Ricardo Darín, Gastón Pauls, Leticia Brédice</desc>
     <credits>
@@ -28844,7 +28844,7 @@
   </programme>
   <programme start="20261211050000 +0000" stop="20261211065500 +0000" channel="Cinemax.hu">
     <title lang="hu">A holttest</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-holttest.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/du9zczcShf4WIuljDR0Aib7AYtX.jpg" />
     <desc lang="hu">Bruno, az ambiciózus fiatal orvos gazdag, kontrollmániás felesége meghal, ami kapóra jön Brunónak és szeretőjének. Ám a feleség holtteste rejtélyes módon eltűnik a hullaházból, és Brunót gyanúsítják meg.
 Év: 2012 | Szereplők: José Coronado, Hugo Silva, Belén Rueda, Aura Garrido, Cristina Plazas</desc>
     <credits>
@@ -29089,7 +29089,7 @@
   </programme>
   <programme start="20261212121500 +0000" stop="20261212134500 +0000" channel="Cinemax.hu">
     <title lang="hu">A csontváz ikrek</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-csontvaz-ikrek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/lDygTdg1KlrVJVzqsFL515uGzSe.jpg" />
     <desc lang="hu">Maggie és Milo ikrek, ám elidegenedtek egymástól, és külön életet élnek. Mielőtt a testvéri kötelék végleg szétfoszlana, egy váratlan találkozás arra készteti őket, hogy felülvizsgálják az életüket.
 Év: 2014 | Szereplők: Bill Hader, Kristen Wiig, Luke Wilson, Ty Burrell, Boyd Holbrook</desc>
     <credits>
@@ -29151,7 +29151,7 @@
   </programme>
   <programme start="20261212190000 +0000" stop="20261212214000 +0000" channel="Cinemax.hu">
     <title lang="hu">München (Feliratos változat)</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-munchen-feliratos-valtozat.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/zrYC0SSHhzqxZDcrL1Qt85Bpxud.jpg" />
     <desc lang="hu">1972-ben Münchenben rendezték az olimpiai játékokat.
 Év: 2005 | Szereplők: Eric Bana, Daniel Craig, Ciarán Hinds, Mathieu Kassovitz, Hanns Zischler</desc>
     <credits>
@@ -29368,7 +29368,7 @@
   </programme>
   <programme start="20261212021500 +0000" stop="20261212024000 +0000" channel="Cinemax2.hu">
     <title lang="hu">Szerelem első hallásra</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-szerelem-elso-hallasra.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/vCMGlarDrcmhclBmnYoH7JUCDuA.jpg" />
     <desc lang="hu">Egy magányos fagottművész aprólékos rutin szerint éli életét. Minden nap megszólaltat egyetlen hangot a zenekarban, majd elhagyja a színpadot.
 Év: 2023 | Szereplők: Haley Lu Richardson, Ben Hardy, Jameela Jamil, Rob Delaney, Sally Phillips</desc>
     <credits>
@@ -29458,7 +29458,7 @@
   </programme>
   <programme start="20261212104000 +0000" stop="20261212124500 +0000" channel="Cinemax2.hu">
     <title lang="hu">Engedetlenek</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-engedetlenek.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/skPT4ffWhlmmDOMNEdxOiP6Emfz.jpg" />
     <desc lang="hu">Öt, a húszas éveiben járó nő igyekszik boldogulni szülővárosában a nehézségek és korlátozott lehetőségek közepette.
 Év: 2017 | Szereplők: Rachel Weisz, Rachel McAdams, Alessandro Nivola</desc>
     <credits>
@@ -29539,7 +29539,7 @@
   </programme>
   <programme start="20261212210500 +0000" stop="20261212230500 +0000" channel="Cinemax2.hu">
     <title lang="hu">Az első tehén</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-az-elso-tehen.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yS41crZ1i0fFxCQbuL7I1Y1VBwm.jpg" />
     <desc lang="hu">Egy szakács utazásai során hozzácsapódik egy oregoni prémvadász csapathoz, bár egyetlen emberrel találja csak meg a hangot: egy kínai bevándorlóval, aki szintén a szerencséjét üldözi, ám egy súlyos titkot rejteget.
 Év: 2019 | Szereplők: John Magaro, Orion Lee, Toby Jones, Ewen Bremner, Scott Shepherd</desc>
     <credits>
@@ -47040,7 +47040,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261210004500 +0000" stop="20261210023000 +0000" channel="FilmboxExtra.hu">
     <title lang="hu">Szív/rablók</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-sziv-rablok.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/istvnlt7TwjQ5qj5fVjMqKN7oO4.jpg" />
     <desc lang="hu">Henry (Keanu Reeves) egyhangú napjai egycsapásra megváltoznak, amikor összekeverik egy rablóval. Nyomban rásóznak három évet, amelyet a nagy bankrabló Max (James Caan) társaságában kell letöltenie. Henry szabadulása után úgy dönt, most már csak azért is megcsinálja azt a bankos balhét, amiért ártatlanul leültették. A bankkal szembeni és alagúttal összekötött színház társulatához csatlakozik, s itt megismerkedik Julie-val (Vera Farmiga). Ugyanakkor a frissiben szabadult Max-szel elkezdik kidolgozni a nagy tervet.
 Év: 2010 | Szereplők: Keanu Reeves, Vera Farmiga, James Caan</desc>
     <credits>
@@ -48150,7 +48150,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261211234000 +0000" stop="20261212012000 +0000" channel="FilmboxFamily.hu">
     <title lang="hu">Sam</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-sam.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhi43UFo5DjksahZ8N5TUYDavPj.jpg" />
     <desc lang="hu">A film a fiatal, jóképű New York-i playboy, Sam Wellman (igazi férfi és hivatásos nőgyűlölő) útját, valamint a legjobb (és egyetlen) barátjával, Doc-kal való kapcsolatát mutatja be. Egy furcsa, részeg éjszakán Sam betéved egy régiségboltba, ahol az idős tulajdonos teával kínálja, és bölcs tanácsot ad arról, hogy hogyan kell megbecsülni a női nemet. Másnap reggel Sam arra ébred, hogy nővé változott.
 Év: 2015 | Szereplők: Brock Harris, Natalie Knepp, Sean Kleier, Morgan Fairchild, Stacy Keach</desc>
     <credits>
@@ -50124,7 +50124,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261210065500 +0000" stop="20261210084500 +0000" channel="FilmBoxStars.hu">
     <title lang="hu">Jobb idők</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-jobb-idok.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/soflrBT4emqjLgpo39wX3iY1Z0d.jpg" />
     <desc lang="hu">A frucsa öreg hölgy kénytelen egyedül megbírkózni életével miután országa, családja és az egész rendszer romokban hever. Megélhetését abból próbálja meg fedezni, hogy feldob egy háborús bűnöst. Egy baj van csak, nem biztos, hogy tényleg őt keresik.
 Év: 2017 | Korhatár: 12 | Szereplők: Gorica Popović, Milica Spasojevic, Slobodan Ćustić</desc>
     <credits>
@@ -50680,7 +50680,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261212200000 +0000" stop="20261212213000 +0000" channel="FilmBoxStars.hu">
     <title lang="hu">Az elveszett medál legendája</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-az-elveszett-medal-legendaja.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/f1udXkbj1yOBdNBm7suxsg1Ya0Q.jpg" />
     <desc lang="hu">Amikor egy régiségszakértő egy rég elveszett medál felkutatására vállalkozik, amely azt ígéri, hogy viselőjének elhozza az igaz szerelmet, konfliktusba kerül a város seriffjével, de közben vonzódik is hozzá.
 Év: 2024 | Szereplők: Natasha Burnett, Viv Leacock, Samantha Cole, Kevin O'Grady, Beverley Elliott</desc>
     <credits>
@@ -50708,7 +50708,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261212225500 +0000" stop="20261213002500 +0000" channel="FilmBoxStars.hu">
     <title lang="hu">Múlhatatlan szerelem</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-mulhatatlan-szerelem.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/da4DN2hkvy7QQC2MXv3TaPCQAHG.jpg" />
     <desc lang="hu">Kira Young, a sikeres regényíró, visszatér szülővárosába, hogy elkerülje a negatív sajtóvisszhangot, miután Tysont, a hűtlen vőlegényét, gyilkossággal vádolják. Egyéjszakás kaland formájában újra lángra lobbantja a szerelmét középiskolai szerelmével, Weston Wade-del. Nem sokkal később Weston beteges megszállottságot kezd érezni Kira iránt.
 Év: 2022 | Korhatár: 16 | Szereplők: Yan-Kay Crystal Lowe, Lou Ferrigno Jr., Rich Paul, Whitney Able, Preston Sadleir</desc>
     <credits>
@@ -57449,7 +57449,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212220000 +0000" stop="20261212225500 +0000" channel="HBO2.hu">
     <title lang="hu">Az aranykor</title>
     <episode-num system="xmltv_ns">3.5.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-az-aranykor.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/6GC8CHTEBRaplJk1OOVvUHLnCIk.jpg" />
     <desc lang="hu">Az elnöki vacsorát követően Agnes kiélvezi a Bertha felett aratott győzelmét, Enid pedig a következő szalonestjét tervezgeti.</desc>
   </programme>
   <programme start="20261212225500 +0000" stop="20261212234000 +0000" channel="HBO2.hu">
@@ -59609,13 +59609,13 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211075000 +0000" stop="20261211082000 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">15.16.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261211082000 +0000" stop="20261211084500 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">15.17.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261211084500 +0000" stop="20261211094000 +0000" channel="History.hu">
@@ -59750,13 +59750,13 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211171000 +0000" stop="20261211174000 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">15.18.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Határőrök: Ausztrália frontvonalán Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261211174000 +0000" stop="20261211180500 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">15.19.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Határőrök: Ausztrália frontvonalán Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261211180500 +0000" stop="20261211190500 +0000" channel="History.hu">
@@ -60030,13 +60030,13 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212075000 +0000" stop="20261212082000 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">15.18.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Határőrök: Ausztrália frontvonalán Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261212082000 +0000" stop="20261212084500 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">15.19.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Határőrök: Ausztrália frontvonalán Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261212084500 +0000" stop="20261212094000 +0000" channel="History.hu">
@@ -60162,13 +60162,13 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212171000 +0000" stop="20261212174000 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">16.0.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261212174000 +0000" stop="20261212180500 +0000" channel="History.hu">
     <title lang="hu">Határőrök: Ausztrália frontvonalán</title>
     <episode-num system="xmltv_ns">16.1.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hatarorok-ausztralia-frontvonalan.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yhjVWHAMomAdASS2wseACaRXiI8.jpg" />
     <desc lang="hu">Lépjen be a kulisszák mögé az ausztrál bevándorlási, vám- és karanténügyi hivatalok szorgos munkatársaival, akik az ország törvényeinek betartatásán dolgoznak.</desc>
   </programme>
   <programme start="20261212180500 +0000" stop="20261212190500 +0000" channel="History.hu">
@@ -64907,7 +64907,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211035000 +0000" stop="20261211043500 +0000" channel="JockyTV.hu">
     <title lang="hu">Robbie, a fóka</title>
     <episode-num system="xmltv_ns">5.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-robbie-a-foka.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/pFa6m9F9SBNCq3YN1LeWSWR2H66.jpg" />
     <desc lang="hu">Rágalmazás A fókatelepre egyre kevesebb látogató érkezik. Csapatostul mondják le az időpontokat. Kiderül, hogy csúnya hírek terjednek: járványról, kutatási eredmények meghamisításáról, állatkínzásról beszélnek.
 Év: 2001 | Korhatár: 12 | Szereplők: Marion Kracht, Karsten Speck, Karina Kraushaar, Laura Lehnhardt, Inka Victoria Groetschel</desc>
     <credits>
@@ -68719,7 +68719,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261210232500 +0000" stop="20261210233500 +0000" channel="M1.hu">
     <title lang="hu">Magyar népmesék I.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-magyar-nepmesek-i.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/dv86xAnEBHLpsH09XNo9WQnj5dc.jpg" />
     <desc lang="hu">A kicsi dió Mese arról, hogyan mondott le a szegény ember meg nem született gyermekéről az ördögnek, azért hogy családjának jólétet biztosítson.</desc>
   </programme>
   <programme start="20261210233500 +0000" stop="20261210234000 +0000" channel="M1.hu">
@@ -68890,7 +68890,7 @@ Szereplők: Mária Borbás</desc>
   </programme>
   <programme start="20261211114000 +0000" stop="20261211114500 +0000" channel="M1.hu">
     <title lang="hu">Magyar népmesék I.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-magyar-nepmesek-i.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/dv86xAnEBHLpsH09XNo9WQnj5dc.jpg" />
     <desc lang="hu">Zöld Péter Zöld Pétert és húgát mostohájuk elkergette a háztól. Vándorlásuk során több állattal találkoztak, akik segítséget kértek tőlük.</desc>
   </programme>
   <programme start="20261211114500 +0000" stop="20261211115000 +0000" channel="M1.hu">
@@ -69004,7 +69004,7 @@ Szereplők: Mária Borbás</desc>
   </programme>
   <programme start="20261211233000 +0000" stop="20261211234000 +0000" channel="M1.hu">
     <title lang="hu">Magyar népmesék I.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-magyar-nepmesek-i.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/dv86xAnEBHLpsH09XNo9WQnj5dc.jpg" />
     <desc lang="hu">Zöld Péter Zöld Pétert és húgát mostohájuk elkergette a háztól. Vándorlásuk során több állattal találkoztak, akik segítséget kértek tőlük.</desc>
   </programme>
   <programme start="20261211234000 +0000" stop="20261211234500 +0000" channel="M1.hu">
@@ -69133,7 +69133,7 @@ Szereplők: Mária Borbás</desc>
   </programme>
   <programme start="20261212114000 +0000" stop="20261212115000 +0000" channel="M1.hu">
     <title lang="hu">Magyar népmesék I.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-magyar-nepmesek-i.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/dv86xAnEBHLpsH09XNo9WQnj5dc.jpg" />
     <desc lang="hu">Méhek a vonaton A méhész a gazdaság számára vásárolt néhány méhet, majd vonatra rakta a kaptárokat és így indult haza. A méhek nagyon megszerették útközben.</desc>
   </programme>
   <programme start="20261212115000 +0000" stop="20261212115500 +0000" channel="M1.hu">
@@ -69241,13 +69241,13 @@ Szereplők: Mária Borbás</desc>
   <programme start="20261210050500 +0000" stop="20261210052000 +0000" channel="M2.hu">
     <title lang="hu">Apollo és a csodabogarak</title>
     <sub-title lang="hu">A kaptár szelleme</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-apollo-es-a-csodabogarak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y5iyBRduUYz7s12ziP3T7TD6Xdd.jpg" />
     <desc lang="hu">Larry nyaralni, megy, így a helyét addig is Aggófű veszi át. Hamarosan viszont szellemet lát a kaptárban. Margaréta és Apollo nem hisznek neki, így együtt kinyomozzák, hogy mi áll a dolgok hátterében.</desc>
   </programme>
   <programme start="20261210052000 +0000" stop="20261210053000 +0000" channel="M2.hu">
     <title lang="hu">Apollo és a csodabogarak</title>
     <sub-title lang="hu">Utánozhatatlan</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-apollo-es-a-csodabogarak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y5iyBRduUYz7s12ziP3T7TD6Xdd.jpg" />
     <desc lang="hu">Betty éppen lekvárt főz, amikor Larry megzavarja. A kis bogárka elmondja neki, hogy már évek óta nem finom, amit készít. Betty bevallja, hogy elhagyta a régi receptet, ezért nem sikerül neki. Úgy tűnik viszont valaki megtalálta, mert a kártevők dzsemje nagyon ízletes.\n.</desc>
   </programme>
   <programme start="20261210053000 +0000" stop="20261210053500 +0000" channel="M2.hu">
@@ -69420,19 +69420,19 @@ Szereplők: Mária Borbás</desc>
   <programme start="20261210085000 +0000" stop="20261210085500 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">Fakuckó</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">Apu készített a cicáknak egy madárodút, amit a madaraknak raknak ki. A gyerekeknek nagyon megtetszik, így Apu nekik is szeretne egyet csinálni. Ez viszont nem olyan könnyű, mint azt elsőre gondolták.</desc>
   </programme>
   <programme start="20261210085500 +0000" stop="20261210090000 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">A művészeti galéria</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">A cicák elmennek a művészeti galériába, hogy a kávézójában finom fánkot egyenek. Amíg elérnek a kávézóba, végignézik a tárlatot is, és kedvet kapnak a festészethez.</desc>
   </programme>
   <programme start="20261210090000 +0000" stop="20261210090500 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">Betakarítás</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">A cicák vidékre mennek a nagyihoz, aki megmutatja a kertjét. Süti, Puding és Cuki segítenek neki, és rájönnek, hogy mennyi tennivaló van a növényekkel. Nagyi szerint pedig a szüretelő játék a legjobb játék...</desc>
   </programme>
   <programme start="20261210090500 +0000" stop="20261210091500 +0000" channel="M2.hu">
@@ -70075,13 +70075,13 @@ Szereplők: Mária Borbás</desc>
   <programme start="20261211050500 +0000" stop="20261211052000 +0000" channel="M2.hu">
     <title lang="hu">Apollo és a csodabogarak</title>
     <sub-title lang="hu">A kalandor</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-apollo-es-a-csodabogarak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y5iyBRduUYz7s12ziP3T7TD6Xdd.jpg" />
     <desc lang="hu">Inkognitó mindig csak más kalandjait hallgatja, mivel ő nem élt át egye sem. Pedig nagyon szeretné, ha neki is lenne miről mesélnie, így Apollót kéri meg, hogy vigye magával egy jó kis kalandra. Az út során azonban Inkognitó butaságot csinál, amivel veszélybe sodorja a többieket.</desc>
   </programme>
   <programme start="20261211052000 +0000" stop="20261211053000 +0000" channel="M2.hu">
     <title lang="hu">Apollo és a csodabogarak</title>
     <sub-title lang="hu">Wendy átváltozása</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-apollo-es-a-csodabogarak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y5iyBRduUYz7s12ziP3T7TD6Xdd.jpg" />
     <desc lang="hu">Az amabilisz nektártól mindenki kedves lesz, ha megissza. A bogárkáknak kicsit elegük van Wendy utálatosságából, így nem csoda, ha megkóstoltatják vele. A darázslány átalakulása viszont mindenkit megdöbbent.</desc>
   </programme>
   <programme start="20261211053000 +0000" stop="20261211053500 +0000" channel="M2.hu">
@@ -70230,19 +70230,19 @@ Szereplők: Mária Borbás</desc>
   <programme start="20261211085000 +0000" stop="20261211085500 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">Anyu szülinapja</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">Ma van Anyu szülinapja, Apu pedig elszalad az irodába az ajándékért. Süti, Puding és Cuki addig is folyamatosan találgatják, hogy mit kaphat Anyu. Ők virágot szeretnének szedni, de ősz van.</desc>
   </programme>
   <programme start="20261211085500 +0000" stop="20261211090000 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">A telefon</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">A cicák barátja Apró kap egy telefont a szüleitől. Süti, Puding és Cuki is szeretne egyet, de Anya elmagyarázza, hogy miért nincs rá szükség.</desc>
   </programme>
   <programme start="20261211090000 +0000" stop="20261211090500 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">Havas lejtők és hódeszkák</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">Egész éjjel esett a hó, így nem lehet csúszdázni. A cicák úgy döntenek, szánkóznak helyette, de azzal felborulnak. Így maradnak a csúszdázásnál, de ehhez ki kell ásnia csúszdát a hó alól. Ami nagy feladat.</desc>
   </programme>
   <programme start="20261211090500 +0000" stop="20261211091500 +0000" channel="M2.hu">
@@ -70870,13 +70870,13 @@ Szereplők: Mária Borbás</desc>
   <programme start="20261212050500 +0000" stop="20261212052000 +0000" channel="M2.hu">
     <title lang="hu">Apollo és a csodabogarak</title>
     <sub-title lang="hu">Mickey professzor</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-apollo-es-a-csodabogarak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y5iyBRduUYz7s12ziP3T7TD6Xdd.jpg" />
     <desc lang="hu">Betty megkéri Apollót, hogy helyettesítse a kisméhek tanításánál. Apollo viszont nem tudja megtanítani, hogyan kell körözni a levegőben a virágok körül, hogy pollent gyűjtsenek. Szerencsére Mickey, a szúnyog éppen arra jár. A kisméhek pedig boldogan tanulnak az egyébként undok rovarral. \n.</desc>
   </programme>
   <programme start="20261212052000 +0000" stop="20261212053000 +0000" channel="M2.hu">
     <title lang="hu">Apollo és a csodabogarak</title>
     <sub-title lang="hu">Hélium álmatlan éjszakái</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-apollo-es-a-csodabogarak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y5iyBRduUYz7s12ziP3T7TD6Xdd.jpg" />
     <desc lang="hu">Kiderül, hogy Heliumnak is van gyenge oldala: nem tud elaludni az anyukájától kapott táskája nélküli. Kétségbeesetten keresi, Apollo és Larry segít neki. Ám mire rátalálnak, a lódarázs belátja, hogy jobb helyen van az új tulajdonosánál.</desc>
   </programme>
   <programme start="20261212053000 +0000" stop="20261212053500 +0000" channel="M2.hu">
@@ -71037,7 +71037,7 @@ Szereplők: Mária Borbás</desc>
   <programme start="20261212085000 +0000" stop="20261212085500 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">A főzőműsor</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">Anyu minden reggel zabkását készít, amit a cicák nagyon unnak. Szeretnének mást is enni, ezért otthon főzőshow-t tartanak és  különféle ételeket kreálnak. A siker azonban nem garantált, még akkor sem, ha csupa finomságot raknak bele.\n.</desc>
   </programme>
   <programme start="20261212085500 +0000" stop="20261212090000 +0000" channel="M2.hu">
@@ -71051,7 +71051,7 @@ Szereplők: Mária Borbás</desc>
   <programme start="20261212090000 +0000" stop="20261212090500 +0000" channel="M2.hu">
     <title lang="hu">Ici-pici cicák</title>
     <sub-title lang="hu">Apa-megőrző</sub-title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ici-pici-cicak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ELRa565KLGSjl17eT61WgDZyZ.jpg" />
     <desc lang="hu">Anya elmegy otthonról, így Apa helyettesíti őt. A cicák ennek nagyon örülnek, de úgy tűnik Anyát nem lehet pótolni. \n.</desc>
   </programme>
   <programme start="20261212090500 +0000" stop="20261212091500 +0000" channel="M2.hu">
@@ -76835,7 +76835,7 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="Minimax.hu">
     <title lang="hu">Barbie - A varázslatos pegazus kaland</title>
     <episode-num system="xmltv_ns">0.24.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-barbie-a-varazslatos-pegazus-kaland.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/s4Z7goYTYgGbZJxJCAXAnwszHxt.jpg" />
     <desc lang="hu">Dru felhasználja a drágaköveket a gonosz tervéhez, és elfogja a Zafír Tündérszarvast. Most már Mesmer összes varázserejére fája foga!
 Év: 2005 | Szereplők: Kelly Sheridan, Mark Hildreth</desc>
     <credits>
@@ -76961,7 +76961,7 @@ Szereplők: Tanja Tetzlaff</desc>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="Minimax.hu">
     <title lang="hu">LEGO Friends Heartlake: Musical</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-lego-friends-heartlake-musical.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/6PMMEU8eHSN0TlPG6koC8EEvavx.jpg" />
     <desc lang="hu">Miután új városba költöznek, Daisy a hálószobájában gondosan felépített LEGO Friends világába menekül a magány elől.</desc>
   </programme>
   <programme start="20261211130000 +0000" stop="20261211131000 +0000" channel="Minimax.hu">
@@ -79299,7 +79299,7 @@ Szereplők: Tanja Tetzlaff</desc>
   </programme>
   <programme start="20261211161500 +0000" stop="20261211180000 +0000" channel="MoziKlub.hu">
     <title lang="hu">Könyvek és szerelem 2. rész</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-konyvek-es-szerelem-2-resz.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/yaQ6wNAeHJaP2SBPn5XnEsQ9h4O.jpg" />
     <desc lang="hu">Molly Callens és Ryan Kelly az egyetem első évében szerettek egymásba, de szakítottak, amikor Molly zsarnokoskodó édesapja beleavatkozott a kapcsolatukba.
 Év: 2016 | Szereplők: Katie Findlay, Wyatt Nash</desc>
     <credits>
@@ -79314,7 +79314,7 @@ Szereplők: Tanja Tetzlaff</desc>
   </programme>
   <programme start="20261211200000 +0000" stop="20261211215500 +0000" channel="MoziKlub.hu">
     <title lang="hu">Sütök neked karácsonyt</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-sutok-neked-karacsonyt.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/kuHgVSTeSBKdBsVMJRh2gTnABoR.jpg" />
     <desc lang="hu">Egy lemondott esküvő és egy csődbe ment pékség alig néhány héttel karácsony előtt Felicity Olson-t teljesen ünnepi hangulat nélkül hagyják.
 Év: 2021 | Szereplők: Sarah Brooks, Herb Porter, Saige Chaseley, Aviva Sevilla, Khaki Pixley</desc>
     <credits>
@@ -79411,7 +79411,7 @@ Szereplők: Tanja Tetzlaff</desc>
   </programme>
   <programme start="20261212104000 +0000" stop="20261212122500 +0000" channel="MoziKlub.hu">
     <title lang="hu">Tökéletlen karácsony</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-tokeletlen-karacsony.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7HMS0gSySjsAOsq2O96o0EXeSEQ.jpg" />
     <desc lang="hu">A karácsony a Barandáknál szent. Különösen Vincent számára, aki boldog, hogy újra együtt láthatja az egész családját.
 Év: 2023 | Szereplők: Emmanuelle Devos, Franck Dubosc</desc>
     <credits>
@@ -96654,7 +96654,7 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261211000000 +0000" stop="20261211005500 +0000" channel="Prime.hu">
     <title lang="hu">911 L.A</title>
     <episode-num system="xmltv_ns">1.14.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-911-l-a.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/bsgqJkkKpts8EquMlunKMMUDp6m.jpg" />
     <desc lang="hu">Mentősök, rendőrök, tűzoltók és diszpécserek. Mindent megtesznek azokért a bajbajutottakért, akik a legfélelmetesebb, legmegrázóbb vagy éppen legszívfacsaróbb helyzetbe kerülnek.</desc>
   </programme>
   <programme start="20261211005500 +0000" stop="20261211014000 +0000" channel="Prime.hu">
@@ -96971,7 +96971,7 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="Prime.hu">
     <title lang="hu">911 L.A</title>
     <episode-num system="xmltv_ns">1.15.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-911-l-a.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/bsgqJkkKpts8EquMlunKMMUDp6m.jpg" />
     <desc lang="hu">Mentősök, rendőrök, tűzoltók és diszpécserek. Mindent megtesznek azokért a bajbajutottakért, akik a legfélelmetesebb, legmegrázóbb vagy éppen legszívfacsaróbb helyzetbe kerülnek.</desc>
   </programme>
   <programme start="20261211200000 +0000" stop="20261211210000 +0000" channel="Prime.hu">
@@ -97043,7 +97043,7 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261212000000 +0000" stop="20261212005500 +0000" channel="Prime.hu">
     <title lang="hu">911 L.A</title>
     <episode-num system="xmltv_ns">1.15.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-911-l-a.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/bsgqJkkKpts8EquMlunKMMUDp6m.jpg" />
     <desc lang="hu">Mentősök, rendőrök, tűzoltók és diszpécserek. Mindent megtesznek azokért a bajbajutottakért, akik a legfélelmetesebb, legmegrázóbb vagy éppen legszívfacsaróbb helyzetbe kerülnek.</desc>
   </programme>
   <programme start="20261212005500 +0000" stop="20261212014000 +0000" channel="Prime.hu">
@@ -97212,13 +97212,13 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261212102000 +0000" stop="20261212112000 +0000" channel="Prime.hu">
     <title lang="hu">911 L.A</title>
     <episode-num system="xmltv_ns">1.11.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-911-l-a.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/bsgqJkkKpts8EquMlunKMMUDp6m.jpg" />
     <desc lang="hu">Mentősök, rendőrök, tűzoltók és diszpécserek. Mindent megtesznek azokért a bajbajutottakért, akik a legfélelmetesebb, legmegrázóbb vagy éppen legszívfacsaróbb helyzetbe kerülnek.</desc>
   </programme>
   <programme start="20261212112000 +0000" stop="20261212122000 +0000" channel="Prime.hu">
     <title lang="hu">911 L.A</title>
     <episode-num system="xmltv_ns">1.12.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-911-l-a.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/bsgqJkkKpts8EquMlunKMMUDp6m.jpg" />
     <desc lang="hu">Mentősök, rendőrök, tűzoltók és diszpécserek. Mindent megtesznek azokért a bajbajutottakért, akik a legfélelmetesebb, legmegrázóbb vagy éppen legszívfacsaróbb helyzetbe kerülnek.</desc>
   </programme>
   <programme start="20261212122000 +0000" stop="20261212150000 +0000" channel="Prime.hu">
@@ -98905,13 +98905,13 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261211131000 +0000" stop="20261211142000 +0000" channel="RTLGold.hu">
     <title lang="hu">A gyanú árnyékában</title>
     <episode-num system="xmltv_ns">0.56.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-gyanu-arnyekaban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/5cFODTCMdJy9vDlJdWd8cu0uUvl.jpg" />
     <desc lang="hu">A férjem elrabolta a lányomat! A műsor hősei hétköznapi emberek. Köztünk élnek, szomszédaink, ismerőseink lehetnének. Békés életre, szerető családra, kiszámítható jövőre vágynak.</desc>
   </programme>
   <programme start="20261211142000 +0000" stop="20261211152000 +0000" channel="RTLGold.hu">
     <title lang="hu">A gyanú árnyékában</title>
     <episode-num system="xmltv_ns">0.57.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-gyanu-arnyekaban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/5cFODTCMdJy9vDlJdWd8cu0uUvl.jpg" />
     <desc lang="hu">A lányom kómába esett! A műsor hősei hétköznapi emberek. Köztünk élnek, szomszédaink, ismerőseink lehetnének. Békés életre, szerető családra, kiszámítható jövőre vágynak. Azt gondolják, hogy a jó embereket nem érheti baj.</desc>
   </programme>
   <programme start="20261211152000 +0000" stop="20261211162000 +0000" channel="RTLGold.hu">
@@ -99181,13 +99181,13 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261212131500 +0000" stop="20261212141500 +0000" channel="RTLGold.hu">
     <title lang="hu">A gyanú árnyékában</title>
     <episode-num system="xmltv_ns">0.58.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-gyanu-arnyekaban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/5cFODTCMdJy9vDlJdWd8cu0uUvl.jpg" />
     <desc lang="hu">A férjem nem árulja el a titkát A műsor hősei hétköznapi emberek. Köztünk élnek, szomszédaink, ismerőseink lehetnének. Békés életre, szerető családra, kiszámítható jövőre vágynak.</desc>
   </programme>
   <programme start="20261212141500 +0000" stop="20261212152000 +0000" channel="RTLGold.hu">
     <title lang="hu">A gyanú árnyékában</title>
     <episode-num system="xmltv_ns">0.59.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-gyanu-arnyekaban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/5cFODTCMdJy9vDlJdWd8cu0uUvl.jpg" />
     <desc lang="hu">Tini lányokat molesztál a párom? A műsor hősei hétköznapi emberek. Köztünk élnek, szomszédaink, ismerőseink lehetnének. Békés életre, szerető családra, kiszámítható jövőre vágynak.</desc>
   </programme>
   <programme start="20261212152000 +0000" stop="20261212161500 +0000" channel="RTLGold.hu">
@@ -105977,19 +105977,19 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261212065500 +0000" stop="20261212075500 +0000" channel="SorozatPlus.hu">
     <title lang="hu">A gyanú árnyékában</title>
     <episode-num system="xmltv_ns">0.127.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-gyanu-arnyekaban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/5cFODTCMdJy9vDlJdWd8cu0uUvl.jpg" />
     <desc lang="hu">Az anyám újra férjhez megy az apámhoz? A műsor hősei hétköznapi emberek. Köztünk élnek, szomszédaink, ismerőseink lehetnének. Békés életre, szerető családra, kiszámítható jövőre vágynak.</desc>
   </programme>
   <programme start="20261212075500 +0000" stop="20261212090000 +0000" channel="SorozatPlus.hu">
     <title lang="hu">A gyanú árnyékában</title>
     <episode-num system="xmltv_ns">0.128.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-gyanu-arnyekaban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/5cFODTCMdJy9vDlJdWd8cu0uUvl.jpg" />
     <desc lang="hu">Az anyám pasija egy pszichopata A műsor hősei hétköznapi emberek. Köztünk élnek, szomszédaink, ismerőseink lehetnének. Békés életre, szerető családra, kiszámítható jövőre vágynak.</desc>
   </programme>
   <programme start="20261212090000 +0000" stop="20261212095500 +0000" channel="SorozatPlus.hu">
     <title lang="hu">A gyanú árnyékában</title>
     <episode-num system="xmltv_ns">0.129.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-gyanu-arnyekaban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/5cFODTCMdJy9vDlJdWd8cu0uUvl.jpg" />
     <desc lang="hu">Tudni akarom, miért került a férjem kómába! A műsor hősei hétköznapi emberek. Köztünk élnek, szomszédaink, ismerőseink lehetnének. Békés életre, szerető családra, kiszámítható jövőre vágynak.</desc>
   </programme>
   <programme start="20261212095500 +0000" stop="20261212105500 +0000" channel="SorozatPlus.hu">
@@ -106706,7 +106706,7 @@ Szereplők: Tanja Tetzlaff</desc>
   <programme start="20261212050000 +0000" stop="20261212055500 +0000" channel="Spektrum.hu">
     <title lang="hu">Oroszországtól Iránig: Át a vad határon</title>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-oroszorszagtol-iranig-at-a-vad-hataron.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/ky2kdzV7TKLfR6joDdx9qNtom4J.jpg" />
     <desc lang="hu">Legújabb sorozatában Levison Wood Dél-Oroszországból indulva követi a Kaukázus impozáns hegyvonulatait Azerbajdzsán felé, keresztül Grúzián és Örményországon, egészen Iránig - egy titokzatos országig, mely</desc>
   </programme>
   <programme start="20261212055500 +0000" stop="20261212065000 +0000" channel="Spektrum.hu">
@@ -106882,7 +106882,7 @@ Szereplők: Tanja Tetzlaff</desc>
   </programme>
   <programme start="20261212190000 +0000" stop="20261212200000 +0000" channel="Spektrum.hu">
     <title lang="hu">A Kennedy-gyilkosság: Percről percre</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-kennedy-gyilkossag-percrol-percre.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/fItTKdIjFbTy5Z9JZ9StybNhSKj.jpg" />
     <desc lang="hu">Részletes betekintés a John F. Kennedy elnök meggyilkolásához vezető eseményekbe, feltárva annak okait, kulcsszereplőit és az összeesküvés-elméleteket továbbra is tápláló megválaszolatlan kérdéseket.</desc>
   </programme>
   <programme start="20261212200000 +0000" stop="20261212210000 +0000" channel="Spektrum.hu">
@@ -111554,7 +111554,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="TLC.hu">
     <title lang="hu">Kertvárosi feleségek kettős élete</title>
     <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-kertvarosi-felesegek-kettos-elete.png" />
+    <icon src="https://static.tvmaze.com/uploads/images/original_untouched/632/1581383.jpg" />
     <desc lang="hu">Mi jön ezután? Heather és Shawn tiszta vizet önt a pohárba kettős életükről. Macy szembenéz lelkész apjával. Brianna és Phillip azon töpreng, mi jöhet ezután.</desc>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="TLC.hu">
@@ -114041,7 +114041,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261212224500 +0000" stop="20261213005000 +0000" channel="TV2.hu">
     <title lang="hu">Nyolcas szekció</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-nyolcas-szekcio.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/hqBzNnNjvxF6Hrfy8rqPkzuVYmh.jpg" />
     <desc lang="hu">Jake Atherton, egy erős erkölcsi érzékkel rendelkező volt tengerészgyalogos, egyenruháját egy csendes családi életre cserélte.
 Év: 2022 | Szereplők: Ryan Kwanten, Dolph Lundgren, Dermot Mulroney, Scott Adkins, Mickey Rourke</desc>
     <credits>
@@ -117802,7 +117802,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211002000 +0000" stop="20261211011500 +0000" channel="TV2Sef.hu">
     <title lang="hu">Jamie és Jimmy konyhai csatái</title>
     <episode-num system="xmltv_ns">6.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-jamie-es-jimmy-konyhai-csatai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/s9xrsOecW13DtsbQaAzkdCJw8jA.jpg" />
     <desc lang="hu">A kajaharcosok klubjában Jamie és Jamie összejönnek, feltűrik az ingujjukat és komoly kulináris kihívásokba fognak.</desc>
   </programme>
   <programme start="20261211011500 +0000" stop="20261211021500 +0000" channel="TV2Sef.hu">
@@ -117836,7 +117836,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211034500 +0000" stop="20261211041000 +0000" channel="TV2Sef.hu">
     <title lang="hu">Extrém tortacsodák</title>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-extrem-tortacsodak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/ufGhD0mVMKqd4KJwQKRtdi1iGi4.jpg" />
     <desc lang="hu">Üdvözlünk az extrém tortacsodák világában, ahol az édes álmok specialistái, Anglia útjait járván a szokásosnál is különcebb módokon elégítik ki torták utáni étvágyunkat...</desc>
   </programme>
   <programme start="20261211041000 +0000" stop="20261211050000 +0000" channel="TV2Sef.hu">
@@ -117912,7 +117912,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211114000 +0000" stop="20261211124000 +0000" channel="TV2Sef.hu">
     <title lang="hu">Jamie és Jimmy konyhai csatái</title>
     <episode-num system="xmltv_ns">6.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-jamie-es-jimmy-konyhai-csatai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/s9xrsOecW13DtsbQaAzkdCJw8jA.jpg" />
     <desc lang="hu">A kajaharcosok klubjában Jamie és Jamie összejönnek, feltűrik az ingujjukat és komoly kulináris kihívásokba fognak.</desc>
   </programme>
   <programme start="20261211124000 +0000" stop="20261211145000 +0000" channel="TV2Sef.hu">
@@ -117933,13 +117933,13 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211145000 +0000" stop="20261211152000 +0000" channel="TV2Sef.hu">
     <title lang="hu">Extrém tortacsodák</title>
     <episode-num system="xmltv_ns">0.10.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-extrem-tortacsodak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/ufGhD0mVMKqd4KJwQKRtdi1iGi4.jpg" />
     <desc lang="hu">Üdvözlünk az extrém tortacsodák világában, ahol az édes álmok specialistái, Anglia útjait járván a szokásosnál is különcebb módokon elégítik ki torták utáni étvágyunkat...</desc>
   </programme>
   <programme start="20261211152000 +0000" stop="20261211155000 +0000" channel="TV2Sef.hu">
     <title lang="hu">Extrém tortacsodák</title>
     <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-extrem-tortacsodak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/ufGhD0mVMKqd4KJwQKRtdi1iGi4.jpg" />
     <desc lang="hu">Üdvözlünk az extrém tortacsodák világában, ahol az édes álmok specialistái, Anglia útjait járván a szokásosnál is különcebb módokon elégítik ki torták utáni étvágyunkat...</desc>
   </programme>
   <programme start="20261211155000 +0000" stop="20261211170500 +0000" channel="TV2Sef.hu">
@@ -117949,7 +117949,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211170500 +0000" stop="20261211180500 +0000" channel="TV2Sef.hu">
     <title lang="hu">Jamie és Jimmy konyhai csatái</title>
     <episode-num system="xmltv_ns">6.8.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-jamie-es-jimmy-konyhai-csatai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/s9xrsOecW13DtsbQaAzkdCJw8jA.jpg" />
     <desc lang="hu">A kajaharcosok klubjában Jamie és Jamie összejönnek, feltűrik az ingujjukat és komoly kulináris kihívásokba fognak.</desc>
   </programme>
   <programme start="20261211180500 +0000" stop="20261211190000 +0000" channel="TV2Sef.hu">
@@ -118013,7 +118013,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212002000 +0000" stop="20261212011500 +0000" channel="TV2Sef.hu">
     <title lang="hu">Jamie és Jimmy konyhai csatái</title>
     <episode-num system="xmltv_ns">6.8.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-jamie-es-jimmy-konyhai-csatai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/s9xrsOecW13DtsbQaAzkdCJw8jA.jpg" />
     <desc lang="hu">A kajaharcosok klubjában Jamie és Jamie összejönnek, feltűrik az ingujjukat és komoly kulináris kihívásokba fognak.</desc>
   </programme>
   <programme start="20261212011500 +0000" stop="20261212021500 +0000" channel="TV2Sef.hu">
@@ -118045,7 +118045,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212034000 +0000" stop="20261212040500 +0000" channel="TV2Sef.hu">
     <title lang="hu">Extrém tortacsodák</title>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-extrem-tortacsodak.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/ufGhD0mVMKqd4KJwQKRtdi1iGi4.jpg" />
     <desc lang="hu">Üdvözlünk az extrém tortacsodák világában, ahol az édes álmok specialistái, Anglia útjait járván a szokásosnál is különcebb módokon elégítik ki torták utáni étvágyunkat...</desc>
   </programme>
   <programme start="20261212040500 +0000" stop="20261212043000 +0000" channel="TV2Sef.hu">
@@ -119710,7 +119710,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261210233500 +0000" stop="20261211003000 +0000" channel="TVPaprika.hu">
     <title lang="hu">Éhes motorosok - Laktató fogások</title>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ehes-motorosok-laktato-fogasok.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7n9jOxRic2rrah1OyR1I7pTyvMQ.jpg" />
     <desc lang="hu">Klasszikusok A mai epizódban az éhes motorosok olyan örök klasszikus ételeket készítenek, amelyek garantáltan mosolyt csalnak mindenki arcára.</desc>
   </programme>
   <programme start="20261211003000 +0000" stop="20261211013500 +0000" channel="TVPaprika.hu">
@@ -119730,7 +119730,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211013500 +0000" stop="20261211020000 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin - Amerika legjobb süteményei</title>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-amerika-legjobb-sutemenyei.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/1UAoa7OPU3g6f6OzJoCb9Imc7xr.jpg" />
     <desc lang="hu">James Martin sztárszakács egy régi autóban beutazza az Amerikai Egyesül Államok keleti partját, miközben eltanulja a háziasszonyok és profi cukrászok konyhatitkait, hogy azután bemutassa az amerikai receptek James</desc>
   </programme>
   <programme start="20261211020000 +0000" stop="20261211030000 +0000" channel="TVPaprika.hu">
@@ -119756,7 +119756,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211041500 +0000" stop="20261211050000 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin: Kalandozások Franciaországban</title>
     <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-kalandozasok-franciaorszagban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/fi8WA5hUKSDJYx2RF2DodOtxmpN.jpg" />
     <desc lang="hu">James Martin tévés szakács vadonatúj főzős-utazós sorozatában Franciaországot veszi célba, ahol ellátogat azokra a helyekre, melyek kulináris pályafutására a legnagyobb hatással voltak, és szakmai példaképe, Keith Floyd e</desc>
   </programme>
   <programme start="20261211050000 +0000" stop="20261211053000 +0000" channel="TVPaprika.hu">
@@ -119772,7 +119772,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211060500 +0000" stop="20261211070000 +0000" channel="TVPaprika.hu">
     <title lang="hu">Éhes motorosok - Laktató fogások</title>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ehes-motorosok-laktato-fogasok.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7n9jOxRic2rrah1OyR1I7pTyvMQ.jpg" />
     <desc lang="hu">Klasszikusok A mai epizódban az éhes motorosok olyan örök klasszikus ételeket készítenek, amelyek garantáltan mosolyt csalnak mindenki arcára.</desc>
   </programme>
   <programme start="20261211070000 +0000" stop="20261211072500 +0000" channel="TVPaprika.hu">
@@ -119831,7 +119831,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211140500 +0000" stop="20261211143000 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin - Amerika legjobb süteményei</title>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-amerika-legjobb-sutemenyei.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/1UAoa7OPU3g6f6OzJoCb9Imc7xr.jpg" />
     <desc lang="hu">James Martin sztárszakács egy régi autóban beutazza az Amerikai Egyesül Államok keleti partját, miközben eltanulja a háziasszonyok és profi cukrászok konyhatitkait, hogy azután bemutassa az amerikai receptek James</desc>
   </programme>
   <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="TVPaprika.hu">
@@ -119853,19 +119853,19 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211153000 +0000" stop="20261211163000 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin: Kalandozások Franciaországban</title>
     <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-kalandozasok-franciaorszagban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/fi8WA5hUKSDJYx2RF2DodOtxmpN.jpg" />
     <desc lang="hu">James Martin tévés szakács vadonatúj főzős-utazós sorozatában Franciaországot veszi célba, ahol ellátogat azokra a helyekre, melyek kulináris pályafutására a legnagyobb hatással voltak, és szakmai példaképe, Keith Floyd e</desc>
   </programme>
   <programme start="20261211163000 +0000" stop="20261211172500 +0000" channel="TVPaprika.hu">
     <title lang="hu">Éhes motorosok - Laktató fogások</title>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ehes-motorosok-laktato-fogasok.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7n9jOxRic2rrah1OyR1I7pTyvMQ.jpg" />
     <desc lang="hu">Puccos lakomák A mai epizódban a motorosok kirúgnak a hámból: első osztályú hozzávalókból különleges recepteket készítenek el, és igazán lenyűgöző fogásokat kapunk.</desc>
   </programme>
   <programme start="20261211172500 +0000" stop="20261211175000 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin - Amerika legjobb süteményei</title>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-amerika-legjobb-sutemenyei.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/1UAoa7OPU3g6f6OzJoCb9Imc7xr.jpg" />
     <desc lang="hu">James Martin sztárszakács egy régi autóban beutazza az Amerikai Egyesül Államok keleti partját, miközben eltanulja a háziasszonyok és profi cukrászok konyhatitkait, hogy azután bemutassa az amerikai receptek James</desc>
   </programme>
   <programme start="20261211175000 +0000" stop="20261211190000 +0000" channel="TVPaprika.hu">
@@ -119915,13 +119915,13 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211224000 +0000" stop="20261211233500 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin: Kalandozások Franciaországban</title>
     <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-kalandozasok-franciaorszagban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/fi8WA5hUKSDJYx2RF2DodOtxmpN.jpg" />
     <desc lang="hu">James Martin tévés szakács vadonatúj főzős-utazós sorozatában Franciaországot veszi célba, ahol ellátogat azokra a helyekre, melyek kulináris pályafutására a legnagyobb hatással voltak, és szakmai példaképe, Keith Floyd e</desc>
   </programme>
   <programme start="20261211233500 +0000" stop="20261212003000 +0000" channel="TVPaprika.hu">
     <title lang="hu">Éhes motorosok - Laktató fogások</title>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-ehes-motorosok-laktato-fogasok.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7n9jOxRic2rrah1OyR1I7pTyvMQ.jpg" />
     <desc lang="hu">Puccos lakomák A mai epizódban a motorosok kirúgnak a hámból: első osztályú hozzávalókból különleges recepteket készítenek el, és igazán lenyűgöző fogásokat kapunk.</desc>
   </programme>
   <programme start="20261212003000 +0000" stop="20261212013500 +0000" channel="TVPaprika.hu">
@@ -119941,7 +119941,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212013500 +0000" stop="20261212020000 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin - Amerika legjobb süteményei</title>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-amerika-legjobb-sutemenyei.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/1UAoa7OPU3g6f6OzJoCb9Imc7xr.jpg" />
     <desc lang="hu">James Martin sztárszakács egy régi autóban beutazza az Amerikai Egyesül Államok keleti partját, miközben eltanulja a háziasszonyok és profi cukrászok konyhatitkait, hogy azután bemutassa az amerikai receptek James</desc>
   </programme>
   <programme start="20261212020000 +0000" stop="20261212030000 +0000" channel="TVPaprika.hu">
@@ -119967,7 +119967,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212041500 +0000" stop="20261212050000 +0000" channel="TVPaprika.hu">
     <title lang="hu">James Martin: Kalandozások Franciaországban</title>
     <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-james-martin-kalandozasok-franciaorszagban.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/fi8WA5hUKSDJYx2RF2DodOtxmpN.jpg" />
     <desc lang="hu">James Martin tévés szakács vadonatúj főzős-utazós sorozatában Franciaországot veszi célba, ahol ellátogat azokra a helyekre, melyek kulináris pályafutására a legnagyobb hatással voltak, és szakmai példaképe, Keith Floyd e</desc>
   </programme>
   <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="TVPaprika.hu">
@@ -119978,7 +119978,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="TVPaprika.hu">
     <title lang="hu">Prue angol konyhája</title>
     <episode-num system="xmltv_ns">2.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-prue-angol-konyhaja.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7Hp67LLXxtUQhbKQ2k0JsVjXJRY.jpg" />
     <desc lang="hu">Sophie Winkleman Prue csirkés pitét és gombócos ököruszályragut készít a színésznő Sophie Winklemannek, és mutat egy fortélyt a zöldségek előkészítésére egy vacsorapartihoz.</desc>
   </programme>
   <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="TVPaprika.hu">
@@ -119999,13 +119999,13 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="TVPaprika.hu">
     <title lang="hu">Prue angol konyhája</title>
     <episode-num system="xmltv_ns">2.7.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-prue-angol-konyhaja.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7Hp67LLXxtUQhbKQ2k0JsVjXJRY.jpg" />
     <desc lang="hu">Sophie Winkleman Prue csirkés pitét és gombócos ököruszályragut készít a színésznő Sophie Winklemannek, és mutat egy fortélyt a zöldségek előkészítésére egy vacsorapartihoz.</desc>
   </programme>
   <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="TVPaprika.hu">
     <title lang="hu">Rory O'Connell marokkói főzőiskolája</title>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-rory-o-connell-marokkoi-fozoiskolaja.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/v1sE6N7yuQXz6QA3tRhK5up4MOT.jpg" />
     <desc lang="hu">Essaouira Rory utolsó úti célja az Atlanti-óceán partján fekvő Essaouira. Az évszázadok óta kereskedelmi központnak számító városban található Marokkó egyetlen tervezett medinája, mely az UNESCO világörökség része.</desc>
   </programme>
   <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="TVPaprika.hu">
@@ -120085,7 +120085,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212213500 +0000" stop="20261212223500 +0000" channel="TVPaprika.hu">
     <title lang="hu">Prue angol konyhája</title>
     <episode-num system="xmltv_ns">2.8.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-prue-angol-konyhaja.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/7Hp67LLXxtUQhbKQ2k0JsVjXJRY.jpg" />
     <desc lang="hu">Gemma Collins Prue mai vendége a valóságshow-sztár Gemma Collins, aki ropogós báránykarajt készít parmezános bundában. John ellátogat egy sertésfarmra, majd Prue-val közösen tepsis szűzérmét készítenek.</desc>
   </programme>
   <programme start="20261212223500 +0000" stop="20261212230500 +0000" channel="TVPaprika.hu">
@@ -124033,7 +124033,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211032000 +0000" stop="20261211050500 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Hitler és bűntársai</title>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hitler-es-buntarsai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y87xAW24WvATZiS7ZwxTnUJJ7av.jpg" />
     <desc lang="hu">Adolf Eichmann, a hírhedt náci bürokrata nyomába eredünk, aki 15 évig menekült az igazságszolgáltatás elől, míg pere végül az egész világgal megismertette a holokauszt borzalmait.</desc>
   </programme>
   <programme start="20261211050500 +0000" stop="20261211061500 +0000" channel="ViasatHistory.hu">
@@ -124051,7 +124051,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211072000 +0000" stop="20261211082000 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Hitler és bűntársai</title>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hitler-es-buntarsai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y87xAW24WvATZiS7ZwxTnUJJ7av.jpg" />
     <desc lang="hu">Adolf Eichmann, a hírhedt náci bürokrata nyomába eredünk, aki 15 évig menekült az igazságszolgáltatás elől, míg pere végül az egész világgal megismertette a holokauszt borzalmait.</desc>
   </programme>
   <programme start="20261211082000 +0000" stop="20261211091500 +0000" channel="ViasatHistory.hu">
@@ -124063,7 +124063,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211091500 +0000" stop="20261211102000 +0000" channel="ViasatHistory.hu">
     <title lang="hu">A világháború: 1914-1945</title>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-vilaghaboru-1914-1945.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/vVKPSsFi5ouauko7C71EOL0Ifzb.jpg" />
     <desc lang="hu">Hitler és Sztálin megkezdték a történelem alakítását. Roosevelt elnök megpróbálja kiemelni országát a nagy depresszióból, a világ egy újabb világháború küszöbén áll.</desc>
   </programme>
   <programme start="20261211102000 +0000" stop="20261211112500 +0000" channel="ViasatHistory.hu">
@@ -124086,19 +124086,19 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211133000 +0000" stop="20261211143000 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Az inkák elveszett múmiái</title>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-az-inkak-elveszett-mumiai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/A1pHHCerj0QcPD6waWWv8TelTec.jpg" />
     <desc lang="hu">Ebben a kétrészes sorozatban régészek munkáját követjük, amint a lenyűgöző Machu Picchu fellegvárban és a perui partvidéken, Tambo Viejónál végeznek ásatásokat eddig feltáratlan lelőhelyeken.</desc>
   </programme>
   <programme start="20261211143000 +0000" stop="20261211153500 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Az inkák elveszett múmiái</title>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-az-inkak-elveszett-mumiai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/A1pHHCerj0QcPD6waWWv8TelTec.jpg" />
     <desc lang="hu">Ebben a kétrészes sorozatban régészek munkáját követjük, amint a lenyűgöző Machu Picchu fellegvárban és a perui partvidéken, Tambo Viejónál végeznek ásatásokat eddig feltáratlan lelőhelyeken.</desc>
   </programme>
   <programme start="20261211153500 +0000" stop="20261211163500 +0000" channel="ViasatHistory.hu">
     <title lang="hu">A világháború: 1914-1945</title>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-a-vilaghaboru-1914-1945.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/vVKPSsFi5ouauko7C71EOL0Ifzb.jpg" />
     <desc lang="hu">A Rajna-vidék Hitler általi lerohanása ügyes húzásnak, nyugatra nyomulása akadálytalannak bizonyult; míg az európai vezetők békére törekedtek, a kristályéjszaka jelezte a terror kezdetét sokaknak.</desc>
   </programme>
   <programme start="20261211163500 +0000" stop="20261211174500 +0000" channel="ViasatHistory.hu">
@@ -124119,7 +124119,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261211200000 +0000" stop="20261211210000 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Hitler és bűntársai</title>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hitler-es-buntarsai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y87xAW24WvATZiS7ZwxTnUJJ7av.jpg" />
     <desc lang="hu">A Harmadik Birodalom építészeti zsenije, Albert Speer a második világháború végén elkerülte a bitófát; vajon szörnyű igazság rejlik Speer gondosan felépített hazugságai mögött?</desc>
   </programme>
   <programme start="20261211210000 +0000" stop="20261211220500 +0000" channel="ViasatHistory.hu">
@@ -124152,19 +124152,19 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212011000 +0000" stop="20261212021000 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Az inkák elveszett múmiái</title>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-az-inkak-elveszett-mumiai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/A1pHHCerj0QcPD6waWWv8TelTec.jpg" />
     <desc lang="hu">Ebben a kétrészes sorozatban régészek munkáját követjük, amint a lenyűgöző Machu Picchu fellegvárban és a perui partvidéken, Tambo Viejónál végeznek ásatásokat eddig feltáratlan lelőhelyeken.</desc>
   </programme>
   <programme start="20261212021000 +0000" stop="20261212031000 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Az inkák elveszett múmiái</title>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-az-inkak-elveszett-mumiai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/A1pHHCerj0QcPD6waWWv8TelTec.jpg" />
     <desc lang="hu">Ebben a kétrészes sorozatban régészek munkáját követjük, amint a lenyűgöző Machu Picchu fellegvárban és a perui partvidéken, Tambo Viejónál végeznek ásatásokat eddig feltáratlan lelőhelyeken.</desc>
   </programme>
   <programme start="20261212031000 +0000" stop="20261212041000 +0000" channel="ViasatHistory.hu">
     <title lang="hu">Hitler és bűntársai</title>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-hitler-es-buntarsai.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/y87xAW24WvATZiS7ZwxTnUJJ7av.jpg" />
     <desc lang="hu">A Harmadik Birodalom építészeti zsenije, Albert Speer a második világháború végén elkerülte a bitófát; vajon szörnyű igazság rejlik Speer gondosan felépített hazugságai mögött?</desc>
   </programme>
   <programme start="20261212041000 +0000" stop="20261212051500 +0000" channel="ViasatHistory.hu">
@@ -124607,25 +124607,25 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261212105500 +0000" stop="20261212120500 +0000" channel="ViasatNature.hu">
     <title lang="hu">Vad Kanada</title>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-vad-kanada.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ZnAEUgoSjcIwcmlalWuLHliSKI.jpg" />
     <desc lang="hu">Az első epizód rendkívüli utazásra viszi a nézőket a 30 méter magas vízesés felett dübörgő több millió tonna jégtől az amerikai erdei békáig, mely először vesz levegőt jégbe fagyva töltött ideje után.</desc>
   </programme>
   <programme start="20261212120500 +0000" stop="20261212131500 +0000" channel="ViasatNature.hu">
     <title lang="hu">Vad Kanada</title>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-vad-kanada.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ZnAEUgoSjcIwcmlalWuLHliSKI.jpg" />
     <desc lang="hu">A második epizód kanadai tájakat mutat be legszebb pompájukban. Kardszárnyú delfinek és kékcápák vadásznak, és szerelmes szentjánosbogarak világítják be az eget éjszakánként káprázatos bemutatójukkal.</desc>
   </programme>
   <programme start="20261212131500 +0000" stop="20261212142000 +0000" channel="ViasatNature.hu">
     <title lang="hu">Vad Kanada</title>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-vad-kanada.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ZnAEUgoSjcIwcmlalWuLHliSKI.jpg" />
     <desc lang="hu">A harmadik rész egy rendkívül változatos évszakváltás eseményeit rögzíti Új-Fundland veszélyes szikláitól és a vad, zord csendes-óceáni partvidéktől a Hudson-öbölig, ahol a nagy vándorlások kezdődnek.</desc>
   </programme>
   <programme start="20261212142000 +0000" stop="20261212153000 +0000" channel="ViasatNature.hu">
     <title lang="hu">Vad Kanada</title>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-vad-kanada.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/2ZnAEUgoSjcIwcmlalWuLHliSKI.jpg" />
     <desc lang="hu">A negyedik rész az év legkeményebb időszakából mutat be történeteket. A nehezen elkapható hiúz csendesen cserkészi be a hócipős nyulakat, és egy baribál anya bocsival hófödte barlangjukban telel át.</desc>
   </programme>
   <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="ViasatNature.hu">
@@ -124692,7 +124692,7 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261212204000 +0000" stop="20261212215000 +0000" channel="ViasatNature.hu">
     <title lang="hu">Attenborough és a tengeri sárkány</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-attenborough-es-a-tengeri-sarkany.png" />
+    <icon src="https://image.tmdb.org/t/p/w500/zLktDY5sCBvdubwolGgrSLAlQzU.jpg" />
     <desc lang="hu">Egy nagy felfedezés a 200 millió éve rejtőző titkokra derít fényt. Sir David Attenborough egy Ichthyosaurus fosszília történetét mutatja be, megismerhetjük, hogyan élt a rendkívüli tengeri sárkány.
 Év: 2018 | Szereplők: David Attenborough</desc>
     <credits>
