@@ -1,0 +1,1207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="cine-epg-hu">
+  <channel id="cinemaster">
+    <display-name>Cinemaster</display-name>
+  </channel>
+  <channel id="cinemaster2">
+    <display-name>Cinemaster 2</display-name>
+  </channel>
+  <channel id="retrotv">
+    <display-name>Retro TV</display-name>
+  </channel>
+  <channel id="besthits">
+    <display-name>Best Hits</display-name>
+  </channel>
+  <channel id="vivatv">
+    <display-name>VIVA TV</display-name>
+  </channel>
+  <channel id="cinemaster4k">
+    <display-name>Cinemaster 4K</display-name>
+  </channel>
+  <programme start="20261210045900 +0100" stop="20261210050026 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló001</title>
+  </programme>
+  <programme start="20261210050026 +0100" stop="20261210072928 +0100" channel="cinemaster">
+    <title lang="hu">HOLTODIGLAN</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-holtodiglan.png" />
+    <desc lang="hu">Egy férfi felesége nyomtalanul eltűnik a házassági évfordulójukon, és a nyomozás során egyre gyanúsabbá válik maga a férj.</desc>
+  </programme>
+  <programme start="20261210072928 +0100" stop="20261210073052 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló002</title>
+  </programme>
+  <programme start="20261210073052 +0100" stop="20261210093515 +0100" channel="cinemaster">
+    <title lang="hu">A LÁTHATATLAN EMBER</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/4a/0d/56/4a0d5671-f070-d559-c9fd-07a0b2ca406c/knBFC34C6B-2x3.png/600x600bb.jpg" />
+    <desc lang="hu">Egy nő azt gyanítja, hogy halottnak hitt, bántalmazó exe valójában láthatatlanul követi és terrorizálja. Kétségbeesett harcot vív, hogy bebizonyítsa az igazát.</desc>
+  </programme>
+  <programme start="20261210093515 +0100" stop="20261210094017 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261210094017 +0100" stop="20261210111032 +0100" channel="cinemaster">
+    <title lang="hu">HANG NÉLKÜL</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/ac/b4/4f/acb44ffd-f861-ddcb-06fd-77f57d88da53/pr_source.lsr/600x600bb.jpg" />
+    <desc lang="hu">Egy család csendben él egy elszigetelt farmon, mert a világot hangra vadászó lények lepték el — egyetlen zaj is halált jelenthet.</desc>
+  </programme>
+  <programme start="20261210111032 +0100" stop="20261210111534 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261210111534 +0100" stop="20261210131032 +0100" channel="cinemaster">
+    <title lang="hu">BAD BOYS - MIRE JÓK A ROSSZFIÚK?</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bad-boys-mire-jok-a-rosszfiuk.png" />
+    <desc lang="hu">Két miami nyomozó, Marcus és Mike egy eltűnt heroinszállítmány nyomába ered, miközben egy tanút is védeniük kell — és egymás idegeit is.</desc>
+  </programme>
+  <programme start="20261210131032 +0100" stop="20261210131534 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261210131534 +0100" stop="20261210145836 +0100" channel="cinemaster">
+    <title lang="hu">KAMÉLEON</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/33/32/8c/33328ce3-d650-89bd-33f7-93d9a4d639b8/84951NA001.jpg/600x600bb.jpg" />
+    <desc lang="hu">Egy szélhámos férfi gazdag, magányos nők bizalmába férkőzik, hogy kifossza őket — ám egy áldozata váratlanul felforgatja a terveit.</desc>
+  </programme>
+  <programme start="20261210145836 +0100" stop="20261210150508 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló014</title>
+  </programme>
+  <programme start="20261210150508 +0100" stop="20261210163510 +0100" channel="cinemaster">
+    <title lang="hu">MOTEL</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-motel.png" />
+    <desc lang="hu">Egy házaspár éjszakára egy eldugott motelben száll meg, ahol rájönnek, hogy a szobájukat kamerák figyelik, és a tulaj nem vendégeket, hanem áldozatokat vár.</desc>
+  </programme>
+  <programme start="20261210163510 +0100" stop="20261210164012 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261210164012 +0100" stop="20261210181412 +0100" channel="cinemaster">
+    <title lang="hu">MOBIL</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-mobil.png" />
+    <desc lang="hu">Egy elrabolt nő véletlenül egy idegen férfi mobiljára kapcsolódik, és a fiú az egyetlen reménye, hogy élve megússza.</desc>
+  </programme>
+  <programme start="20261210181412 +0100" stop="20261210182020 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló013</title>
+  </programme>
+  <programme start="20261210182020 +0100" stop="20261210195422 +0100" channel="cinemaster">
+    <title lang="hu">A LÁTOGATÁS (2015)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-latogatas.png" />
+    <desc lang="hu">Két testvér egy hétre a nagyszüleikhez utazik vidékre, ám a kedvesnek tűnő idős pár viselkedése egyre furcsább és ijesztőbb lesz.</desc>
+  </programme>
+  <programme start="20261210195422 +0100" stop="20261210200030 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló013</title>
+  </programme>
+  <programme start="20261210200030 +0100" stop="20261210213731 +0100" channel="cinemaster">
+    <title lang="hu">HANG NÉLKÜL 2</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-hang-nelkul-2.png" />
+    <desc lang="hu">A család elhagyja a farmot, és a csendes világban új túlélőkkel találkozik, miközben a lények továbbra is minden neszre vadásznak.</desc>
+  </programme>
+  <programme start="20261210213731 +0100" stop="20261210214539 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló017</title>
+  </programme>
+  <programme start="20261210214539 +0100" stop="20261211000721 +0100" channel="cinemaster">
+    <title lang="hu">BAD BOYS 2 - MÁR MEGINT A ROSSZFIÚK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bad-boys-2-mar-megint-a-rosszfiuk.png" />
+    <desc lang="hu">Marcus és Mike ezúttal egy kábítószer-kartell ellen szállnak harcba Miamiban, ahol az akciók és a poénok egyaránt elszabadulnak.</desc>
+  </programme>
+  <programme start="20261211000721 +0100" stop="20261211001055 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló007</title>
+  </programme>
+  <programme start="20261211001055 +0100" stop="20261211015531 +0100" channel="cinemaster">
+    <title lang="hu">DISTURBIA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-disturbia.png" />
+    <desc lang="hu">A házi őrizetben lévő kamasz unalmában távcsővel figyeli a szomszédokat, és gyanítani kezdi, hogy az egyikük sorozatgyilkos.</desc>
+  </programme>
+  <programme start="20261211015531 +0100" stop="20261211020033 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261211020033 +0100" stop="20261211045309 +0100" channel="cinemaster">
+    <title lang="hu">ODÜSSZEIA (2026)</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d2/64/6c/d2646c8d-0aa5-60e1-6d8d-fc483b64b8e9/840216819641_TheOdyssey.jpg/600x600bb.jpg" />
+    <desc lang="hu">Odüsszeusz tíz évig tartó, viszontagságos hazatérése Trója ostroma után — Christopher Nolan nagyszabású feldolgozása Homérosz eposzából.</desc>
+  </programme>
+  <programme start="20261211045309 +0100" stop="20261211045515 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261211045515 +0100" stop="20261211055515 +0100" channel="cinemaster">
+    <title lang="hu">MŰSORSZÜNET•</title>
+  </programme>
+  <programme start="20261211045900 +0100" stop="20261211050026 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló001</title>
+  </programme>
+  <programme start="20261211050026 +0100" stop="20261211063428 +0100" channel="cinemaster">
+    <title lang="hu">A LÁTOGATÁS (2015)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-latogatas.png" />
+    <desc lang="hu">Két testvér egy hétre a nagyszüleikhez utazik vidékre, ám a kedvesnek tűnő idős pár viselkedése egyre furcsább és ijesztőbb lesz.</desc>
+  </programme>
+  <programme start="20261211063428 +0100" stop="20261211064036 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló013</title>
+  </programme>
+  <programme start="20261211074036 +0100" stop="20261211091737 +0100" channel="cinemaster">
+    <title lang="hu">HANG NÉLKÜL 2</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-hang-nelkul-2.png" />
+    <desc lang="hu">A család elhagyja a farmot, és a csendes világban új túlélőkkel találkozik, miközben a lények továbbra is minden neszre vadásznak.</desc>
+  </programme>
+  <programme start="20261211091737 +0100" stop="20261211092007 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló006</title>
+  </programme>
+  <programme start="20261211092007 +0100" stop="20261211114149 +0100" channel="cinemaster">
+    <title lang="hu">BAD BOYS 2 - MÁR MEGINT A ROSSZFIÚK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bad-boys-2-mar-megint-a-rosszfiuk.png" />
+    <desc lang="hu">Marcus és Mike ezúttal egy kábítószer-kartell ellen szállnak harcba Miamiban, ahol az akciók és a poénok egyaránt elszabadulnak.</desc>
+  </programme>
+  <programme start="20261211104149 +0100" stop="20261211104555 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló008</title>
+  </programme>
+  <programme start="20261211104555 +0100" stop="20261211123031 +0100" channel="cinemaster">
+    <title lang="hu">DISTURBIA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-disturbia.png" />
+    <desc lang="hu">A házi őrizetben lévő kamasz unalmában távcsővel figyeli a szomszédokat, és gyanítani kezdi, hogy az egyikük sorozatgyilkos.</desc>
+  </programme>
+  <programme start="20261211123031 +0100" stop="20261211123533 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261211123533 +0100" stop="20261211152809 +0100" channel="cinemaster">
+    <title lang="hu">ODÜSSZEIA (2026)</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d2/64/6c/d2646c8d-0aa5-60e1-6d8d-fc483b64b8e9/840216819641_TheOdyssey.jpg/600x600bb.jpg" />
+    <desc lang="hu">Odüsszeusz tíz évig tartó, viszontagságos hazatérése Trója ostroma után — Christopher Nolan nagyszabású feldolgozása Homérosz eposzából.</desc>
+  </programme>
+  <programme start="20261211152809 +0100" stop="20261211153015 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261211153015 +0100" stop="20261211172039 +0100" channel="cinemaster">
+    <title lang="hu">EBENEZER</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-ebenezer.png" />
+    <desc lang="hu">Ebenezer Scrooge, a zsugori öregember karácsony éjjelén három szellem látogatja meg, akik megmutatják neki múltját, jelenét és jövőjét. A találkozások örökre megváltoztatják az életét.</desc>
+  </programme>
+  <programme start="20261211172039 +0100" stop="20261211172541 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261211172541 +0100" stop="20261211190345 +0100" channel="cinemaster">
+    <title lang="hu">A CIPŐBŰVÖLŐ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-cipobuvolo.png" />
+    <desc lang="hu">Max Simkin, a New York-i suszter egy varázslatos varrógépre bukkan, amellyel bárki bőrébe belebújhat, akinek a cipőjét felhúzza. A különös képesség új életet és új bajokat hoz számára.</desc>
+  </programme>
+  <programme start="20261211190345 +0100" stop="20261211190551 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261211190551 +0100" stop="20261211205627 +0100" channel="cinemaster">
+    <title lang="hu">AZ OLASZ MELÓ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-az-olasz-melo.png" />
+    <desc lang="hu">Charlie Croker és csapata egy merész aranyrablást hajt végre Velencében, de egyik társuk elárulja őket. A csapat bosszút esküszik, és Los Angelesben egy újabb, még vakmerőbb akcióval vág vissza.</desc>
+  </programme>
+  <programme start="20261211205627 +0100" stop="20261211210033 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló008</title>
+  </programme>
+  <programme start="20261211210033 +0100" stop="20261211223734 +0100" channel="cinemaster">
+    <title lang="hu">HANG NÉLKÜL 2</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-hang-nelkul-2.png" />
+    <desc lang="hu">A család elhagyja a farmot, és a csendes világban új túlélőkkel találkozik, miközben a lények továbbra is minden neszre vadásznak.</desc>
+  </programme>
+  <programme start="20261211223734 +0100" stop="20261211224512 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló016</title>
+  </programme>
+  <programme start="20261211224512 +0100" stop="20261212004112 +0100" channel="cinemaster">
+    <title lang="hu">BAD BOYS 4 - MINDENT VAGY TÖBBET</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bad-boys-4-mindent-vagy-tobbet.png" />
+    <desc lang="hu">Mike Lowrey és Marcus Burnett ezúttal maguk válnak szökevényekké, amikor elhunyt kapitányukat megvádolják. Hogy tisztázzák a nevét, Miamiban saját szakállukra nyomoznak.</desc>
+  </programme>
+  <programme start="20261212004112 +0100" stop="20261212004518 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló008</title>
+  </programme>
+  <programme start="20261212004518 +0100" stop="20261212022017 +0100" channel="cinemaster">
+    <title lang="hu">MOTEL 2</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video/aa/83/8f/mzi.faffjpxy.jpg/600x600bb.jpg" />
+    <desc lang="hu">Három fiatal egy elhagyatott motelben száll meg, nem sejtve, hogy a tulaj kamerákkal figyeli és rémisztgeti vendégeit. A túlélésért folytatott harc kegyetlen játékká válik.</desc>
+  </programme>
+  <programme start="20261212022017 +0100" stop="20261212022519 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261212022519 +0100" stop="20261212040424 +0100" channel="cinemaster">
+    <title lang="hu">AMIKOR LEHUNYOD A SZEMED</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-amikor-lehunyod-a-szemed.png" />
+    <desc lang="hu">Kate Fuller kriminálpszichológus egy különös gyilkosság ügyében nyomoz, ahol az áldozat álmában halt meg. Egy ősi démon áll a háttérben, amely azokat öli meg, akik elalszanak.</desc>
+  </programme>
+  <programme start="20261212040424 +0100" stop="20261212041032 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló013</title>
+  </programme>
+  <programme start="20261212041032 +0100" stop="20261212051032 +0100" channel="cinemaster">
+    <title lang="hu">MŰSORSZÜNET•</title>
+  </programme>
+  <programme start="20261210045900 +0100" stop="20261210050024 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261210050024 +0100" stop="20261210070942 +0100" channel="cinemaster2">
+    <title lang="hu">A SZÉPSÉG ÉS A SZÖRNYETEG</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-szepseg-es-a-szornyeteg.png" />
+    <desc lang="hu">Belle önként vállalja, hogy a szörnyeteg kastélyában marad apja helyett, és lassan ráébred, hogy az ijesztő külső mögött érző szív rejtőzik.</desc>
+  </programme>
+  <programme start="20261210070942 +0100" stop="20261210071550 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló014</title>
+  </programme>
+  <programme start="20261210071550 +0100" stop="20261210084914 +0100" channel="cinemaster2">
+    <title lang="hu">MADAGASZKÁR 3</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-madagaszkar-3.png" />
+    <desc lang="hu">Az állatkerti csapat Európában menekül az állatbefogók elől, és egy vándorcirkuszhoz csatlakozva próbál hazajutni New Yorkba.</desc>
+  </programme>
+  <programme start="20261210084914 +0100" stop="20261210085040 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló001</title>
+  </programme>
+  <programme start="20261210085040 +0100" stop="20261210093314 +0100" channel="cinemaster2">
+    <title lang="hu">DÖGLÖTT AKTÁK, V/11.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
+    <desc lang="hu">A philadelphiai nyomozócsoport lezáratlan, régi bűnügyeket nyit újra, és a múlt nyomai alapján keresi az igazságot.</desc>
+  </programme>
+  <programme start="20261210093314 +0100" stop="20261210093524 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló005</title>
+  </programme>
+  <programme start="20261210093524 +0100" stop="20261210101654 +0100" channel="cinemaster2">
+    <title lang="hu">SZÜLETETT FELESÉGEK, III/12.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
+    <desc lang="hu">A Wisteria Lane látszólag tökéletes feleségeinek élete tele van titkokkal, intrikákkal és váratlan fordulatokkal.</desc>
+  </programme>
+  <programme start="20261210101654 +0100" stop="20261210102008 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló007</title>
+  </programme>
+  <programme start="20261210102008 +0100" stop="20261210110318 +0100" channel="cinemaster2">
+    <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/15.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
+    <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
+  </programme>
+  <programme start="20261210110318 +0100" stop="20261210110528 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló005</title>
+  </programme>
+  <programme start="20261210110528 +0100" stop="20261210130454 +0100" channel="cinemaster2">
+    <title lang="hu">GYAKORNOKOK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-gyakornokok.png" />
+    <desc lang="hu">Két középkorú, állás nélkül maradt kereskedő gyakornoknak jelentkezik a Google-höz, ahol a fiatal zsenik között kell bizonyítaniuk.</desc>
+  </programme>
+  <programme start="20261210130454 +0100" stop="20261210131020 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló013</title>
+  </programme>
+  <programme start="20261210131020 +0100" stop="20261210150752 +0100" channel="cinemaster2">
+    <title lang="hu">BOR, MÁMOR, PROVENCE</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bor-mamor-provence.png" />
+    <desc lang="hu">A londoni befektetési bankár örököl egy provence-i birtokot, ahol a szőlő és egy titokzatos nő hatására átértékeli az életét.</desc>
+  </programme>
+  <programme start="20261210150752 +0100" stop="20261210151028 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló006</title>
+  </programme>
+  <programme start="20261210151028 +0100" stop="20261210171901 +0100" channel="cinemaster2">
+    <title lang="hu">A SZÍV BAJNOKAI</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-sziv-bajnokai.png" />
+    <desc lang="hu">Egy jómódú család magához veszi a hajléktalan, nagydarab kamaszt, Michael Ohert, akiből kemény munkával és szeretettel amerikaifutball-tehetség lesz. Igaz történet alapján.</desc>
+  </programme>
+  <programme start="20261210171901 +0100" stop="20261210172025 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261210172025 +0100" stop="20261210184433 +0100" channel="cinemaster2">
+    <title lang="hu">POFA BE! (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-pofa-be.png" />
+    <desc lang="hu">Egy szökött fegyenc és egy beszédkényszeres, jámbor férfi véletlenül együtt menekül, és a különös páros egymás idegeire megy, miközben a rendőrség a nyomukban van.</desc>
+  </programme>
+  <programme start="20261210184433 +0100" stop="20261210184557 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261210184557 +0100" stop="20261210192711 +0100" channel="cinemaster2">
+    <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/16.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
+    <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
+  </programme>
+  <programme start="20261210192711 +0100" stop="20261210193025 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló007</title>
+  </programme>
+  <programme start="20261210193025 +0100" stop="20261210201150 +0100" channel="cinemaster2">
+    <title lang="hu">SZÜLETETT FELESÉGEK, III/13.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
+    <desc lang="hu">A Wisteria Lane látszólag tökéletes feleségeinek élete tele van titkokkal, intrikákkal és váratlan fordulatokkal.</desc>
+  </programme>
+  <programme start="20261210201150 +0100" stop="20261210201514 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló008</title>
+  </programme>
+  <programme start="20261210201514 +0100" stop="20261210205941 +0100" channel="cinemaster2">
+    <title lang="hu">DÖGLÖTT AKTÁK, V/12.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
+    <desc lang="hu">A philadelphiai nyomozócsoport lezáratlan, régi bűnügyeket nyit újra, és a múlt nyomai alapján keresi az igazságot.</desc>
+  </programme>
+  <programme start="20261210205941 +0100" stop="20261210210105 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261210210105 +0100" stop="20261210224941 +0100" channel="cinemaster2">
+    <title lang="hu">ÉJSZAKA A MÚZEUMBAN</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-ejszaka-a-muzeumban.png" />
+    <desc lang="hu">Az éjjeliőr első munkanapján rájön, hogy a múzeum kiállítási tárgyai éjszakánként életre kelnek — és neki kell rendet tartania.</desc>
+  </programme>
+  <programme start="20261210224941 +0100" stop="20261210225507 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló013</title>
+  </programme>
+  <programme start="20261210225507 +0100" stop="20261211010029 +0100" channel="cinemaster2">
+    <title lang="hu">ÍGY NEVELD A SÁRKÁNYODAT (FILM)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-igy-neveld-a-sarkanyodat.png" />
+    <desc lang="hu">A fiatal viking, Hablaty összebarátkozik egy sebesült sárkánnyal, és ezzel felforgatja népe sárkányokról alkotott képét.</desc>
+  </programme>
+  <programme start="20261211010029 +0100" stop="20261211010537 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló012</title>
+  </programme>
+  <programme start="20261211010537 +0100" stop="20261211032123 +0100" channel="cinemaster2">
+    <title lang="hu">CSILLAG SZÜLETIK</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/b2/6f/29/b26f29a9-391e-e115-d0df-8fdc15b9d153/pr_source.jpg/600x600bb.jpg" />
+    <desc lang="hu">A kiégett rocksztár felfedezi a tehetséges, ismeretlen énekesnőt, és miközben a lány csillaga felível, az ő világa egyre inkább darabjaira hullik.</desc>
+  </programme>
+  <programme start="20261211032123 +0100" stop="20261211032531 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló010</title>
+  </programme>
+  <programme start="20261211032531 +0100" stop="20261211044939 +0100" channel="cinemaster2">
+    <title lang="hu">POFA BE! (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-pofa-be.png" />
+    <desc lang="hu">Egy szökött fegyenc és egy beszédkényszeres, jámbor férfi véletlenül együtt menekül, és a különös páros egymás idegeire megy, miközben a rendőrség a nyomukban van.</desc>
+  </programme>
+  <programme start="20261211044939 +0100" stop="20261211045505 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló013</title>
+  </programme>
+  <programme start="20261211045505 +0100" stop="20261211055505 +0100" channel="cinemaster2">
+    <title lang="hu">MŰSORSZÜNET••</title>
+  </programme>
+  <programme start="20261211045900 +0100" stop="20261211050024 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261211050024 +0100" stop="20261211062731 +0100" channel="cinemaster2">
+    <title lang="hu">POFA BE!</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-pofa-be.png" />
+    <desc lang="hu">Egy szökött fegyenc és egy beszédkényszeres, jámbor férfi véletlenül együtt menekül, és a különös páros egymás idegeire megy, miközben a rendőrség a nyomukban van.</desc>
+  </programme>
+  <programme start="20261211062731 +0100" stop="20261211063007 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló006</title>
+  </programme>
+  <programme start="20261211063007 +0100" stop="20261211081843 +0100" channel="cinemaster2">
+    <title lang="hu">ÉJSZAKA A MÚZEUMBAN</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-ejszaka-a-muzeumban.png" />
+    <desc lang="hu">Az éjjeliőr első munkanapján rájön, hogy a múzeum kiállítási tárgyai éjszakánként életre kelnek — és neki kell rendet tartania.</desc>
+  </programme>
+  <programme start="20261211081843 +0100" stop="20261211082053 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló005</title>
+  </programme>
+  <programme start="20261211082053 +0100" stop="20261211090520 +0100" channel="cinemaster2">
+    <title lang="hu">DÖGLÖTT AKTÁK, V/12.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
+    <desc lang="hu">A philadelphiai nyomozócsoport lezáratlan, régi bűnügyeket nyit újra, és a múlt nyomai alapján keresi az igazságot.</desc>
+  </programme>
+  <programme start="20261211090520 +0100" stop="20261211091028 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló012</title>
+  </programme>
+  <programme start="20261211091028 +0100" stop="20261211095153 +0100" channel="cinemaster2">
+    <title lang="hu">SZÜLETETT FELESÉGEK, III/13.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
+    <desc lang="hu">A Wisteria Lane látszólag tökéletes feleségeinek élete tele van titkokkal, intrikákkal és váratlan fordulatokkal.</desc>
+  </programme>
+  <programme start="20261211095153 +0100" stop="20261211095507 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló007</title>
+  </programme>
+  <programme start="20261211095507 +0100" stop="20261211103621 +0100" channel="cinemaster2">
+    <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/16.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
+    <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
+  </programme>
+  <programme start="20261211103621 +0100" stop="20261211104029 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló010</title>
+  </programme>
+  <programme start="20261211104029 +0100" stop="20261211124551 +0100" channel="cinemaster2">
+    <title lang="hu">ÍGY NEVELD A SÁRKÁNYODAT (FILM)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-igy-neveld-a-sarkanyodat.png" />
+    <desc lang="hu">A fiatal viking, Hablaty összebarátkozik egy sebesült sárkánnyal, és ezzel felforgatja népe sárkányokról alkotott képét.</desc>
+  </programme>
+  <programme start="20261211124551 +0100" stop="20261211125015 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló011</title>
+  </programme>
+  <programme start="20261211125015 +0100" stop="20261211150601 +0100" channel="cinemaster2">
+    <title lang="hu">CSILLAG SZÜLETIK</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/b2/6f/29/b26f29a9-391e-e115-d0df-8fdc15b9d153/pr_source.jpg/600x600bb.jpg" />
+    <desc lang="hu">A kiégett rocksztár felfedezi a tehetséges, ismeretlen énekesnőt, és miközben a lány csillaga felível, az ő világa egyre inkább darabjaira hullik.</desc>
+  </programme>
+  <programme start="20261211150601 +0100" stop="20261211151005 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló009</title>
+  </programme>
+  <programme start="20261211151005 +0100" stop="20261211164522 +0100" channel="cinemaster2">
+    <title lang="hu">TERHES TÁRSASÁG.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-terhes-tarsasag.png" />
+    <desc lang="hu">Peternek öt napja van, hogy odaérjen felesége szüléséhez, de repülőútja kútba esik. Kénytelen egy különc idegennel, Ethannel autóval átszelni Amerikát.</desc>
+  </programme>
+  <programme start="20261211164522 +0100" stop="20261211165030 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló012</title>
+  </programme>
+  <programme start="20261211165030 +0100" stop="20261211184346 +0100" channel="cinemaster2">
+    <title lang="hu">A LEHETETLEN</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-lehetetlen.png" />
+    <desc lang="hu">Egy család a 2004-es indiai-óceáni cunami idején Thaiföldön nyaral, amikor a hullám szétválasztja őket. A túlélők kétségbeesetten keresik egymást a romok között.</desc>
+  </programme>
+  <programme start="20261211184346 +0100" stop="20261211184510 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261211184510 +0100" stop="20261211192706 +0100" channel="cinemaster2">
+    <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/17.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
+    <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
+  </programme>
+  <programme start="20261211192706 +0100" stop="20261211193020 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló007</title>
+  </programme>
+  <programme start="20261211193020 +0100" stop="20261211201143 +0100" channel="cinemaster2">
+    <title lang="hu">SZÜLETETT FELESÉGEK, III/14.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
+    <desc lang="hu">A Wisteria Lane látszólag tökéletes feleségeinek élete tele van titkokkal, intrikákkal és váratlan fordulatokkal.</desc>
+  </programme>
+  <programme start="20261211201143 +0100" stop="20261211201507 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló008</title>
+  </programme>
+  <programme start="20261211201507 +0100" stop="20261211205932 +0100" channel="cinemaster2">
+    <title lang="hu">DÖGLÖTT AKTÁK, V/13.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
+    <desc lang="hu">A philadelphiai nyomozócsoport lezáratlan, régi bűnügyeket nyit újra, és a múlt nyomai alapján keresi az igazságot.</desc>
+  </programme>
+  <programme start="20261211205932 +0100" stop="20261211214230 +0100" channel="cinemaster2">
+    <title lang="hu">BATES MOTEL - PSYCHO A KEZDETEKTŐL, II/9.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/542/1356518.jpg" />
+    <desc lang="hu">Norma és fia, Norman Bates egy motelt vesznek egy csendes kisvárosban, ahol a múlt titkai és Norman sötét oldala lassan felszínre tör. A Psycho előzménysorozata.</desc>
+  </programme>
+  <programme start="20261211214230 +0100" stop="20261211214544 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló007</title>
+  </programme>
+  <programme start="20261211214544 +0100" stop="20261211233043 +0100" channel="cinemaster2">
+    <title lang="hu">ÉJSZAKA A MÚZEUMBAN 2</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-ejszaka-a-muzeumban-2.png" />
+    <desc lang="hu">Larry Daley megtudja, hogy múzeumi barátai a Smithsonian Intézetbe kerülnek, ahol egy gonosz fáraó éleszti fel a kiállítási tárgyakat. Larry a segítségükre siet.</desc>
+  </programme>
+  <programme start="20261211233043 +0100" stop="20261212013720 +0100" channel="cinemaster2">
+    <title lang="hu">GHOST</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/c4/92/ba/c492ba97-fccb-9cb5-b2fd-7caca247b887/ghost_poster_eng.jpg/600x600bb.jpg" />
+    <desc lang="hu">Sam meghal egy rablótámadásban, de szelleme a földön marad, hogy megvédje szerelmét, Mollyt. Egy médium segítségével próbálja figyelmeztetni őt a rá leselkedő veszélyre.</desc>
+  </programme>
+  <programme start="20261212013720 +0100" stop="20261212014044 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló008</title>
+  </programme>
+  <programme start="20261212014044 +0100" stop="20261212031022 +0100" channel="cinemaster2">
+    <title lang="hu">JÓ SRÁCOK</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/23/5d/0b/235d0b46-2e12-6937-8818-9651e1fbc2b0/pr_source.lsr/600x600bb.jpg" />
+    <desc lang="hu">Három hatodikos fiú egy bulira készül, de az odavezető út tele van balhéval, rendőrökkel és váratlan kalandokkal. Egy nap, ami örökre megváltoztatja a barátságukat.</desc>
+  </programme>
+  <programme start="20261212031022 +0100" stop="20261212031530 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló012</title>
+  </programme>
+  <programme start="20261212031530 +0100" stop="20261212044450 +0100" channel="cinemaster2">
+    <title lang="hu">KÉT TOJÁS SZÁZ BAJT CSINÁL</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-ket-tojas-szaz-bajt-csinal.png" />
+    <desc lang="hu">Kelly és Lynn ikrek halloweenkor megtudják, hogy gonosz nagynénjük, Agatha boszorkány, aki fogva tartja ikertestvérét, Sophiát. A lányok varázslatos kalandra indulnak, hogy kiszabadítsák.</desc>
+  </programme>
+  <programme start="20261212044450 +0100" stop="20261212045016 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló013</title>
+  </programme>
+  <programme start="20261212045016 +0100" stop="20261212055016 +0100" channel="cinemaster2">
+    <title lang="hu">MŰSORSZÜNET••</title>
+  </programme>
+  <programme start="20261210045900 +0100" stop="20261210050040 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló003</title>
+  </programme>
+  <programme start="20261210050040 +0100" stop="20261210063342 +0100" channel="retrotv">
+    <title lang="hu">A KEMÉNYFEJŰ</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Features/5f/35/97/dj.ehemwltq.jpg/600x600bb.jpg" />
+    <desc lang="hu">Mason Storm rendőr hét év kómából ébred, és bosszút esküszik azokon, akik elárulták és megölték a családját.</desc>
+  </programme>
+  <programme start="20261210063342 +0100" stop="20261210063540 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló005S</title>
+  </programme>
+  <programme start="20261210063540 +0100" stop="20261210081340 +0100" channel="retrotv">
+    <title lang="hu">NEKEM 8</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-nekem-8.png" />
+  </programme>
+  <programme start="20261210081340 +0100" stop="20261210081524 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló004</title>
+  </programme>
+  <programme start="20261210081524 +0100" stop="20261210095614 +0100" channel="retrotv">
+    <title lang="hu">A MENEKÜLŐ EMBER (1987)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-menekulo-ember.png" />
+    <desc lang="hu">A jövőben a tévé legnépszerűbb műsora egy halálos üldözéses játék, amelyben a menekülőnek kell túlélnie.</desc>
+  </programme>
+  <programme start="20261210095614 +0100" stop="20261210100018 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló09S</title>
+  </programme>
+  <programme start="20261210100018 +0100" stop="20261210114108 +0100" channel="retrotv">
+    <title lang="hu">ELNÖKCSEMETE</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-elnokcsemete.png" />
+    <desc lang="hu">Egy titkosszolgálati ügynöknek kell vigyáznia az elnök fiára, aki mindenáron bajba akar kerülni.</desc>
+  </programme>
+  <programme start="20261210114108 +0100" stop="20261210114514 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló009S</title>
+  </programme>
+  <programme start="20261210114514 +0100" stop="20261210132459 +0100" channel="retrotv">
+    <title lang="hu">BELEVALÓ PAPAPÓTLÓ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-belevalo-papapotlo.png" />
+  </programme>
+  <programme start="20261210132459 +0100" stop="20261210133027 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló013</title>
+  </programme>
+  <programme start="20261210133027 +0100" stop="20261210152055 +0100" channel="retrotv">
+    <title lang="hu">HÁZIBULI</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-hazibuli.png" />
+    <desc lang="hu">Vic, a párizsi kamaszlány első szerelmét és a felnőtté válás izgalmait éli át, miközben a szülei válása is foglalkoztatja.</desc>
+  </programme>
+  <programme start="20261210152055 +0100" stop="20261210152505 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló010</title>
+  </programme>
+  <programme start="20261210152505 +0100" stop="20261210165529 +0100" channel="retrotv">
+    <title lang="hu">A PÉNZNYELŐ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-penznyelo.png" />
+    <desc lang="hu">Egy fiatal pár álomházat vesz, amelyről kiderül, hogy egy pénztemető: minden szétomlik körülöttük.</desc>
+  </programme>
+  <programme start="20261210165529 +0100" stop="20261210170009 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló011</title>
+  </programme>
+  <programme start="20261210170009 +0100" stop="20261210172325 +0100" channel="retrotv">
+    <title lang="hu">EGY RÉM RENDES CSALÁD, II/16.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/10311.jpg" />
+    <desc lang="hu">Al Bundy, a szerencsétlen cipőeladó és családja mindennapjai a humor és a káosz jegyében.</desc>
+  </programme>
+  <programme start="20261210172325 +0100" stop="20261210173031 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló017</title>
+  </programme>
+  <programme start="20261210173031 +0100" stop="20261210182047 +0100" channel="retrotv">
+    <title lang="hu">A SIMLIS ÉS A SZENDE, III/14.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/8/21190.jpg" />
+    <desc lang="hu">Maddie Hayes, a volt modell és David Addison, a laza magándetektív közösen vezetik a Blue Moon nyomozóirodát.</desc>
+  </programme>
+  <programme start="20261210182047 +0100" stop="20261210182527 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló011</title>
+  </programme>
+  <programme start="20261210182527 +0100" stop="20261210190355 +0100" channel="retrotv">
+    <title lang="hu">VAD ANGYAL, 105.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/42/107373.jpg" />
+    <desc lang="hu">Milagros, az árva lány, aki a gazdag Di Carlo család házában szolgál, és beleszeret a család fiába, Ivóba.</desc>
+  </programme>
+  <programme start="20261210190355 +0100" stop="20261210190521 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló001</title>
+  </programme>
+  <programme start="20261210190521 +0100" stop="20261210190605 +0100" channel="retrotv">
+    <title lang="hu">ESTI MESE</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-esti-mese.png" />
+    <desc lang="hu">Magyar gyermekműsor: esti mese lefekvés előtt, kicsiknek és nagyoknak.</desc>
+  </programme>
+  <programme start="20261210190605 +0100" stop="20261210191404 +0100" channel="retrotv">
+    <title lang="hu">VÍZIPÓK-CSODAPÓK, III/4.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-vizipok-csodapok.png" />
+    <desc lang="hu">Magyar rajzfilmsorozat a Vízipók és barátai kalandjairól a víz alatti világban.</desc>
+  </programme>
+  <programme start="20261210191404 +0100" stop="20261210191456 +0100" channel="retrotv">
+    <title lang="hu">JÓ ÉJSZAKÁT, GYEREKEK!</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-jo-ejszakat-gyerekek.png" />
+    <desc lang="hu">Magyar gyermekműsor: jó éjszakát kívánó esti mese és altató a legkisebbeknek.</desc>
+  </programme>
+  <programme start="20261210191456 +0100" stop="20261210192006 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló012</title>
+  </programme>
+  <programme start="20261210192006 +0100" stop="20261210205645 +0100" channel="retrotv">
+    <title lang="hu">SAKÁLTANYA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-sakaltanya.png" />
+  </programme>
+  <programme start="20261210205645 +0100" stop="20261210210017 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló008</title>
+  </programme>
+  <programme start="20261210210017 +0100" stop="20261210224037 +0100" channel="retrotv">
+    <title lang="hu">APÁCA SHOW</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-apaca-show.png" />
+    <desc lang="hu">Egy énekesnő egy gyilkosság tanúja lesz, és egy apácazárdában rejtik el, ahol fenekestül felforgatja a zárda életét.</desc>
+  </programme>
+  <programme start="20261210224037 +0100" stop="20261210224547 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló012</title>
+  </programme>
+  <programme start="20261210224547 +0100" stop="20261211003243 +0100" channel="retrotv">
+    <title lang="hu">IKREK</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b0/a4/32/b0a432b0-aad0-7fba-3b45-9d9d8521d7b9/twins000pretacom.jpg/600x600bb.jpg" />
+    <desc lang="hu">Két ikertestvér, akiket születésükkor szétválasztottak: az egyik tökéletes, a másik kisstílű szélhámos – és most találkoznak.</desc>
+  </programme>
+  <programme start="20261211003243 +0100" stop="20261211003549 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló007S</title>
+  </programme>
+  <programme start="20261211003549 +0100" stop="20261211023913 +0100" channel="retrotv">
+    <title lang="hu">DIE HARD 2 - MÉG DRÁGÁBB AZ ÉLETED</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-die-hard-2-meg-dragabb-az-eleted.png" />
+    <desc lang="hu">McClane ezúttal egy repülőtéren száll szembe terroristákkal, miközben a felesége gépe a levegőben köröz.</desc>
+  </programme>
+  <programme start="20261211023913 +0100" stop="20261211024515 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló014</title>
+  </programme>
+  <programme start="20261211024515 +0100" stop="20261211043243 +0100" channel="retrotv">
+    <title lang="hu">A HÁZIBULI FOLYTATÓDIK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-hazibuli-folytatodik.png" />
+    <desc lang="hu">Vic, a kamaszlány tovább éli a szerelmek és családi bonyodalmak világát, miközben a felnőtté válás útján jár.</desc>
+  </programme>
+  <programme start="20261211043243 +0100" stop="20261211044053 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló020</title>
+  </programme>
+  <programme start="20261211044053 +0100" stop="20261211054053 +0100" channel="retrotv">
+    <title lang="hu">MŰSORSZÜNET•••</title>
+  </programme>
+  <programme start="20261211045900 +0100" stop="20261211050040 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló003</title>
+  </programme>
+  <programme start="20261211050040 +0100" stop="20261211063104 +0100" channel="retrotv">
+    <title lang="hu">A PÉNZNYELŐ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-penznyelo.png" />
+    <desc lang="hu">Egy fiatal pár álomházat vesz, amelyről kiderül, hogy egy pénztemető: minden szétomlik körülöttük.</desc>
+  </programme>
+  <programme start="20261211063104 +0100" stop="20261211064020 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló022</title>
+  </programme>
+  <programme start="20261211064020 +0100" stop="20261211081659 +0100" channel="retrotv">
+    <title lang="hu">SAKÁLTANYA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-sakaltanya.png" />
+  </programme>
+  <programme start="20261211081659 +0100" stop="20261211082031 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló008</title>
+  </programme>
+  <programme start="20261211082031 +0100" stop="20261211100051 +0100" channel="retrotv">
+    <title lang="hu">APÁCA SHOW</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-apaca-show.png" />
+    <desc lang="hu">Egy énekesnő egy gyilkosság tanúja lesz, és egy apácazárdában rejtik el, ahol fenekestül felforgatja a zárda életét.</desc>
+  </programme>
+  <programme start="20261211100051 +0100" stop="20261211100501 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló010</title>
+  </programme>
+  <programme start="20261211100501 +0100" stop="20261211115157 +0100" channel="retrotv">
+    <title lang="hu">IKREK</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b0/a4/32/b0a432b0-aad0-7fba-3b45-9d9d8521d7b9/twins000pretacom.jpg/600x600bb.jpg" />
+    <desc lang="hu">Két ikertestvér, akiket születésükkor szétválasztottak: az egyik tökéletes, a másik kisstílű szélhámos – és most találkoznak.</desc>
+  </programme>
+  <programme start="20261211115157 +0100" stop="20261211120007 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló020</title>
+  </programme>
+  <programme start="20261211120007 +0100" stop="20261211134735 +0100" channel="retrotv">
+    <title lang="hu">A HÁZIBULI FOLYTATÓDIK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-hazibuli-folytatodik.png" />
+    <desc lang="hu">Vic, a kamaszlány tovább éli a szerelmek és családi bonyodalmak világát, miközben a felnőtté válás útján jár.</desc>
+  </programme>
+  <programme start="20261211134735 +0100" stop="20261211135545 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló020</title>
+  </programme>
+  <programme start="20261211135545 +0100" stop="20261211153026 +0100" channel="retrotv">
+    <title lang="hu">TOR-TÚRA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-tor-tura.png" />
+    <desc lang="hu">Nick, aki utálja a gyerekeket, elhatározza, hogy elnyeri Suzanne szívét, ezért vállalja, hogy elviszi két rosszcsont gyerekét Portlandből Vancouverbe. Az út kész katasztrófa.</desc>
+  </programme>
+  <programme start="20261211153026 +0100" stop="20261211153536 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló012</title>
+  </programme>
+  <programme start="20261211153536 +0100" stop="20261211165626 +0100" channel="retrotv">
+    <title lang="hu">A HETEDIK TESTVÉR</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-hetedik-testver.png" />
+    <desc lang="hu">Vacak, a kiskutya gazdájától elszakadva az erdőben hét állatbarátra lel, akik testvérükké fogadják. Együtt néznek szembe az erdő veszélyeivel és az ember fenyegetésével.</desc>
+  </programme>
+  <programme start="20261211165626 +0100" stop="20261211170032 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló009S</title>
+  </programme>
+  <programme start="20261211170032 +0100" stop="20261211172339 +0100" channel="retrotv">
+    <title lang="hu">EGY RÉM RENDES CSALÁD, II/17.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/10311.jpg" />
+    <desc lang="hu">Al Bundy, a szerencsétlen cipőeladó és családja mindennapjai a humor és a káosz jegyében.</desc>
+  </programme>
+  <programme start="20261211172339 +0100" stop="20261211173009 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló015S</title>
+  </programme>
+  <programme start="20261211173009 +0100" stop="20261211181947 +0100" channel="retrotv">
+    <title lang="hu">A SIMLIS ÉS A SZENDE, III/15.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/8/21190.jpg" />
+    <desc lang="hu">Maddie Hayes, a volt modell és David Addison, a laza magándetektív közösen vezetik a Blue Moon nyomozóirodát.</desc>
+  </programme>
+  <programme start="20261211181947 +0100" stop="20261211182515 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló013</title>
+  </programme>
+  <programme start="20261211182515 +0100" stop="20261211190445 +0100" channel="retrotv">
+    <title lang="hu">VAD ANGYAL, 106.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/42/107373.jpg" />
+    <desc lang="hu">Milagros, az árva lány, aki a gazdag Di Carlo család házában szolgál, és beleszeret a család fiába, Ivóba.</desc>
+  </programme>
+  <programme start="20261211190445 +0100" stop="20261211191013 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló013</title>
+  </programme>
+  <programme start="20261211191013 +0100" stop="20261211191057 +0100" channel="retrotv">
+    <title lang="hu">ESTI MESE</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-esti-mese.png" />
+    <desc lang="hu">Magyar gyermekműsor: esti mese lefekvés előtt, kicsiknek és nagyoknak.</desc>
+  </programme>
+  <programme start="20261211191057 +0100" stop="20261211191752 +0100" channel="retrotv">
+    <title lang="hu">VÍZIPÓK-CSODAPÓK, III/5.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-vizipok-csodapok.png" />
+    <desc lang="hu">Magyar rajzfilmsorozat a Vízipók és barátai kalandjairól a víz alatti világban.</desc>
+  </programme>
+  <programme start="20261211191752 +0100" stop="20261211191844 +0100" channel="retrotv">
+    <title lang="hu">JÓ ÉJSZAKÁT, GYEREKEK!</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-jo-ejszakat-gyerekek.png" />
+    <desc lang="hu">Magyar gyermekműsor: jó éjszakát kívánó esti mese és altató a legkisebbeknek.</desc>
+  </programme>
+  <programme start="20261211191844 +0100" stop="20261211192028 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló004</title>
+  </programme>
+  <programme start="20261211192028 +0100" stop="20261211205604 +0100" channel="retrotv">
+    <title lang="hu">GAGYI LOVAG</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Music/87/91/6e/mzi.bnnmlkau.jpg/600x600bb.jpg" />
+    <desc lang="hu">Jamal, a középkori témapark alkalmazottja egy baleset után a 14. századi Angliában ébred. Modern tudásával és dumájával a lázadók oldalán keveredik bele a király elleni harcba.</desc>
+  </programme>
+  <programme start="20261211205604 +0100" stop="20261211210014 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló010</title>
+  </programme>
+  <programme start="20261211210014 +0100" stop="20261211220109 +0100" channel="retrotv">
+    <title lang="hu">CSAK A ZENE VAN...: CHARLIE AKUSZTIK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csak-a-zene-van-charlie-akusztik.png" />
+    <desc lang="hu">Akusztikus zenei műsor Charlie előadásában, élő zenével és beszélgetéssel.</desc>
+  </programme>
+  <programme start="20261211220109 +0100" stop="20261211220519 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló010</title>
+  </programme>
+  <programme start="20261211220519 +0100" stop="20261212001307 +0100" channel="retrotv">
+    <title lang="hu">CAPE FEAR - A RETTEGÉS FOKA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-cape-fear-a-retteges-foka.png" />
+    <desc lang="hu">Max Cady, a frissen szabadult elítélt bosszút esküszik az ügyvéd ellen, aki szerinte elárulta. A férfi és családja rémálommá váló zaklatás célpontjává válik.</desc>
+  </programme>
+  <programme start="20261212001307 +0100" stop="20261212001505 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló005S</title>
+  </programme>
+  <programme start="20261212001505 +0100" stop="20261212020053 +0100" channel="retrotv">
+    <title lang="hu">BÍBOR FOLYÓK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bibor-folyok.png" />
+    <desc lang="hu">Niémans felügyelő egy elszigetelt egyetemi városban történt brutális gyilkosság ügyében nyomoz, ahol a nyomok egy sötét titokra és egy másik, hasonló esetre vezetnek.</desc>
+  </programme>
+  <programme start="20261212020053 +0100" stop="20261212020503 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló010</title>
+  </programme>
+  <programme start="20261212020503 +0100" stop="20261212040516 +0100" channel="retrotv">
+    <title lang="hu">PENGE</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-penge.png" />
+    <desc lang="hu">Blade, a félig ember, félig vámpír harcos a vámpírok ellen küzd, akik az emberiség leigázására készülnek. Egy ősi szertartás megállításához egy hematológusnő segítségére van szüksége.</desc>
+  </programme>
+  <programme start="20261212040516 +0100" stop="20261212041026 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló012</title>
+  </programme>
+  <programme start="20261212041026 +0100" stop="20261212051026 +0100" channel="retrotv">
+    <title lang="hu">MŰSORSZÜNET•••</title>
+  </programme>
+  <programme start="20261210090700 +0100" stop="20261210180017 +0100" channel="besthits">
+    <title lang="hu">BEST MIX</title>
+  </programme>
+  <programme start="20261210180017 +0100" stop="20261210180231 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261210180231 +0100" stop="20261210201840 +0100" channel="besthits">
+    <title lang="hu">SZTÁRBAN SZTÁR, VIII/9.</title>
+  </programme>
+  <programme start="20261210201840 +0100" stop="20261210202054 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261210202054 +0100" stop="20261210210611 +0100" channel="besthits">
+    <title lang="hu">KLIPP ARENA RETRO GIGAMIX 4.</title>
+  </programme>
+  <programme start="20261210210611 +0100" stop="20261210211049 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261210211049 +0100" stop="20261210222249 +0100" channel="besthits">
+    <title lang="hu">MIX AKTÁK: MAGYAR RETRO '90s VOL. 1</title>
+  </programme>
+  <programme start="20261210222249 +0100" stop="20261210222503 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261210222503 +0100" stop="20261211003356 +0100" channel="besthits">
+    <title lang="hu">BAGOSSY BROTHERS COMPANY KONCERT - MVM DOME 2025 (4K)</title>
+  </programme>
+  <programme start="20261211003356 +0100" stop="20261211003610 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261211003610 +0100" stop="20261211092927 +0100" channel="besthits">
+    <title lang="hu">BEST MIX</title>
+  </programme>
+  <programme start="20261211092927 +0100" stop="20261211093141 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261211093200 +0100" stop="20261211101717 +0100" channel="besthits">
+    <title lang="hu">KLIPP ARENA RETRO GIGAMIX 4.</title>
+  </programme>
+  <programme start="20261211101717 +0100" stop="20261211101931 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261211101931 +0100" stop="20261211113131 +0100" channel="besthits">
+    <title lang="hu">MIX AKTÁK: MAGYAR RETRO '90s VOL. 1</title>
+  </programme>
+  <programme start="20261211113131 +0100" stop="20261211113609 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261211113609 +0100" stop="20261211202926 +0100" channel="besthits">
+    <title lang="hu">BEST MIX</title>
+  </programme>
+  <programme start="20261211202926 +0100" stop="20261211203140 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261211203140 +0100" stop="20261211211708 +0100" channel="besthits">
+    <title lang="hu">KLIPP ARENA RETRO GIGAMIX 5.</title>
+  </programme>
+  <programme start="20261211211708 +0100" stop="20261211211922 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261211211922 +0100" stop="20261211220942 +0100" channel="besthits">
+    <title lang="hu">MIX AKTÁK: MAGYAR RETRO '90s VOL. 2</title>
+  </programme>
+  <programme start="20261211220942 +0100" stop="20261211221420 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261211221420 +0100" stop="20261211235014 +0100" channel="besthits">
+    <title lang="hu">CSAK A ZENE VAN...: SCOOTER KONCERT 2013</title>
+  </programme>
+  <programme start="20261211235014 +0100" stop="20261211235452 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261211235452 +0100" stop="20261212084809 +0100" channel="besthits">
+    <title lang="hu">BEST MIX</title>
+  </programme>
+  <programme start="20261212084809 +0100" stop="20261212085023 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261210060900 +0100" stop="20261210070734 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/43.</title>
+  </programme>
+  <programme start="20261210070734 +0100" stop="20261210080750 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/46.</title>
+  </programme>
+  <programme start="20261210080750 +0100" stop="20261210090844 +0100" channel="vivatv">
+    <title lang="hu">VIVA ITTHON 2026/37.</title>
+  </programme>
+  <programme start="20261210090844 +0100" stop="20261210094516 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 11.</title>
+  </programme>
+  <programme start="20261210094516 +0100" stop="20261210110114 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/37.</title>
+  </programme>
+  <programme start="20261210110114 +0100" stop="20261210120154 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/37. + MIXER</title>
+  </programme>
+  <programme start="20261210120154 +0100" stop="20261210130327 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/50.</title>
+  </programme>
+  <programme start="20261210130327 +0100" stop="20261210140605 +0100" channel="vivatv">
+    <title lang="hu">VIVA CLUB ROTATION 2026/38.</title>
+  </programme>
+  <programme start="20261210140605 +0100" stop="20261210144237 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 11.</title>
+  </programme>
+  <programme start="20261210144237 +0100" stop="20261210154345 +0100" channel="vivatv">
+    <title lang="hu">VIVA - 1ÓRA- COMET 2026 JELÖLTEK</title>
+  </programme>
+  <programme start="20261210154345 +0100" stop="20261210160807 +0100" channel="vivatv">
+    <title lang="hu">VIVA FRISS 2026/44.</title>
+  </programme>
+  <programme start="20261210160807 +0100" stop="20261210170940 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/50.</title>
+  </programme>
+  <programme start="20261210170940 +0100" stop="20261210174529 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/50.</title>
+  </programme>
+  <programme start="20261210174529 +0100" stop="20261210190127 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/37.</title>
+  </programme>
+  <programme start="20261210190127 +0100" stop="20261210193759 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 11.</title>
+  </programme>
+  <programme start="20261210193759 +0100" stop="20261210200727 +0100" channel="vivatv">
+    <title lang="hu">VIVA ROAD MOVIE 3. - KELEMEN KABÁTBAN</title>
+  </programme>
+  <programme start="20261210200727 +0100" stop="20261210210313 +0100" channel="vivatv">
+    <title lang="hu">VIVA - ELVISZLEK MAGAMMAL 2.: IVÁN (IVAN &amp; THE PARAZOL)</title>
+  </programme>
+  <programme start="20261210210313 +0100" stop="20261210220407 +0100" channel="vivatv">
+    <title lang="hu">VIVA ITTHON 2026/37.</title>
+  </programme>
+  <programme start="20261210220407 +0100" stop="20261210230436 +0100" channel="vivatv">
+    <title lang="hu">VIVA CLUB ROTATION 2026/39.</title>
+  </programme>
+  <programme start="20261210230436 +0100" stop="20261211000516 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/37. + MIXER</title>
+  </programme>
+  <programme start="20261211000516 +0100" stop="20261211004105 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/50.</title>
+  </programme>
+  <programme start="20261211004105 +0100" stop="20261211015703 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/37.</title>
+  </programme>
+  <programme start="20261211015703 +0100" stop="20261211025903 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/41.</title>
+  </programme>
+  <programme start="20261211025903 +0100" stop="20261211040256 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/42.</title>
+  </programme>
+  <programme start="20261211040256 +0100" stop="20261211050211 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/49.</title>
+  </programme>
+  <programme start="20261211050211 +0100" stop="20261211060652 +0100" channel="vivatv">
+    <title lang="hu">VIVA TRIPLA 2026/48.</title>
+  </programme>
+  <programme start="20261211060700 +0100" stop="20261211071112 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/47.</title>
+  </programme>
+  <programme start="20261211071112 +0100" stop="20261211074050 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/49.</title>
+  </programme>
+  <programme start="20261211074050 +0100" stop="20261211084253 +0100" channel="vivatv">
+    <title lang="hu">VIVA ITTHON 2026/38.</title>
+  </programme>
+  <programme start="20261211084253 +0100" stop="20261211090715 +0100" channel="vivatv">
+    <title lang="hu">VIVA FRISS 2026/44.</title>
+  </programme>
+  <programme start="20261211090715 +0100" stop="20261211094123 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 12.</title>
+  </programme>
+  <programme start="20261211094123 +0100" stop="20261211105745 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/38.</title>
+  </programme>
+  <programme start="20261211105745 +0100" stop="20261211115715 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/38.</title>
+  </programme>
+  <programme start="20261211115715 +0100" stop="20261211130101 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/37.</title>
+  </programme>
+  <programme start="20261211130101 +0100" stop="20261211140130 +0100" channel="vivatv">
+    <title lang="hu">VIVA CLUB ROTATION 2026/39.</title>
+  </programme>
+  <programme start="20261211140130 +0100" stop="20261211143538 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 12.</title>
+  </programme>
+  <programme start="20261211143538 +0100" stop="20261211153359 +0100" channel="vivatv">
+    <title lang="hu">VIVA - 1ÓRA- ÁLARCOS ÉNEKESEK</title>
+  </programme>
+  <programme start="20261211153359 +0100" stop="20261211163745 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/37.</title>
+  </programme>
+  <programme start="20261211163745 +0100" stop="20261211174001 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/37.</title>
+  </programme>
+  <programme start="20261211174001 +0100" stop="20261211185623 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/38.</title>
+  </programme>
+  <programme start="20261211185623 +0100" stop="20261211193031 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 12.</title>
+  </programme>
+  <programme start="20261211193031 +0100" stop="20261211200000 +0100" channel="vivatv">
+    <title lang="hu">VIVA ROAD MOVIE 4. - HORVÁTH TAMÁS</title>
+  </programme>
+  <programme start="20261211200000 +0100" stop="20261211205826 +0100" channel="vivatv">
+    <title lang="hu">VIVA - ELVISZLEK MAGAMMAL 3.: HIEN</title>
+  </programme>
+  <programme start="20261211205826 +0100" stop="20261211220029 +0100" channel="vivatv">
+    <title lang="hu">VIVA ITTHON 2026/38.</title>
+  </programme>
+  <programme start="20261211220029 +0100" stop="20261211230341 +0100" channel="vivatv">
+    <title lang="hu">VIVA CLUB ROTATION 2026/41.</title>
+  </programme>
+  <programme start="20261211230341 +0100" stop="20261212000311 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/38.</title>
+  </programme>
+  <programme start="20261212000311 +0100" stop="20261212010527 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/37.</title>
+  </programme>
+  <programme start="20261212010527 +0100" stop="20261212022149 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/38.</title>
+  </programme>
+  <programme start="20261212022149 +0100" stop="20261212032533 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/43.</title>
+  </programme>
+  <programme start="20261212032533 +0100" stop="20261212042243 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/44.</title>
+  </programme>
+  <programme start="20261212042243 +0100" stop="20261212052213 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/38.</title>
+  </programme>
+  <programme start="20261212052213 +0100" stop="20261212062931 +0100" channel="vivatv">
+    <title lang="hu">VIVA - 1ÓRA - TAYLOR VS. KATY</title>
+  </programme>
+  <programme start="20261210080000 +0100" stop="20261210095529 +0100" channel="cinemaster4k">
+    <title lang="hu">IDŐVONAL (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-idovonal.png" />
+    <desc lang="hu">Egy régészcsoport a középkorba utazik vissza az időben, hogy megmentse professzorukat, de a múlt veszélyesebb, mint gondolták.</desc>
+  </programme>
+  <programme start="20261210095529 +0100" stop="20261210100031 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261210100031 +0100" stop="20261210114833 +0100" channel="cinemaster4k">
+    <title lang="hu">TÖRÉSVONAL (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-toresvonal.png" />
+    <desc lang="hu">Egy hatalmas földrengés rázza meg Kaliforniát, és egy mentőpilóta mindent megtesz, hogy megmentse a családját.</desc>
+  </programme>
+  <programme start="20261210114833 +0100" stop="20261210115017 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló004</title>
+  </programme>
+  <programme start="20261210115017 +0100" stop="20261210133823 +0100" channel="cinemaster4k">
+    <title lang="hu">DEADPOOL (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-deadpool.png" />
+    <desc lang="hu">Wade Wilson, a szájhős zsoldos szuperképességekre tesz szert, és Deadpoolként, piros ruhában, kíméletlen humorral vág vissza azokon, akik tönkretették az életét.</desc>
+  </programme>
+  <programme start="20261210133823 +0100" stop="20261210134003 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló003</title>
+  </programme>
+  <programme start="20261210134003 +0100" stop="20261210153432 +0100" channel="cinemaster4k">
+    <title lang="hu">E.T. - A FÖLDÖNKÍVÜLI (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-e-t-a-foldonkivuli.png" />
+    <desc lang="hu">Egy kisfiú összebarátkozik egy barátságos földönkívülivel, akit a kertjében talált, és segít neki hazajutni.</desc>
+  </programme>
+  <programme start="20261210153432 +0100" stop="20261210153556 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló002</title>
+  </programme>
+  <programme start="20261210153556 +0100" stop="20261210171312 +0100" channel="cinemaster4k">
+    <title lang="hu">HULLAJÓ (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-hullajo.png" />
+    <desc lang="hu">Egy kisvárosi szépségverseny résztvevői között halálos rivalizálás alakul ki, ahol a győzelemért bármit megtesznek.</desc>
+  </programme>
+  <programme start="20261210171312 +0100" stop="20261210171518 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261210171518 +0100" stop="20261210184726 +0100" channel="cinemaster4k">
+    <title lang="hu">FORRÁSPONT (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-forraspont.png" />
+    <desc lang="hu">Egy londoni étterem konyhájában egyetlen feszült este alatt minden a feje tetejére áll, miközben a séf próbálja összetartani a csapatát.</desc>
+  </programme>
+  <programme start="20261210184726 +0100" stop="20261210185002 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM2_Ajánló006</title>
+  </programme>
+  <programme start="20261210185002 +0100" stop="20261210205308 +0100" channel="cinemaster4k">
+    <title lang="hu">GODZILLA (4K)</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fd/3f/e5/fd3fe55f-0912-a6fc-64b5-a855539693ee/e19bc2f4-11e0-4173-b912-7d88bead8d61_MV_2024_GODZILLA_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/600x600bb.jpg" />
+    <desc lang="hu">A legendás óriásszörny, Godzilla visszatér, és az emberiségnek szembe kell néznie a pusztító erővel.</desc>
+  </programme>
+  <programme start="20261210205308 +0100" stop="20261210210018 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló015</title>
+  </programme>
+  <programme start="20261210210018 +0100" stop="20261210230236 +0100" channel="cinemaster4k">
+    <title lang="hu">ÍTÉLETNAP (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-iteletnap.png" />
+  </programme>
+  <programme start="20261210230236 +0100" stop="20261210230506 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló006</title>
+  </programme>
+  <programme start="20261210230506 +0100" stop="20261211011253 +0100" channel="cinemaster4k">
+    <title lang="hu">DEADPOOL ÉS ROZSOMÁK (4K)</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6b/c3/35/6bc33533-9f59-363b-df84-8c858595392d/DIS_DEADPOOL_AND_WOLVERINE_TH_ITUNES_WW_ARTWORK_EN_2000x3000_4HJSXI000008GS.lsr/600x600bb.jpg" />
+    <desc lang="hu">Deadpool és Rozsomák kénytelenek összefogni, hogy megmentsék a saját világukat – miközben egymást sem kímélik.</desc>
+  </programme>
+  <programme start="20261211011253 +0100" stop="20261211011523 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló006</title>
+  </programme>
+  <programme start="20261211011523 +0100" stop="20261211051109 +0100" channel="cinemaster4k">
+    <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 7. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-vilag-legszebb-tajai.png" />
+    <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261211051109 +0100" stop="20261211061251 +0100" channel="cinemaster4k">
+    <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 6. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-vilag-legszebb-tajai.png" />
+    <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261211061251 +0100" stop="20261211071305 +0100" channel="cinemaster4k">
+    <title lang="hu">CSODÁLATOS TÁJAK - NÉMETORSZÁG (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csodalatos-tajak-nemetorszag.png" />
+    <desc lang="hu">Természetfilm Németország legszebb tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261211071305 +0100" stop="20261211071511 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261211071511 +0100" stop="20261211075612 +0100" channel="cinemaster4k">
+    <title lang="hu">CSODÁLATOS TERMÉSZET, 4. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csodalatos-termeszet.png" />
+    <desc lang="hu">Természetfilm a Föld csodálatos élővilágáról és tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261211075612 +0100" stop="20261211080020 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+  <programme start="20261211080000 +0100" stop="20261211093208 +0100" channel="cinemaster4k">
+    <title lang="hu">FORRÁSPONT (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-forraspont.png" />
+    <desc lang="hu">Egy londoni étterem konyhájában egyetlen feszült este alatt minden a feje tetejére áll, miközben a séf próbálja összetartani a csapatát.</desc>
+  </programme>
+  <programme start="20261211093208 +0100" stop="20261211093542 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló007</title>
+  </programme>
+  <programme start="20261211093542 +0100" stop="20261211113848 +0100" channel="cinemaster4k">
+    <title lang="hu">GODZILLA (4K)</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fd/3f/e5/fd3fe55f-0912-a6fc-64b5-a855539693ee/e19bc2f4-11e0-4173-b912-7d88bead8d61_MV_2024_GODZILLA_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/600x600bb.jpg" />
+    <desc lang="hu">A legendás óriásszörny, Godzilla visszatér, és az emberiségnek szembe kell néznie a pusztító erővel.</desc>
+  </programme>
+  <programme start="20261211113848 +0100" stop="20261211114032 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló004</title>
+  </programme>
+  <programme start="20261211114032 +0100" stop="20261211134250 +0100" channel="cinemaster4k">
+    <title lang="hu">ÍTÉLETNAP (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-iteletnap.png" />
+  </programme>
+  <programme start="20261211134250 +0100" stop="20261211134520 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló006</title>
+  </programme>
+  <programme start="20261211134520 +0100" stop="20261211155307 +0100" channel="cinemaster4k">
+    <title lang="hu">DEADPOOL ÉS ROZSOMÁK (4K)</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6b/c3/35/6bc33533-9f59-363b-df84-8c858595392d/DIS_DEADPOOL_AND_WOLVERINE_TH_ITUNES_WW_ARTWORK_EN_2000x3000_4HJSXI000008GS.lsr/600x600bb.jpg" />
+    <desc lang="hu">Deadpool és Rozsomák kénytelenek összefogni, hogy megmentsék a saját világukat – miközben egymást sem kímélik.</desc>
+  </programme>
+  <programme start="20261211155307 +0100" stop="20261211155513 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261211155513 +0100" stop="20261211173407 +0100" channel="cinemaster4k">
+    <title lang="hu">LÉLEKRABLÓ (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-lelekrablo.png" />
+    <desc lang="hu">Egy katona hazatér, és egy titokzatos szert fedez fel, amely az embereket akarat nélküli bábokká változtatja. Hogy megmentse szeretteit, szembe kell szállnia a háttérben álló erőkkel.</desc>
+  </programme>
+  <programme start="20261211173407 +0100" stop="20261211173533 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló001</title>
+  </programme>
+  <programme start="20261211173533 +0100" stop="20261211190709 +0100" channel="cinemaster4k">
+    <title lang="hu">LÉGCSAVAR (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-legcsavar.png" />
+    <desc lang="hu">Kyle Pratt egy repülőgépen ébred, és kislánya, Julia eltűnt a fedélzetről. A személyzet szerint a kislány sosem szállt fel, Kyle pedig kétségbeesetten keresi az igazságot.</desc>
+  </programme>
+  <programme start="20261211190709 +0100" stop="20261211191043 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló007</title>
+  </programme>
+  <programme start="20261211191043 +0100" stop="20261211205603 +0100" channel="cinemaster4k">
+    <title lang="hu">MERÜLÉS A FÉLELEMBE (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-merules-a-felelembe.png" />
+    <desc lang="hu">1943-ban a Tiger Shark tengeralattjáró egy mentőakció során rejtélyes jelenségekkel találkozik a mélyben. A legénység tagjai egymás után vesznek oda, és a félelem úrrá lesz a hajón.</desc>
+  </programme>
+  <programme start="20261211205603 +0100" stop="20261211210011 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+  <programme start="20261211210011 +0100" stop="20261211224126 +0100" channel="cinemaster4k">
+    <title lang="hu">A MASZK (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-maszk.png" />
+    <desc lang="hu">Stanley Ipkiss, a félénk banki alkalmazott egy ősi maszkra bukkan, amely zöld arcú, fékezhetetlen figurává változtatja. Az új énje felforgatja a város életét és egy gengszter terveit.</desc>
+  </programme>
+  <programme start="20261211224126 +0100" stop="20261211224534 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+  <programme start="20261211224534 +0100" stop="20261212003356 +0100" channel="cinemaster4k">
+    <title lang="hu">SZIKLÁK SZEME (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-sziklak-szeme.png" />
+    <desc lang="hu">Egy család autója lerobban a sivatagban, egy elhagyatott kísérleti területen. A környéken élő eltorzult mutánsok kegyetlen vadászatot indítanak ellenük.</desc>
+  </programme>
+  <programme start="20261212003356 +0100" stop="20261212003536 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló003</title>
+  </programme>
+  <programme start="20261212003536 +0100" stop="20261212024429 +0100" channel="cinemaster4k">
+    <title lang="hu">BAGOSSY BROTHERS COMPANY KONCERT - MVM DOME 2025 (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bagossy-brothers-company-koncert-mvm-dome-2025.png" />
+    <desc lang="hu">A Bagossy Brothers Company nagyszabású koncertje az MVM Dome-ból, 2025-ből.</desc>
+  </programme>
+  <programme start="20261212024429 +0100" stop="20261212024553 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló002</title>
+  </programme>
+  <programme start="20261212024553 +0100" stop="20261212064021 +0100" channel="cinemaster4k">
+    <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 8. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-vilag-legszebb-tajai.png" />
+    <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261212064021 +0100" stop="20261212071538 +0100" channel="cinemaster4k">
+    <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 3. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-vilag-legszebb-tajai.png" />
+    <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261212071538 +0100" stop="20261212075639 +0100" channel="cinemaster4k">
+    <title lang="hu">CSODÁLATOS TERMÉSZET, 4. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csodalatos-termeszet.png" />
+    <desc lang="hu">Természetfilm a Föld csodálatos élővilágáról és tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261212075639 +0100" stop="20261212080047 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+</tv>
