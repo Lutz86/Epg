@@ -18,62 +18,6 @@
   <channel id="cinemaster4k">
     <display-name>Cinemaster 4K</display-name>
   </channel>
-  <programme start="20261210045900 +0100" stop="20261210050026 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló001</title>
-  </programme>
-  <programme start="20261210045900 +0100" stop="20261210050024 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló002</title>
-  </programme>
-  <programme start="20261210045900 +0100" stop="20261210050040 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló003</title>
-  </programme>
-  <programme start="20261210050024 +0100" stop="20261210070942 +0100" channel="cinemaster2">
-    <title lang="hu">A SZÉPSÉG ÉS A SZÖRNYETEG</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-szepseg-es-a-szornyeteg.png" />
-    <desc lang="hu">Belle önként vállalja, hogy a szörnyeteg kastélyában marad apja helyett, és lassan ráébred, hogy az ijesztő külső mögött érző szív rejtőzik.
-Év: 1991 | Szereplők: Paige O'Hara, Robby Benson, Richard White, Jerry Orbach, David Ogden Stiers</desc>
-    <credits>
-      <actor>Paige O'Hara</actor>
-      <actor>Robby Benson</actor>
-      <actor>Richard White</actor>
-      <actor>Jerry Orbach</actor>
-      <actor>David Ogden Stiers</actor>
-    </credits>
-    <date>1991</date>
-  </programme>
-  <programme start="20261210050026 +0100" stop="20261210072928 +0100" channel="cinemaster">
-    <title lang="hu">HOLTODIGLAN</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-holtodiglan.png" />
-    <desc lang="hu">Egy férfi felesége nyomtalanul eltűnik a házassági évfordulójukon, és a nyomozás során egyre gyanúsabbá válik maga a férj.
-Év: 2014 | Korhatár: 18 | Szereplők: Ben Affleck, Rosamund Pike, Neil Patrick Harris, Tyler Perry, Carrie Coon</desc>
-    <credits>
-      <actor>Ben Affleck</actor>
-      <actor>Rosamund Pike</actor>
-      <actor>Neil Patrick Harris</actor>
-      <actor>Tyler Perry</actor>
-      <actor>Carrie Coon</actor>
-    </credits>
-    <date>2014</date>
-    <rating>
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261210050040 +0100" stop="20261210063342 +0100" channel="retrotv">
-    <title lang="hu">A KEMÉNYFEJŰ</title>
-    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Features/5f/35/97/dj.ehemwltq.jpg/600x600bb.jpg" />
-    <desc lang="hu">Mason Storm rendőr hét év kómából ébred, és bosszút esküszik azokon, akik elárulták és megölték a családját.
-Év: 1990 | Korhatár: 18 | Szereplők: Steven Seagal, Kelly LeBrock, William Sadler, Frederick Coffin</desc>
-    <credits>
-      <actor>Steven Seagal</actor>
-      <actor>Kelly LeBrock</actor>
-      <actor>William Sadler</actor>
-      <actor>Frederick Coffin</actor>
-    </credits>
-    <date>1990</date>
-    <rating>
-      <value>18</value>
-    </rating>
-  </programme>
   <programme start="20261210060900 +0100" stop="20261210070734 +0100" channel="vivatv">
     <title lang="hu">VIVA - AKKOR ÉS MOST 2026/43.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-akkor-es-most.png" />
@@ -2305,25 +2249,1536 @@
   <programme start="20261212045016 +0100" stop="20261212055016 +0100" channel="cinemaster2">
     <title lang="hu">MŰSORSZÜNET••</title>
   </programme>
+  <programme start="20261212045900 +0100" stop="20261212050026 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló001</title>
+  </programme>
+  <programme start="20261212045900 +0100" stop="20261212055900 +0100" channel="cinemaster2">
+    <title lang="hu">MŰSORSZÜNET••</title>
+  </programme>
+  <programme start="20261212045900 +0100" stop="20261212050040 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló003</title>
+  </programme>
+  <programme start="20261212050026 +0100" stop="20261212065102 +0100" channel="cinemaster">
+    <title lang="hu">AZ OLASZ MELÓ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-az-olasz-melo.png" />
+    <desc lang="hu">Charlie Croker és csapata egy merész aranyrablást hajt végre Velencében, de egyik társuk elárulja őket. A csapat bosszút esküszik, és Los Angelesben egy újabb, még vakmerőbb akcióval vág vissza.
+Év: 2003 | Korhatár: 12 | Szereplők: Mark Wahlberg, Charlize Theron, Edward Norton, Seth Green, Jason Statham</desc>
+    <credits>
+      <actor>Mark Wahlberg</actor>
+      <actor>Charlize Theron</actor>
+      <actor>Edward Norton</actor>
+      <actor>Seth Green</actor>
+      <actor>Jason Statham</actor>
+    </credits>
+    <date>2003</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212050040 +0100" stop="20261212063521 +0100" channel="retrotv">
+    <title lang="hu">TOR-TÚRA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-tor-tura.png" />
+    <desc lang="hu">Nick, aki utálja a gyerekeket, elhatározza, hogy elnyeri Suzanne szívét, ezért vállalja, hogy elviszi két rosszcsont gyerekét Portlandből Vancouverbe. Az út kész katasztrófa.
+Év: 2005 | Szereplők: Ice Cube, Nia Long, Jay Mohr, Tracy Morgan</desc>
+    <credits>
+      <actor>Ice Cube</actor>
+      <actor>Nia Long</actor>
+      <actor>Jay Mohr</actor>
+      <actor>Tracy Morgan</actor>
+    </credits>
+    <date>2005</date>
+  </programme>
   <programme start="20261212052213 +0100" stop="20261212062931 +0100" channel="vivatv">
     <title lang="hu">VIVA - 1ÓRA - TAYLOR VS. KATY</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-1ora-taylor-vs-katy.png" />
     <desc lang="hu">Egy óra Taylor Swift és Katy Perry zenéjével, egymás mellé állítva a két popsztár legnagyobb slágereit.</desc>
+  </programme>
+  <programme start="20261212055900 +0100" stop="20261212060024 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261212060024 +0100" stop="20261212062322 +0100" channel="cinemaster2">
+    <title lang="hu">BALU KAPITÁNY KALANDJAI, 41.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/f09SsTz601arozDN0aibMG9Zc96.jpg" />
+    <desc lang="hu">Kövesd az elhagyatott vidékekre Balu kapitányt, a 12 éves navigátorát, Kitet, a főnököt, Rebecca Cunninghamet, és a csapat többi tagját a kalandok során és a légikalózokkal vívott csatákon át, csodálatos kincsek nyomában!
+Év: 1990 | Korhatár: 12 | Szereplők: Ed Gilbert, Sally Struthers</desc>
+    <credits>
+      <actor>Ed Gilbert</actor>
+      <actor>Sally Struthers</actor>
+    </credits>
+    <date>1990</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212062322 +0100" stop="20261212062446 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261212062446 +0100" stop="20261212063654 +0100" channel="cinemaster2">
+    <title lang="hu">DINI, A KIS DINOSZAURUSZ I/3.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-dini-a-kis-dinoszaurusz.jpg" />
+    <desc lang="hu">Dini, a barátságos kis dinoszaurusz és emberi barátai kalandjai az őskori völgyben.
+Év: 1989 | Szereplők: S. Scott Bullock, Frank Welker, Anndi McAfee, R.J. Williams, Sterling Holloway</desc>
+    <credits>
+      <actor>S. Scott Bullock</actor>
+      <actor>Frank Welker</actor>
+      <actor>Anndi McAfee</actor>
+      <actor>R.J. Williams</actor>
+      <actor>Sterling Holloway</actor>
+    </credits>
+    <date>1989</date>
+  </programme>
+  <programme start="20261212063000 +0100" stop="20261212072918 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/35.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-akkor-es-most.png" />
+    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261212063521 +0100" stop="20261212064031 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló012</title>
+  </programme>
+  <programme start="20261212063654 +0100" stop="20261212064902 +0100" channel="cinemaster2">
+    <title lang="hu">DINI, A KIS DINOSZAURUSZ I/4.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-dini-a-kis-dinoszaurusz.jpg" />
+    <desc lang="hu">Dini, a barátságos kis dinoszaurusz és emberi barátai kalandjai az őskori völgyben.
+Év: 1989 | Szereplők: S. Scott Bullock, Frank Welker, Anndi McAfee, R.J. Williams, Sterling Holloway</desc>
+    <credits>
+      <actor>S. Scott Bullock</actor>
+      <actor>Frank Welker</actor>
+      <actor>Anndi McAfee</actor>
+      <actor>R.J. Williams</actor>
+      <actor>Sterling Holloway</actor>
+    </credits>
+    <date>1989</date>
   </programme>
   <programme start="20261212064021 +0100" stop="20261212071538 +0100" channel="cinemaster4k">
     <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 3. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-vilag-legszebb-tajai.png" />
     <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
   </programme>
+  <programme start="20261212064031 +0100" stop="20261212082619 +0100" channel="retrotv">
+    <title lang="hu">BÍBOR FOLYÓK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bibor-folyok.png" />
+    <desc lang="hu">Niémans felügyelő egy elszigetelt egyetemi városban történt brutális gyilkosság ügyében nyomoz, ahol a nyomok egy sötét titokra és egy másik, hasonló esetre vezetnek.
+Év: 2000 | Korhatár: 16 | Szereplők: Jean Reno, Vincent Cassel</desc>
+    <credits>
+      <actor>Jean Reno</actor>
+      <actor>Vincent Cassel</actor>
+    </credits>
+    <date>2000</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212064902 +0100" stop="20261212065028 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló001</title>
+  </programme>
+  <programme start="20261212065028 +0100" stop="20261212071307 +0100" channel="cinemaster2">
+    <title lang="hu">LILO &amp; STITCH, I/2.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/yINbUhqX7qMY9JFfcJobzC5NhHL.jpg" />
+    <desc lang="hu">A Disney sikerfilmjének szereplői saját sorozatukban. Stitch (azaz a 626-os kísérlet) most egy Lilo nevű emberlánnyal él és sok vicces dolog történik, amikor a többi kísérlet is megérkezik a Földre.
+Év: 2003 | Korhatár: 6 | Szereplők: Daveigh Chase, Chris Sanders, David Ogden Stiers, Kevin McDonald, Tia Carrere</desc>
+    <credits>
+      <actor>Daveigh Chase</actor>
+      <actor>Chris Sanders</actor>
+      <actor>David Ogden Stiers</actor>
+      <actor>Kevin McDonald</actor>
+      <actor>Tia Carrere</actor>
+    </credits>
+    <date>2003</date>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20261212065102 +0100" stop="20261212070046 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló019</title>
+  </programme>
+  <programme start="20261212070046 +0100" stop="20261212083850 +0100" channel="cinemaster">
+    <title lang="hu">A CIPŐBŰVÖLŐ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-cipobuvolo.png" />
+    <desc lang="hu">Max Simkin, a New York-i suszter egy varázslatos varrógépre bukkan, amellyel bárki bőrébe belebújhat, akinek a cipőjét felhúzza. A különös képesség új életet és új bajokat hoz számára.
+Év: 2014 | Korhatár: 16 | Szereplők: Adam Sandler, Method Man, Ellen Barkin, Melonie Diaz, Dan Stevens</desc>
+    <credits>
+      <actor>Adam Sandler</actor>
+      <actor>Method Man</actor>
+      <actor>Ellen Barkin</actor>
+      <actor>Melonie Diaz</actor>
+      <actor>Dan Stevens</actor>
+    </credits>
+    <date>2014</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212071307 +0100" stop="20261212071431 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261212071431 +0100" stop="20261212073700 +0100" channel="cinemaster2">
+    <title lang="hu">SCOOBY DOO SHOW, III/9.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-scooby-doo-show.jpg" />
+    <desc lang="hu">Scooby-Doo és a Rejtély Rt. újabb esetei: szellemek, szörnyek és a maszk mögött rejtőző tettesek.
+Év: 1976 | Szereplők: Bob Holt, Allan Melvin, Janet Waldo, Micky Dolenz, Linda Hutson</desc>
+    <credits>
+      <actor>Bob Holt</actor>
+      <actor>Allan Melvin</actor>
+      <actor>Janet Waldo</actor>
+      <actor>Micky Dolenz</actor>
+      <actor>Linda Hutson</actor>
+    </credits>
+    <date>1976</date>
+  </programme>
   <programme start="20261212071538 +0100" stop="20261212075639 +0100" channel="cinemaster4k">
     <title lang="hu">CSODÁLATOS TERMÉSZET, 4. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csodalatos-termeszet.png" />
     <desc lang="hu">Természetfilm a Föld csodálatos élővilágáról és tájairól, 4K minőségben.</desc>
   </programme>
+  <programme start="20261212072918 +0100" stop="20261212080507 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/50.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-akkor-es-most.png" />
+    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261212073700 +0100" stop="20261212073838 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló003</title>
+  </programme>
+  <programme start="20261212073838 +0100" stop="20261212080503 +0100" channel="cinemaster2">
+    <title lang="hu">VAKÁCIÓN A MÉZGA CSALÁD, 3.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-vakacion-a-mezga-csalad.jpg" />
+    <desc lang="hu">A Mézga család és a gyanútlan Máris szomszéd izgatottan vág neki a nagyvilágnak, miután Paula régi udvarlója, a dúsgazdag Hufnágel Pisti meginvitálja őket magához.
+Év: 1980 | Korhatár: 12 | Szereplők: Harkányi Endre, Győri Ilona, Bárdy György, Geszti Péter, Földessy Margit</desc>
+    <credits>
+      <actor>Harkányi Endre</actor>
+      <actor>Győri Ilona</actor>
+      <actor>Bárdy György</actor>
+      <actor>Geszti Péter</actor>
+      <actor>Földessy Margit</actor>
+    </credits>
+    <date>1980</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261212075639 +0100" stop="20261212080047 +0100" channel="cinemaster4k">
     <title lang="hu">-CM+4K_Ajánló005</title>
   </programme>
+  <programme start="20261212080000 +0100" stop="20261212100913 +0100" channel="cinemaster4k">
+    <title lang="hu">TEMETETLEN MÚLT (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/54dwd8dHVybxcJy9llSmJp9kM68.jpg" />
+    <desc lang="hu">Dr. Norman Spencer, az ismert tudós egy évvel ezelőtt megcsalta csinos feleségét, ám a családi viharok azóta elültek, a viszonynak vége, az asszony pedig hajlandó volt túllépni a dolgon. Norman élete és házassága ma szinte tökéletesnek tűnik.
+Év: 2000 | Korhatár: 18 | Szereplők: Michelle Pfeiffer, Harrison Ford, Diana Scarwid, Joe Morton, James Remar</desc>
+    <credits>
+      <actor>Michelle Pfeiffer</actor>
+      <actor>Harrison Ford</actor>
+      <actor>Diana Scarwid</actor>
+      <actor>Joe Morton</actor>
+      <actor>James Remar</actor>
+    </credits>
+    <date>2000</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212080503 +0100" stop="20261212080627 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261212080507 +0100" stop="20261212090658 +0100" channel="vivatv">
+    <title lang="hu">VIVA ITTHON 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-itthon.png" />
+    <desc lang="hu">Magyar zene itthon: hazai előadók legfrissebb klipjei.</desc>
+  </programme>
+  <programme start="20261212080627 +0100" stop="20261212082924 +0100" channel="cinemaster2">
+    <title lang="hu">BALU KAPITÁNY KALANDJAI, 42.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/f09SsTz601arozDN0aibMG9Zc96.jpg" />
+    <desc lang="hu">Kövesd az elhagyatott vidékekre Balu kapitányt, a 12 éves navigátorát, Kitet, a főnököt, Rebecca Cunninghamet, és a csapat többi tagját a kalandok során és a légikalózokkal vívott csatákon át, csodálatos kincsek nyomában!
+Év: 1990 | Korhatár: 12 | Szereplők: Ed Gilbert, Sally Struthers</desc>
+    <credits>
+      <actor>Ed Gilbert</actor>
+      <actor>Sally Struthers</actor>
+    </credits>
+    <date>1990</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212082619 +0100" stop="20261212083025 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló009S</title>
+  </programme>
+  <programme start="20261212082924 +0100" stop="20261212083048 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261212083025 +0100" stop="20261212085500 +0100" channel="retrotv">
+    <title lang="hu">MR. BEAN, 8.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/6n0CZHAJyUmISAmNdqVNNAsjMtB.jpg" />
+    <desc lang="hu">Mr. Bean a földkerekség leggátlásosabb embere, akinek személyisége parádés ötvözete az ártatlanságnak, a rosszindulatnak és a leleményességnek. Kerüljön akármilyen helyzetbe, Mr. Bean mindig talál olyan utat, ami egy normális embernek eszébe sem jutna...
+Év: 1990 | Korhatár: 12 | Szereplők: Rowan Atkinson</desc>
+    <credits>
+      <actor>Rowan Atkinson</actor>
+    </credits>
+    <date>1990</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212083048 +0100" stop="20261212084230 +0100" channel="cinemaster2">
+    <title lang="hu">DINI, A KIS DINOSZAURUSZ I/5.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-dini-a-kis-dinoszaurusz.jpg" />
+    <desc lang="hu">Dini, a barátságos kis dinoszaurusz és emberi barátai kalandjai az őskori völgyben.
+Év: 1989 | Szereplők: S. Scott Bullock, Frank Welker, Anndi McAfee, R.J. Williams, Sterling Holloway</desc>
+    <credits>
+      <actor>S. Scott Bullock</actor>
+      <actor>Frank Welker</actor>
+      <actor>Anndi McAfee</actor>
+      <actor>R.J. Williams</actor>
+      <actor>Sterling Holloway</actor>
+    </credits>
+    <date>1989</date>
+  </programme>
+  <programme start="20261212083850 +0100" stop="20261212084522 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló014</title>
+  </programme>
+  <programme start="20261212084230 +0100" stop="20261212085420 +0100" channel="cinemaster2">
+    <title lang="hu">DINI, A KIS DINOSZAURUSZ I/6.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-dini-a-kis-dinoszaurusz.jpg" />
+    <desc lang="hu">Dini, a barátságos kis dinoszaurusz és emberi barátai kalandjai az őskori völgyben.
+Év: 1989 | Szereplők: S. Scott Bullock, Frank Welker, Anndi McAfee, R.J. Williams, Sterling Holloway</desc>
+    <credits>
+      <actor>S. Scott Bullock</actor>
+      <actor>Frank Welker</actor>
+      <actor>Anndi McAfee</actor>
+      <actor>R.J. Williams</actor>
+      <actor>Sterling Holloway</actor>
+    </credits>
+    <date>1989</date>
+  </programme>
+  <programme start="20261212084522 +0100" stop="20261212104122 +0100" channel="cinemaster">
+    <title lang="hu">BAD BOYS 4 - MINDENT VAGY TÖBBET</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-bad-boys-4-mindent-vagy-tobbet.png" />
+    <desc lang="hu">Mike Lowrey és Marcus Burnett ezúttal maguk válnak szökevényekké, amikor elhunyt kapitányukat megvádolják. Hogy tisztázzák a nevét, Miamiban saját szakállukra nyomoznak.
+Év: 2024 | Korhatár: 18 | Szereplők: Will Smith, Martin Lawrence, Vanessa Hudgens, Alexander Ludwig, Paola Núñez</desc>
+    <credits>
+      <actor>Will Smith</actor>
+      <actor>Martin Lawrence</actor>
+      <actor>Vanessa Hudgens</actor>
+      <actor>Alexander Ludwig</actor>
+      <actor>Paola Núñez</actor>
+    </credits>
+    <date>2024</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
   <programme start="20261212084809 +0100" stop="20261212085023 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212085000 +0100" stop="20261212093528 +0100" channel="besthits">
+    <title lang="hu">KLIPP ARENA RETRO GIGAMIX 5.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-klipp-arena-retro-gigamix-5.png" />
+    <desc lang="hu">Retro slágerek egyvelege a Klipp Arena válogatásában, ötödik rész.</desc>
+  </programme>
+  <programme start="20261212085420 +0100" stop="20261212085546 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló001</title>
+  </programme>
+  <programme start="20261212085500 +0100" stop="20261212090010 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló012</title>
+  </programme>
+  <programme start="20261212085546 +0100" stop="20261212091825 +0100" channel="cinemaster2">
+    <title lang="hu">LILO &amp; STITCH, I/3.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/yINbUhqX7qMY9JFfcJobzC5NhHL.jpg" />
+    <desc lang="hu">A Disney sikerfilmjének szereplői saját sorozatukban. Stitch (azaz a 626-os kísérlet) most egy Lilo nevű emberlánnyal él és sok vicces dolog történik, amikor a többi kísérlet is megérkezik a Földre.
+Év: 2003 | Korhatár: 6 | Szereplők: Daveigh Chase, Chris Sanders, David Ogden Stiers, Kevin McDonald, Tia Carrere</desc>
+    <credits>
+      <actor>Daveigh Chase</actor>
+      <actor>Chris Sanders</actor>
+      <actor>David Ogden Stiers</actor>
+      <actor>Kevin McDonald</actor>
+      <actor>Tia Carrere</actor>
+    </credits>
+    <date>2003</date>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20261212090010 +0100" stop="20261212092631 +0100" channel="retrotv">
+    <title lang="hu">A TENKES KAPITÁNYA, 13/7.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-a-tenkes-kapitanya.jpg" />
+    <desc lang="hu">Béri Balogh Ádám kuruc brigadéros parancsára a furfangos Eke Máté összegyűjti a szegényeket. A tenkeshegyi várban felütött tanyájukról indulnak a labancok elleni portyákra, sok borsot törnek a siklósi labanc ezredes orra alá, majd a várat is elfoglalják.
+Év: 1964 | Szereplők: Marianne Krencsey, Zenthe Ferenc, László Ungváry, Pécsi Ildikó, Szabó Gyula</desc>
+    <credits>
+      <actor>Marianne Krencsey</actor>
+      <actor>Zenthe Ferenc</actor>
+      <actor>László Ungváry</actor>
+      <actor>Pécsi Ildikó</actor>
+      <actor>Szabó Gyula</actor>
+    </credits>
+    <date>1964</date>
+  </programme>
+  <programme start="20261212090658 +0100" stop="20261212094012 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 13.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-jon-az-unnep.png" />
+    <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261212091825 +0100" stop="20261212091949 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261212091949 +0100" stop="20261212094221 +0100" channel="cinemaster2">
+    <title lang="hu">SCOOBY DOO SHOW, III/10.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-scooby-doo-show.jpg" />
+    <desc lang="hu">Scooby-Doo és a Rejtély Rt. újabb esetei: szellemek, szörnyek és a maszk mögött rejtőző tettesek.
+Év: 1976 | Szereplők: Bob Holt, Allan Melvin, Janet Waldo, Micky Dolenz, Linda Hutson</desc>
+    <credits>
+      <actor>Bob Holt</actor>
+      <actor>Allan Melvin</actor>
+      <actor>Janet Waldo</actor>
+      <actor>Micky Dolenz</actor>
+      <actor>Linda Hutson</actor>
+    </credits>
+    <date>1976</date>
+  </programme>
+  <programme start="20261212092631 +0100" stop="20261212093003 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló008</title>
+  </programme>
+  <programme start="20261212093003 +0100" stop="20261212101230 +0100" channel="retrotv">
+    <title lang="hu">XENA, II/4.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/j8gCDq7WoauDFYhurwWLUK9dXQW.jpg" />
+    <desc lang="hu">Xena, a szép és erős harcosnő korábban rossz úton járt, rettegésben tartotta az ősi Görögország mitikus világát. Azután, hogy jó útra tért, társával, Gabrielle-el beutazzák Görögországot és Rómát. Kalandos útjaik során harcolnak a gonoszokkal. Bátorsága megváltoztatja a világot...
+Év: 1995 | Korhatár: 12 | Szereplők: Lucy Lawless, Renée O'Connor</desc>
+    <credits>
+      <actor>Lucy Lawless</actor>
+      <actor>Renée O'Connor</actor>
+    </credits>
+    <date>1995</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212093528 +0100" stop="20261212094006 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261212094006 +0100" stop="20261212103026 +0100" channel="besthits">
+    <title lang="hu">MIX AKTÁK: MAGYAR RETRO '90s VOL. 2</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-mix-aktak-magyar-retro-90s-vol-2.png" />
+    <desc lang="hu">A kilencvenes évek magyar retro slágereinek mixe, második rész.</desc>
+  </programme>
+  <programme start="20261212094012 +0100" stop="20261212105546 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-chart-show.png" />
+    <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
+  </programme>
+  <programme start="20261212094221 +0100" stop="20261212094345 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló002</title>
+  </programme>
+  <programme start="20261212094345 +0100" stop="20261212100849 +0100" channel="cinemaster2">
+    <title lang="hu">VAKÁCIÓN A MÉZGA CSALÁD, 4.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-vakacion-a-mezga-csalad.jpg" />
+    <desc lang="hu">A Mézga család és a gyanútlan Máris szomszéd izgatottan vág neki a nagyvilágnak, miután Paula régi udvarlója, a dúsgazdag Hufnágel Pisti meginvitálja őket magához.
+Év: 1980 | Korhatár: 12 | Szereplők: Harkányi Endre, Győri Ilona, Bárdy György, Geszti Péter, Földessy Margit</desc>
+    <credits>
+      <actor>Harkányi Endre</actor>
+      <actor>Győri Ilona</actor>
+      <actor>Bárdy György</actor>
+      <actor>Geszti Péter</actor>
+      <actor>Földessy Margit</actor>
+    </credits>
+    <date>1980</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212100849 +0100" stop="20261212101033 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló004</title>
+  </programme>
+  <programme start="20261212100913 +0100" stop="20261212101037 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló002</title>
+  </programme>
+  <programme start="20261212101033 +0100" stop="20261212105632 +0100" channel="cinemaster2">
+    <title lang="hu">REX FELÜGYELŐ, II/5.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mjIR6MSBpdlzbCZqhkBM0f1qnBN.jpg" />
+    <desc lang="hu">Rex, a gyönyörű és intelligens németjuhász rendőrkutya, nyomozótársával együtt minden bűnügyet megold.
+Év: 1994 | Korhatár: 12 | Szereplők: Alexander Pschill, Elke Winkens, Martin Weinek, Gerhard Zemann</desc>
+    <credits>
+      <actor>Alexander Pschill</actor>
+      <actor>Elke Winkens</actor>
+      <actor>Martin Weinek</actor>
+      <actor>Gerhard Zemann</actor>
+    </credits>
+    <date>1994</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212101037 +0100" stop="20261212121526 +0100" channel="cinemaster4k">
+    <title lang="hu">A MÚMIA (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/nwFlWrZ4007ysvNlaN0VsMEFCC9.jpg" />
+    <desc lang="hu">Az ókori Théba falai között tiltott szerelemre lobbant Imhotep főpap és a fáraó szeretője. Bűnükért halálra ítélik Osiris főpapját és a lányt. Imhotep férgektől nyüzsgő teteme háromezer évig feküdt Hamunaptra elveszett városában. 1925 nyarán azonban néhány elszánt kincsvadász rábukkan az ősi sírra.
+Év: 1999 | Korhatár: 16 | Szereplők: Brendan Fraser, Rachel Weisz, John Hannah, Arnold Vosloo, Patricia Velásquez</desc>
+    <credits>
+      <actor>Brendan Fraser</actor>
+      <actor>Rachel Weisz</actor>
+      <actor>John Hannah</actor>
+      <actor>Arnold Vosloo</actor>
+      <actor>Patricia Velásquez</actor>
+    </credits>
+    <date>1999</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212101230 +0100" stop="20261212101504 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló006</title>
+  </programme>
+  <programme start="20261212101504 +0100" stop="20261212110238 +0100" channel="retrotv">
+    <title lang="hu">A SZUPERCSAPAT, II/15.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ggPjnOA5sap6wyuAGUY7kwRseEi.jpg" />
+    <desc lang="hu">Tíz évvel korábban egy különleges kommandó tagjait ártatlanul elítélték. Az ítélet kihirdetése előtt azonban sikerült megszökniük. A kormány máig keresi őket, de szerencsés módon mindig sikerül kibúvót találniuk. Ha bármilyen megoldhatatlannak tűnő problémája van, talán Önnek is segít a szupercsapat.
+Év: 1983 | Korhatár: 12 | Szereplők: George Peppard, Dirk Benedict, Mr. T, Dwight Schultz, Eddie Velez</desc>
+    <credits>
+      <actor>George Peppard</actor>
+      <actor>Dirk Benedict</actor>
+      <actor>Mr. T</actor>
+      <actor>Dwight Schultz</actor>
+      <actor>Eddie Velez</actor>
+    </credits>
+    <date>1983</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212103026 +0100" stop="20261212103504 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261212103504 +0100" stop="20261212110424 +0100" channel="besthits">
+    <title lang="hu">BEST MIX KARÁCSONY, 3.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix-karacsony.png" />
+    <desc lang="hu">Karácsonyi zenei válogatás a Best Hits-től: ünnepi slágerek és téli dalok videoklipekkel.</desc>
+  </programme>
+  <programme start="20261212104122 +0100" stop="20261212104528 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló008</title>
+  </programme>
+  <programme start="20261212104528 +0100" stop="20261212122519 +0100" channel="cinemaster">
+    <title lang="hu">HORRORRA AKADVA (2026)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/rrSj6tJqCNtPe5Yhmt7mr1rASxM.jpg" />
+    <desc lang="hu">Huszonhat évvel azután, hogy túlélték a kísértetiesen ismerős, maszkos gyilkos támadását, a „Core Four” ismét a gyilkos célkeresztjébe kerül és ezúttal egyetlen horrorfilmes franchise sincs biztonságban.
+Év: 2026 | Korhatár: 18 | Szereplők: Anna Faris, Regina Hall, Marlon Wayans, Shawn Wayans, Olivia Rose Keegan</desc>
+    <credits>
+      <actor>Anna Faris</actor>
+      <actor>Regina Hall</actor>
+      <actor>Marlon Wayans</actor>
+      <actor>Shawn Wayans</actor>
+      <actor>Olivia Rose Keegan</actor>
+    </credits>
+    <date>2026</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212105546 +0100" stop="20261212115620 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-dance13.png" />
+    <desc lang="hu">Dance-slágerek és mixek: a 13 legpörgősebb táncdal, utána DJ-mix.</desc>
+  </programme>
+  <programme start="20261212105632 +0100" stop="20261212110036 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló009</title>
+  </programme>
+  <programme start="20261212110036 +0100" stop="20261212114334 +0100" channel="cinemaster2">
+    <title lang="hu">BATES MOTEL - PSYCHO A KEZDETEKTŐL, II/9.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/542/1356518.jpg" />
+    <desc lang="hu">Norma és fia, Norman Bates egy motelt vesznek egy csendes kisvárosban, ahol a múlt titkai és Norman sötét oldala lassan felszínre tör. A Psycho előzménysorozata.
+Év: 2013 | Szereplők: Vera Farmiga, Freddie Highmore, Max Thieriot, Olivia Cooke, Nicola Peltz</desc>
+    <credits>
+      <actor>Vera Farmiga</actor>
+      <actor>Freddie Highmore</actor>
+      <actor>Max Thieriot</actor>
+      <actor>Olivia Cooke</actor>
+      <actor>Nicola Peltz</actor>
+    </credits>
+    <date>2013</date>
+  </programme>
+  <programme start="20261212110238 +0100" stop="20261212110544 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló007S</title>
+  </programme>
+  <programme start="20261212110424 +0100" stop="20261212110638 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212110544 +0100" stop="20261212112704 +0100" channel="retrotv">
+    <title lang="hu">DOB+BASSZUS, 14.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-dob-basszus.png" />
+    <desc lang="hu">Dob+Basszus: könnyűzenei magazin a magyar pop- és rockzene történetéről, archív felvételekkel.</desc>
+  </programme>
+  <programme start="20261212110638 +0100" stop="20261212124232 +0100" channel="besthits">
+    <title lang="hu">CSAK A ZENE VAN...: SCOOTER KONCERT 2013</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csak-a-zene-van-scooter-koncert-2013.png" />
+    <desc lang="hu">A Scooter német technozenekar 2013-as koncertje.</desc>
+  </programme>
+  <programme start="20261212112704 +0100" stop="20261212113010 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló007S</title>
+  </programme>
+  <programme start="20261212113010 +0100" stop="20261212130546 +0100" channel="retrotv">
+    <title lang="hu">GAGYI LOVAG</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Music/87/91/6e/mzi.bnnmlkau.jpg/600x600bb.jpg" />
+    <desc lang="hu">Jamal, a középkori témapark alkalmazottja egy baleset után a 14. századi Angliában ébred. Modern tudásával és dumájával a lázadók oldalán keveredik bele a király elleni harcba.
+Év: 2001 | Korhatár: 16 | Szereplők: Martin Lawrence</desc>
+    <credits>
+      <actor>Martin Lawrence</actor>
+    </credits>
+    <date>2001</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212114334 +0100" stop="20261212114512 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló003</title>
+  </programme>
+  <programme start="20261212114512 +0100" stop="20261212133011 +0100" channel="cinemaster2">
+    <title lang="hu">ÉJSZAKA A MÚZEUMBAN 2</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-ejszaka-a-muzeumban-2.png" />
+    <desc lang="hu">Larry Daley megtudja, hogy múzeumi barátai a Smithsonian Intézetbe kerülnek, ahol egy gonosz fáraó éleszti fel a kiállítási tárgyakat. Larry a segítségükre siet.
+Év: 2009 | Korhatár: 12 | Szereplők: Ben Stiller, Amy Adams, Owen Wilson, Hank Azaria, Christopher Guest</desc>
+    <credits>
+      <actor>Ben Stiller</actor>
+      <actor>Amy Adams</actor>
+      <actor>Owen Wilson</actor>
+      <actor>Hank Azaria</actor>
+      <actor>Christopher Guest</actor>
+    </credits>
+    <date>2009</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212115620 +0100" stop="20261212125820 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/41.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-of-viva.png" />
+    <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
+  </programme>
+  <programme start="20261212121526 +0100" stop="20261212122028 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261212122028 +0100" stop="20261212143001 +0100" channel="cinemaster4k">
+    <title lang="hu">A MÚMIA VISSZATÉR (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/aio0bu5fztVK3znjLZmHmF8NpnX.jpg" />
+    <desc lang="hu">Rick O'Connell, Evelyn és nyolcéves kisfiuk, Alex boldogan élnek Londonban. A múzeumban pihenő Imhotep fáraó újra feléled, miután az átok véletlenül megtört. A bosszúszomjas fáraó múmiája az öröklétet akarja visszaszerezni. Azonban egy nálánál még nagyobb erő is feltámad ugyanakkor: a Skorpió király szelleme.
+Év: 2001 | Korhatár: 12 | Szereplők: Brendan Fraser, Rachel Weisz, John Hannah, עודד פהר, Arnold Vosloo</desc>
+    <credits>
+      <actor>Brendan Fraser</actor>
+      <actor>Rachel Weisz</actor>
+      <actor>John Hannah</actor>
+      <actor>עודד פהר</actor>
+      <actor>Arnold Vosloo</actor>
+    </credits>
+    <date>2001</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212122519 +0100" stop="20261212123021 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261212123021 +0100" stop="20261212141321 +0100" channel="cinemaster">
+    <title lang="hu">KÉJLAK</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/5Ru6zVNn2u8a5BlQtPpGiDaV6EH.jpg" />
+    <desc lang="hu">Öt nős férfi osztozkodik egy pazar penthouse lakáson, amit titkos randevúkra és egyéjszakás kalandokra használnak. Amikor egy reggel Vincent (Karl Urban) kinyitja az ajtót, és az ágyban egy gyönyörű szőke, meztelen de halott lányt talál, felhívja legjobb barátait, Chris-t (James Marsden), Marty-t (Eric Stonestreet), Lu…
+Év: 2014 | Korhatár: 16 | Szereplők: Karl Urban, James Marsden, Wentworth Miller, Eric Stonestreet, Matthias Schoenaerts</desc>
+    <credits>
+      <actor>Karl Urban</actor>
+      <actor>James Marsden</actor>
+      <actor>Wentworth Miller</actor>
+      <actor>Eric Stonestreet</actor>
+      <actor>Matthias Schoenaerts</actor>
+    </credits>
+    <date>2014</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212124232 +0100" stop="20261212124446 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212124446 +0100" stop="20261212140858 +0100" channel="besthits">
+    <title lang="hu">CSAK A ZENE VAN...: DISCOTEKA 2002</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csak-a-zene-van-discoteka-2002.png" />
+    <desc lang="hu">A Discoteka 2002 válogatása: a kétezres évek elejének diszkó- és dance-slágerei.
+Év: 2002</desc>
+    <date>2002</date>
+  </programme>
+  <programme start="20261212125820 +0100" stop="20261212140132 +0100" channel="vivatv">
+    <title lang="hu">VIVA CLUB ROTATION 2026/41.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-club-rotation.png" />
+    <desc lang="hu">Klubzenék forgásban: a legfrissebb dance és elektronikus slágerek.</desc>
+  </programme>
+  <programme start="20261212130546 +0100" stop="20261212131026 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló011</title>
+  </programme>
+  <programme start="20261212131026 +0100" stop="20261212151039 +0100" channel="retrotv">
+    <title lang="hu">PENGE</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-penge.png" />
+    <desc lang="hu">Blade, a félig ember, félig vámpír harcos a vámpírok ellen küzd, akik az emberiség leigázására készülnek. Egy ősi szertartás megállításához egy hematológusnő segítségére van szüksége.
+Év: 1998 | Korhatár: 18 | Szereplők: Wesley Snipes, Stephen Dorff, Kris Kristofferson, N'Bushe Wright, Donal Logue</desc>
+    <credits>
+      <actor>Wesley Snipes</actor>
+      <actor>Stephen Dorff</actor>
+      <actor>Kris Kristofferson</actor>
+      <actor>N'Bushe Wright</actor>
+      <actor>Donal Logue</actor>
+    </credits>
+    <date>1998</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212133011 +0100" stop="20261212133519 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló012</title>
+  </programme>
+  <programme start="20261212133519 +0100" stop="20261212154156 +0100" channel="cinemaster2">
+    <title lang="hu">GHOST</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/c4/92/ba/c492ba97-fccb-9cb5-b2fd-7caca247b887/ghost_poster_eng.jpg/600x600bb.jpg" />
+    <desc lang="hu">Sam meghal egy rablótámadásban, de szelleme a földön marad, hogy megvédje szerelmét, Mollyt. Egy médium segítségével próbálja figyelmeztetni őt a rá leselkedő veszélyre.
+Év: 1990 | Korhatár: 12 | Szereplők: Patrick Swayze, Demi Moore, Whoopi Goldberg, Tony Goldwyn</desc>
+    <credits>
+      <actor>Patrick Swayze</actor>
+      <actor>Demi Moore</actor>
+      <actor>Whoopi Goldberg</actor>
+      <actor>Tony Goldwyn</actor>
+    </credits>
+    <date>1990</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212140132 +0100" stop="20261212143446 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 13.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-jon-az-unnep.png" />
+    <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261212140858 +0100" stop="20261212141112 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212141112 +0100" stop="20261212143918 +0100" channel="besthits">
+    <title lang="hu">BEST MIX, 1.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix.png" />
+    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
+  </programme>
+  <programme start="20261212141321 +0100" stop="20261212141527 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261212141527 +0100" stop="20261212155432 +0100" channel="cinemaster">
+    <title lang="hu">AMIKOR LEHUNYOD A SZEMED</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-amikor-lehunyod-a-szemed.png" />
+    <desc lang="hu">Kate Fuller kriminálpszichológus egy különös gyilkosság ügyében nyomoz, ahol az áldozat álmában halt meg. Egy ősi démon áll a háttérben, amely azokat öli meg, akik elalszanak.
+Év: 2018 | Korhatár: 18 | Szereplők: Olga Kurylenko, Craig Conway, Javier Botet</desc>
+    <credits>
+      <actor>Olga Kurylenko</actor>
+      <actor>Craig Conway</actor>
+      <actor>Javier Botet</actor>
+    </credits>
+    <date>2018</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212143001 +0100" stop="20261212143543 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló012</title>
+  </programme>
+  <programme start="20261212143446 +0100" stop="20261212153540 +0100" channel="vivatv">
+    <title lang="hu">VIVA - 1ÓRA - VIVA FRISSENSÜLTEK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-1ora-viva-frissensultek.png" />
+    <desc lang="hu">Egy óra a legfrissebb megjelenésekből: új klipek és dalok a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261212143543 +0100" stop="20261212160706 +0100" channel="cinemaster4k">
+    <title lang="hu">A SKORPIÓKIRÁLY (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/fwyklaFOMGa8M2S2ooSLMAqqjLJ.jpg" />
+    <desc lang="hu">A legendás egyiptomi harcos ihlette film 5000 évvel ezelőtt játszódik Gomorra hírhedt városában, ahol egy gonosz uralkodó elhatározza, hogy kiirtja a sivatag minden nomád népét. A néhány megmaradt törzsnek, akik sosem voltak szövetségesek, most egyesülniük kell, vagy elpusztulnak.
+Év: 2002 | Korhatár: 16 | Szereplők: Dwayne Johnson, Steven Brand, Michael Clarke Duncan, Kelly Hu, Bernard Hill</desc>
+    <credits>
+      <actor>Dwayne Johnson</actor>
+      <actor>Steven Brand</actor>
+      <actor>Michael Clarke Duncan</actor>
+      <actor>Kelly Hu</actor>
+      <actor>Bernard Hill</actor>
+    </credits>
+    <date>2002</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212143918 +0100" stop="20261212144132 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212144132 +0100" stop="20261212150926 +0100" channel="besthits">
+    <title lang="hu">BEST MIX, 2.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix.png" />
+    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
+  </programme>
+  <programme start="20261212150926 +0100" stop="20261212151140 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212151039 +0100" stop="20261212151549 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló012</title>
+  </programme>
+  <programme start="20261212151140 +0100" stop="20261212153832 +0100" channel="besthits">
+    <title lang="hu">BEST MIX, 3.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix.png" />
+    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
+  </programme>
+  <programme start="20261212151549 +0100" stop="20261212172226 +0100" channel="retrotv">
+    <title lang="hu">JURASSIC PARK (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mlolzwV6VrKOZJ1SfYbPHXXDD4p.jpg" />
+    <desc lang="hu">John Hammond, az excentrikus milliomos különleges szórakoztató-központ létesítésén munkálkodik. Csupán hónapokkal a tervezett megnyitás előtt meginvitál két jeles dinoszaurusz-szakértőt, Dr. Alan Grant-et és Dr.
+Év: 1993 | Korhatár: 16 | Szereplők: Sam Neill, Laura Dern, Jeff Goldblum, Richard Attenborough, Bob Peck</desc>
+    <credits>
+      <actor>Sam Neill</actor>
+      <actor>Laura Dern</actor>
+      <actor>Jeff Goldblum</actor>
+      <actor>Richard Attenborough</actor>
+      <actor>Bob Peck</actor>
+    </credits>
+    <date>1993</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212153540 +0100" stop="20261212163740 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/41.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-of-viva.png" />
+    <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
+  </programme>
+  <programme start="20261212153832 +0100" stop="20261212154046 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212154046 +0100" stop="20261212160904 +0100" channel="besthits">
+    <title lang="hu">BEST MIX, 4.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix.png" />
+    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
+  </programme>
+  <programme start="20261212154156 +0100" stop="20261212154520 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló008</title>
+  </programme>
+  <programme start="20261212154520 +0100" stop="20261212171458 +0100" channel="cinemaster2">
+    <title lang="hu">JÓ SRÁCOK</title>
+    <icon src="https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/23/5d/0b/235d0b46-2e12-6937-8818-9651e1fbc2b0/pr_source.lsr/600x600bb.jpg" />
+    <desc lang="hu">Három hatodikos fiú egy bulira készül, de az odavezető út tele van balhéval, rendőrökkel és váratlan kalandokkal. Egy nap, ami örökre megváltoztatja a barátságukat.
+Év: 1997 | Szereplők: Jagathy Sreekumar, Mani C. Kappan, Harishree Ashokan</desc>
+    <credits>
+      <actor>Jagathy Sreekumar</actor>
+      <actor>Mani C. Kappan</actor>
+      <actor>Harishree Ashokan</actor>
+    </credits>
+    <date>1997</date>
+  </programme>
+  <programme start="20261212155432 +0100" stop="20261212160040 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló013</title>
+  </programme>
+  <programme start="20261212160040 +0100" stop="20261212175930 +0100" channel="cinemaster">
+    <title lang="hu">ÁTEJTVE</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/qxXSAj4I9LMRs1Jnphn5UhIWSUO.jpg" />
+    <desc lang="hu">Kate, az önelégült Leonardo luxushajóján takarít, amíg az fizetés nélkül ki nem rúgja. Nem sokkal később Leonardo átesik a hajó korlátján és Oregon partjainál tér magához, de nem emlékszik semmire. Mikor Kate meglátja a hírekben, felismeri korábbi munkaadóját, és elérkezettnek látja a bosszú idejét.
+Év: 2018 | Korhatár: 16 | Szereplők: Anna Faris, Eugenio Derbez, Eva Longoria, John Hannah, Swoosie Kurtz</desc>
+    <credits>
+      <actor>Anna Faris</actor>
+      <actor>Eugenio Derbez</actor>
+      <actor>Eva Longoria</actor>
+      <actor>John Hannah</actor>
+      <actor>Swoosie Kurtz</actor>
+    </credits>
+    <date>2018</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212160706 +0100" stop="20261212161040 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM_Ajánló007</title>
+  </programme>
+  <programme start="20261212160904 +0100" stop="20261212161118 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212161040 +0100" stop="20261212175403 +0100" channel="cinemaster4k">
+    <title lang="hu">FEKETE TELEFON (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/x2Pmf2LLRep1vs3u7NxScj82sOL.jpg" />
+    <desc lang="hu">A félénk, de okos 13 éves fiút egy szadista gyilkos elrabolja, és egy hangszigetelt pincébe zárja. Amikor egy lekapcsolt telefon a falon csörögni kezd, Finney rájön, hogy a gyilkos korábbi áldozatainak hangját hallja. És készen állnak arra, hogy gondoskodjanak róla, hogy ami velük történt, az ne történjen meg vele.
+Év: 2022 | Korhatár: 16 | Szereplők: Mason Thames, Madeleine McGraw, Ethan Hawke, Jeremy Davies, E. Roger Mitchell</desc>
+    <credits>
+      <actor>Mason Thames</actor>
+      <actor>Madeleine McGraw</actor>
+      <actor>Ethan Hawke</actor>
+      <actor>Jeremy Davies</actor>
+      <actor>E. Roger Mitchell</actor>
+    </credits>
+    <date>2022</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212161118 +0100" stop="20261212163828 +0100" channel="besthits">
+    <title lang="hu">BEST MIX, 5.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix.png" />
+    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
+  </programme>
+  <programme start="20261212163740 +0100" stop="20261212174016 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/38.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-akkor-es-most.png" />
+    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261212163828 +0100" stop="20261212164042 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212164042 +0100" stop="20261212170908 +0100" channel="besthits">
+    <title lang="hu">BEST MIX, 6.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix.png" />
+    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
+  </programme>
+  <programme start="20261212170908 +0100" stop="20261212171122 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212171122 +0100" stop="20261212184139 +0100" channel="besthits">
+    <title lang="hu">CSAK A ZENE VAN...: P.MOBIL KONCERT 1994</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csak-a-zene-van-p-mobil-koncert-1994.png" />
+    <desc lang="hu">A P. Mobil 1994-es koncertje: a legendás rockzenekar klasszikus dalai élőben.
+Év: 1994</desc>
+    <date>1994</date>
+  </programme>
+  <programme start="20261212171458 +0100" stop="20261212172024 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló013</title>
+  </programme>
+  <programme start="20261212172024 +0100" stop="20261212185332 +0100" channel="cinemaster2">
+    <title lang="hu">MAGYAR MENYEGZŐ</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-magyar-menyegzo.jpg" />
+    <desc lang="hu">Két budapesti fiatalember, András és Péter a '70-es évek végén Budapestről Erdélybe utaznak, hogy részt vegyenek András unokatestvérének lakodalmán. Az erdélyi, kalotaszegi faluban életre szóló kalandba keverednek.
+Év: 2026 | Korhatár: 12 | Szereplők: Törőcsik Franciska, Kovács Tamás, Rohonyi Barnabás, Kövesi Zsombor, Anger Zsolt</desc>
+    <credits>
+      <actor>Törőcsik Franciska</actor>
+      <actor>Kovács Tamás</actor>
+      <actor>Rohonyi Barnabás</actor>
+      <actor>Kövesi Zsombor</actor>
+      <actor>Anger Zsolt</actor>
+    </credits>
+    <date>2026</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212172226 +0100" stop="20261212173036 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló020</title>
+  </programme>
+  <programme start="20261212173036 +0100" stop="20261212182322 +0100" channel="retrotv">
+    <title lang="hu">BÜSZKESÉG ÉS BALÍTÉLET, 6/3.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/grOTE55gtns31W1iPOhVEMkVCqo.jpg" />
+    <desc lang="hu">Jane Austin az angolok egyik legkedveltebb "társasági" írónője volt, akinek humorától, éleslátásától kevesen menekülhettek. Ez a sorozat az idilli angol Regency korba visz vissza, egy vidéki kúriába, a meseszép Shropshire-be, ahol Mr. és Mrs. Bennett azon igyekeznek, hogy öt leányukat méltóképp kiházasítsák.
+Év: 1995 | Korhatár: 16 | Szereplők: Jennifer Ehle, Colin Firth, Susannah Harker, Crispin Bonham-Carter, Benjamin Whitrow</desc>
+    <credits>
+      <actor>Jennifer Ehle</actor>
+      <actor>Colin Firth</actor>
+      <actor>Susannah Harker</actor>
+      <actor>Crispin Bonham-Carter</actor>
+      <actor>Benjamin Whitrow</actor>
+    </credits>
+    <date>1995</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212174016 +0100" stop="20261212185550 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-chart-show.png" />
+    <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
+  </programme>
+  <programme start="20261212175403 +0100" stop="20261212175547 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló004</title>
+  </programme>
+  <programme start="20261212175547 +0100" stop="20261212192414 +0100" channel="cinemaster4k">
+    <title lang="hu">TÖK ALSÓ (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/rMyRanhgbzeRC3LpoExCI6WXM5k.jpg" />
+    <desc lang="hu">Ahová Deuce lép, ott fű nem terem: no persze, hisz medencéket takarít. Emellett főfoglalkozású idétlen és pipogya fráter. Ám egyszer csak ölébe hull a szerencse. Egy selyemfiú-übermacsó megkéri, hogy amíg elutazik, vigyázzon a luxuslakására és értékes halaira. Deuce először igent mond, aztán csődöt.
+Év: 1999 | Korhatár: 12 | Szereplők: Rob Schneider, William Forsythe, Eddie Griffin, Arija Bareikis, עודד פהר</desc>
+    <credits>
+      <actor>Rob Schneider</actor>
+      <actor>William Forsythe</actor>
+      <actor>Eddie Griffin</actor>
+      <actor>Arija Bareikis</actor>
+      <actor>עודד פהר</actor>
+    </credits>
+    <date>1999</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212175930 +0100" stop="20261212180512 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló012</title>
+  </programme>
+  <programme start="20261212180512 +0100" stop="20261212195252 +0100" channel="cinemaster">
+    <title lang="hu">APÁDRA ÜTÖK</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/AtsfVpSC5dJQZ6bLuXFQVpcNcGS.jpg" />
+    <desc lang="hu">Greg Beckur fülig szerelmes barátnőjébe, Pambe, és kész rá, hogy feltegye a nagy kérdést. Amikor a lánykérést félbeszakítja egy telefon Pam húgától - aki közli, hogy férjhez megy -, Greg rájön, hogy Pamela kezéhez a lány apján, a félelmetes Jack Byrneson át vezet az út.
+Év: 2000 | Korhatár: 12 | Szereplők: Ben Stiller, Robert De Niro, Teri Polo, Blythe Danner, Jon Abrahams</desc>
+    <credits>
+      <actor>Ben Stiller</actor>
+      <actor>Robert De Niro</actor>
+      <actor>Teri Polo</actor>
+      <actor>Blythe Danner</actor>
+      <actor>Jon Abrahams</actor>
+    </credits>
+    <date>2000</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212182322 +0100" stop="20261212182506 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló004</title>
+  </programme>
+  <programme start="20261212182506 +0100" stop="20261212191350 +0100" channel="retrotv">
+    <title lang="hu">HEGYLAKÓ, I/10.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/oEeyomDrvOOkmDDyFlQ8oZI0V3F.jpg" />
+    <desc lang="hu">A neve Duncan MacLeod. A Skót-felföldön született 1592-ben és még mindig él. Immár 400 éve zajlik küzdelmes élete. Az eltelt hosszú-hosszú idő során MacLeod volt már szerelmes, küzdött mások szabadságáért, ellenállt a csábításnak és megvédte azokat, akiket arra érdemesnek talált.
+Év: 1992 | Korhatár: 16 | Szereplők: Adrian Paul, Jim Byrnes, Peter Wingfield</desc>
+    <credits>
+      <actor>Adrian Paul</actor>
+      <actor>Jim Byrnes</actor>
+      <actor>Peter Wingfield</actor>
+    </credits>
+    <date>1992</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212184139 +0100" stop="20261212184617 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261212184617 +0100" stop="20261212195446 +0100" channel="besthits">
+    <title lang="hu">CSAK A ZENE VAN...: NEOTON FAMÍLIA SZTÁRJAI AKUSZTIK 2019</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csak-a-zene-van-neoton-familia-sztarjai-akusztik-2019.png" />
+    <desc lang="hu">A Neoton Família sztárjainak akusztikus koncertje 2019-ből, a legnagyobb slágerekkel.
+Év: 2019</desc>
+    <date>2019</date>
+  </programme>
+  <programme start="20261212185332 +0100" stop="20261212190054 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló017</title>
+  </programme>
+  <programme start="20261212185550 +0100" stop="20261212192904 +0100" channel="vivatv">
+    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 13.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-jon-az-unnep.png" />
+    <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261212190054 +0100" stop="20261212194929 +0100" channel="cinemaster2">
+    <title lang="hu">SZÖRNYETEGEK: A LIZZIE BORDEN-SZTORI, 3.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/1V4qYjjNNhldd3fQLUuTnzXRPmJ.jpg" />
+    <desc lang="hu">A kegyetlen viktoriánus háztartásban raboskodó Lizzie Borden brutális baltás gyilkosságot követ el szülei ellen, mely az egész országot megrázza.
+Év: 2026 | Korhatár: 18 | Szereplők: Ella Beatty, Vicky Krieps, Charlie Hunnam, Rebecca Hall, Billie Lourd</desc>
+    <credits>
+      <actor>Ella Beatty</actor>
+      <actor>Vicky Krieps</actor>
+      <actor>Charlie Hunnam</actor>
+      <actor>Rebecca Hall</actor>
+      <actor>Billie Lourd</actor>
+    </credits>
+    <date>2026</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212191350 +0100" stop="20261212191512 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló002</title>
+  </programme>
+  <programme start="20261212191512 +0100" stop="20261212195827 +0100" channel="retrotv">
+    <title lang="hu">AZ ELVESZETT VILÁG, II/10.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-az-elveszett-vilag.jpg" />
+    <desc lang="hu">Challenger, a kalandvágyó angol professzor meg akar bizonyosodni a mendemondának hitt elveszett világ létezéséről. Miután elhatározza, hogy útra kel, expedíciójához útitársakat kell toboroznia. Dr. Summerlee, az idős tudós mindenáron be akarja bizonyítani, hogy Challenger téved.
+Év: 1999 | Korhatár: 12 | Szereplők: Peter McCauley, Rachel Blakely, William Snow, Jennifer O'Dell</desc>
+    <credits>
+      <actor>Peter McCauley</actor>
+      <actor>Rachel Blakely</actor>
+      <actor>William Snow</actor>
+      <actor>Jennifer O'Dell</actor>
+    </credits>
+    <date>1999</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212192414 +0100" stop="20261212192540 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló001</title>
+  </programme>
+  <programme start="20261212192540 +0100" stop="20261212205640 +0100" channel="cinemaster4k">
+    <title lang="hu">POKOLI ALBÉRLET (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/5orArrRfVVaC4Ryf4fkNkkgZM9o.jpg" />
+    <desc lang="hu">Juliet (Hilary Swank) gyönyörű doktornő, aki egy válás után Brooklynban találta meg a tökéletes otthont az újrakezdéshez. Hatalmas szobák, gyönyörű kilátás, és egy jóképű főbérlő úgy tűnik élete ismét a normális kerékvágásba érhet.
+Év: 2011 | Korhatár: 18 | Szereplők: Hilary Swank, Jeffrey Dean Morgan, Lee Pace, Christopher Lee, Aunjanue Ellis-Taylor</desc>
+    <credits>
+      <actor>Hilary Swank</actor>
+      <actor>Jeffrey Dean Morgan</actor>
+      <actor>Lee Pace</actor>
+      <actor>Christopher Lee</actor>
+      <actor>Aunjanue Ellis-Taylor</actor>
+    </credits>
+    <date>2011</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212192904 +0100" stop="20261212195832 +0100" channel="vivatv">
+    <title lang="hu">VIVA ROAD MOVIE 5. - HIPERKARMA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-road-movie.png" />
+    <desc lang="hu">Road movie: a Hiperkarma — a zenekar útja, koncertjei és történetei.</desc>
+  </programme>
+  <programme start="20261212194929 +0100" stop="20261212195853 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló020</title>
+  </programme>
+  <programme start="20261212195252 +0100" stop="20261212200030 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló016</title>
+  </programme>
+  <programme start="20261212195446 +0100" stop="20261212195924 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló02</title>
+  </programme>
+  <programme start="20261212195827 +0100" stop="20261212200007 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló003</title>
+  </programme>
+  <programme start="20261212195832 +0100" stop="20261212205737 +0100" channel="vivatv">
+    <title lang="hu">VIVA LIVE - NEMES TIBOR ADVENTI KONCERT</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-live-nemes-tibor-adventi-koncert.png" />
+    <desc lang="hu">Nemes Tibor adventi koncertje a VIVA Live műsorában.</desc>
+  </programme>
+  <programme start="20261212195853 +0100" stop="20261212205052 +0100" channel="cinemaster2">
+    <title lang="hu">HUNYADI, 10/4.</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/qHCcGWLRRh7U57bbOdjIebTKxcf.jpg" />
+    <desc lang="hu">Botrányok, politikai, hatalmi játszmák, udvari intrikák, erős női karakterek. A Bán Mór azonos című regényfolyamából készült epikus sorozat Hunyadi János életét tárja elénk, aki 1456-ban dacolva az óriási túlerővel döntő győzelmet arat a nándorfehérvári csatában a törökök felett.
+Év: 2025 | Korhatár: 16 | Szereplők: Kádár L. Gellért, Rujder Vivien, Murathan Muslu, Törőcsik Franciska, Mátray László</desc>
+    <credits>
+      <actor>Kádár L. Gellért</actor>
+      <actor>Rujder Vivien</actor>
+      <actor>Murathan Muslu</actor>
+      <actor>Törőcsik Franciska</actor>
+      <actor>Mátray László</actor>
+    </credits>
+    <date>2025</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212195924 +0100" stop="20261212231835 +0100" channel="besthits">
+    <title lang="hu">SZTÁRBAN SZTÁR, IX/1.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-sztarban-sztar.jpg" />
+    <desc lang="hu">A TV2 sztár-utánzó show-ja: hazai előadók világhírű énekesek bőrébe bújnak, és élőben adják elő dalaikat. Nyolcadik évad, 9. rész.</desc>
+  </programme>
+  <programme start="20261212200007 +0100" stop="20261212204328 +0100" channel="retrotv">
+    <title lang="hu">EGY ÓRA MÚLVA ITT VAGYOK, 8.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-egy-ora-mulva-itt-vagyok.png" />
+    <desc lang="hu">A kalandfilm-sorozat főhőse Láng Vince. Életének alakulását mutatja be a film a II.világháborút megelőző években. 1937-ben a munkanélküli Vince végre munkához jut. Gróf Podweisz Elek sofőrje lesz.
+Év: 1971 | Szereplők: Harsányi Gábor, Kállai Ferenc, Gobbi Hilda, Andor Ajtay, Darvas Iván</desc>
+    <credits>
+      <actor>Harsányi Gábor</actor>
+      <actor>Kállai Ferenc</actor>
+      <actor>Gobbi Hilda</actor>
+      <actor>Andor Ajtay</actor>
+      <actor>Darvas Iván</actor>
+    </credits>
+    <date>1971</date>
+  </programme>
+  <programme start="20261212200030 +0100" stop="20261212215547 +0100" channel="cinemaster">
+    <title lang="hu">VEJEDRE ÜTÖK</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/hVJnECWotRdjiDExoo5VgEmSNMx.jpg" />
+    <desc lang="hu">Négy évvel ezelőtt a közönség láthatta, amint Greg Beckur egyetlen hétvége leforgása alatt elveszti poggyászát, felgyújtja a kertet, kicsit elveti a sulykot vízi röplabdázás közben, befest egy macskát és hazugságvizsgálaton esik keresztül, mégpedig Jack Byrnes jóvoltából - aki nem más, mint a barátnőjének apja, akiről…
+Év: 2004 | Korhatár: 12 | Szereplők: Ben Stiller, Robert De Niro, Dustin Hoffman, Teri Polo, Barbra Streisand</desc>
+    <credits>
+      <actor>Ben Stiller</actor>
+      <actor>Robert De Niro</actor>
+      <actor>Dustin Hoffman</actor>
+      <actor>Teri Polo</actor>
+      <actor>Barbra Streisand</actor>
+    </credits>
+    <date>2004</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212204328 +0100" stop="20261212204526 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló005S</title>
+  </programme>
+  <programme start="20261212204526 +0100" stop="20261212221340 +0100" channel="retrotv">
+    <title lang="hu">EGÉSZSÉGES EROTIKA</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/fanart-egeszseges-erotika.jpg" />
+    <desc lang="hu">A pusztaság közepén álló "lada" -szemmel láthatólag: láda- melléküzemágban, nejlonpongyolás nők szegelik össze, majd feszegetik szét az eladhatatlan ládákat.
+Év: 1986 | Korhatár: 16 | Szereplők: Rajhona Ádám, Koltai Róbert, Németh Judit, Kristóf Kata, Haumann Péter</desc>
+    <credits>
+      <actor>Rajhona Ádám</actor>
+      <actor>Koltai Róbert</actor>
+      <actor>Németh Judit</actor>
+      <actor>Kristóf Kata</actor>
+      <actor>Haumann Péter</actor>
+    </credits>
+    <date>1986</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212205052 +0100" stop="20261212210016 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló020</title>
+  </programme>
+  <programme start="20261212205640 +0100" stop="20261212210048 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+  <programme start="20261212205737 +0100" stop="20261212215928 +0100" channel="vivatv">
+    <title lang="hu">VIVA ITTHON 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-itthon.png" />
+    <desc lang="hu">Magyar zene itthon: hazai előadók legfrissebb klipjei.</desc>
+  </programme>
+  <programme start="20261212210016 +0100" stop="20261212214329 +0100" channel="cinemaster2">
+    <title lang="hu">BATES MOTEL - PSYCHO A KEZDETEKTŐL, II/10.</title>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/542/1356518.jpg" />
+    <desc lang="hu">Norma és fia, Norman Bates egy motelt vesznek egy csendes kisvárosban, ahol a múlt titkai és Norman sötét oldala lassan felszínre tör. A Psycho előzménysorozata.</desc>
+  </programme>
+  <programme start="20261212210048 +0100" stop="20261212230429 +0100" channel="cinemaster4k">
+    <title lang="hu">HOLNAPUTÁN (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/pywRpKTJWF3tWB6DjhVzYHIqtRN.jpg" />
+    <desc lang="hu">Jack Hall klimatológusnak még a saját fia, Sam sem hiszi el, hogy a Földet katasztrófa fenyegeti. Ám amikor egy sziget nagyságú jégtömb válik le a Déli-sark jégtáblájából, mindenki számára nyilvánvalóvá válik, hogy menekülni kell.
+Év: 2004 | Korhatár: 12 | Szereplők: Dennis Quaid, Jake Gyllenhaal, Ian Holm, Emmy Rossum, Sela Ward</desc>
+    <credits>
+      <actor>Dennis Quaid</actor>
+      <actor>Jake Gyllenhaal</actor>
+      <actor>Ian Holm</actor>
+      <actor>Emmy Rossum</actor>
+      <actor>Sela Ward</actor>
+    </credits>
+    <date>2004</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212214329 +0100" stop="20261212214513 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló004</title>
+  </programme>
+  <programme start="20261212214513 +0100" stop="20261212232302 +0100" channel="cinemaster2">
+    <title lang="hu">ÉJSZAKA A MÚZEUMBAN 3 - A FÁRAÓ TITKA</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7OeIAweP3LYK9tcRWVxkj5e13.jpg" />
+    <desc lang="hu">Sokáig nem tudta a világ, milyen izgalmas, tarkabarka élet zajlik egy múzeumban zárás után. Egy kezdő múzeumőr, Larry Daley kellett hozzá - azóta a múzeum nem poros tárlókat és unalmas, udvarias álldogálást jelent, hanem kalandot, veszélyt és játékot.
+Év: 2014 | Korhatár: 12 | Szereplők: Ben Stiller, Robin Williams, Owen Wilson, Steve Coogan, Ricky Gervais</desc>
+    <credits>
+      <actor>Ben Stiller</actor>
+      <actor>Robin Williams</actor>
+      <actor>Owen Wilson</actor>
+      <actor>Steve Coogan</actor>
+      <actor>Ricky Gervais</actor>
+    </credits>
+    <date>2014</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212215547 +0100" stop="20261212220049 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló011</title>
+  </programme>
+  <programme start="20261212215928 +0100" stop="20261212230239 +0100" channel="vivatv">
+    <title lang="hu">VIVA CLUB ROTATION 2026/45.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-club-rotation.png" />
+    <desc lang="hu">Klubzenék forgásban: a legfrissebb dance és elektronikus slágerek.</desc>
+  </programme>
+  <programme start="20261212220049 +0100" stop="20261212234222 +0100" channel="cinemaster">
+    <title lang="hu">HANG NÉLKÜL 3: ELSŐ NAP</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7Ot2KPBZ3PIKYxhoLT8DufaDMiZ.jpg" />
+    <desc lang="hu">A nap, amikor a világ elhallgatott.
+Év: 2024 | Korhatár: 16 | Szereplők: Lupita Nyong'o, Joseph Quinn, Alex Wolff, Djimon Hounsou, Eliane Umuhire</desc>
+    <credits>
+      <actor>Lupita Nyong'o</actor>
+      <actor>Joseph Quinn</actor>
+      <actor>Alex Wolff</actor>
+      <actor>Djimon Hounsou</actor>
+      <actor>Eliane Umuhire</actor>
+    </credits>
+    <date>2024</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261212221340 +0100" stop="20261212221538 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló005S</title>
+  </programme>
+  <programme start="20261212221538 +0100" stop="20261212235708 +0100" channel="retrotv">
+    <title lang="hu">JÖTTEM, LÁTTAM, BEKÖLTÖZTEM</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/lcdb7IBZ9Z4PQoIMPMKJBptU7OB.jpg" />
+    <desc lang="hu">Newton Davis egy álomházat épített álmai asszonyának. De a nő nemet mondott. Davis romokban hever, de ház szerencsére nem. A férfi is és a ház is megtetszik az elbűvölően bájos, ámde szegény pincérnőnek, Gwennek.
+Év: 1992 | Korhatár: 12 | Szereplők: Steve Martin, Goldie Hawn, Dana Delany, Julie Harris, Donald Moffat</desc>
+    <credits>
+      <actor>Steve Martin</actor>
+      <actor>Goldie Hawn</actor>
+      <actor>Dana Delany</actor>
+      <actor>Julie Harris</actor>
+      <actor>Donald Moffat</actor>
+    </credits>
+    <date>1992</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212230239 +0100" stop="20261213000313 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-dance13.png" />
+    <desc lang="hu">Dance-slágerek és mixek: a 13 legpörgősebb táncdal, utána DJ-mix.</desc>
+  </programme>
+  <programme start="20261212230429 +0100" stop="20261212230555 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló001</title>
+  </programme>
+  <programme start="20261212230555 +0100" stop="20261213004128 +0100" channel="cinemaster4k">
+    <title lang="hu">AMERIKAI PITE (4K)</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/RCGnFHiNxEdAJlPMHlC9NwgibP.jpg" />
+    <desc lang="hu">Minden fiatal életében eljön egyszer a pillanat, amikor megpróbálja átélni a felnőtté válás legmeghatározóbb élményét. Jimnek és Chrisnek feltett szándéka, hogy még az érettségi előtt elveszítik a szüzességüket.
+Év: 1999 | Korhatár: 18 | Szereplők: Jason Biggs, Chris Klein, Thomas Ian Nicholas, Alyson Hannigan, Shannon Elizabeth</desc>
+    <credits>
+      <actor>Jason Biggs</actor>
+      <actor>Chris Klein</actor>
+      <actor>Thomas Ian Nicholas</actor>
+      <actor>Alyson Hannigan</actor>
+      <actor>Shannon Elizabeth</actor>
+    </credits>
+    <date>1999</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212231835 +0100" stop="20261212232049 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261212232049 +0100" stop="20261213011143 +0100" channel="besthits">
+    <title lang="hu">RÚZSA MAGDI ARÉNA KONCERT 2025</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-ruzsa-magdi-arena-koncert-2025.png" />
+    <desc lang="hu">Rúzsa Magdi 2025-ös arénakoncertje a legnagyobb slágereivel.
+Év: 2025</desc>
+    <date>2025</date>
+  </programme>
+  <programme start="20261212232302 +0100" stop="20261212233006 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló016</title>
+  </programme>
+  <programme start="20261212233006 +0100" stop="20261213010042 +0100" channel="cinemaster2">
+    <title lang="hu">MÁSNAPOSOK SZERENCSÉJE</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/uTQ1LvhvzklolcwDsgtAAm2tiWP.jpg" />
+    <desc lang="hu">Meghan a csinos és munkamániás riporter egy váratlanul jól végződött buli után Los Angeles egyik lepukkant külvárosi negyedében találja magát telefon, személyi, autó és pénz nélkül.
+Év: 2014 | Korhatár: 18 | Szereplők: Elizabeth Banks, James Marsden, Gillian Jacobs, Sarah Wright, Ethan Suplee</desc>
+    <credits>
+      <actor>Elizabeth Banks</actor>
+      <actor>James Marsden</actor>
+      <actor>Gillian Jacobs</actor>
+      <actor>Sarah Wright</actor>
+      <actor>Ethan Suplee</actor>
+    </credits>
+    <date>2014</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212234222 +0100" stop="20261212234556 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló007</title>
+  </programme>
+  <programme start="20261212234556 +0100" stop="20261213014331 +0100" channel="cinemaster">
+    <title lang="hu">SILENT HILL - A HALOTT VÁROS</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/k1XOOkN14UXXZnXQQTfQCI0AXNO.jpg" />
+    <desc lang="hu">Egy gyógyíthatatlan beteg kislány édesanyja Rose (Radha Mitchell) képtelen beletörődni az orvosok diagnózisába. A gyógyulás útját keresve megszökteti lányát, férje (Sean Bean) minden tiltakozása ellenére.
+Év: 2006 | Korhatár: 18 | Szereplők: Radha Mitchell, Sean Bean, Jodelle Ferland, Laurie Holden, Deborah Kara Unger</desc>
+    <credits>
+      <actor>Radha Mitchell</actor>
+      <actor>Sean Bean</actor>
+      <actor>Jodelle Ferland</actor>
+      <actor>Laurie Holden</actor>
+      <actor>Deborah Kara Unger</actor>
+    </credits>
+    <date>2006</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261212235708 +0100" stop="20261213000014 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló007S</title>
+  </programme>
+  <programme start="20261213000014 +0100" stop="20261213013927 +0100" channel="retrotv">
+    <title lang="hu">BÍBOR FOLYÓK 2 - AZ APOKALIPSZIS ANGYALAI</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/2Ha5wnsNVQu06vvXxvmpXbgftXr.jpg" />
+    <desc lang="hu">Niemans érzése szerint a halott, akit az egyik Lorraine-i kolostorban befalazva találtak, nem egy szokványos áldozat. A körülötte található ezoterikus jelek és a férfi furcsa, szertartásszerű feláldozása mást sugallnak.
+Év: 2004 | Korhatár: 18 | Szereplők: Jean Reno, Benoît Magimel, Camille Natta, Christopher Lee, Johnny Hallyday</desc>
+    <credits>
+      <actor>Jean Reno</actor>
+      <actor>Benoît Magimel</actor>
+      <actor>Camille Natta</actor>
+      <actor>Christopher Lee</actor>
+      <actor>Johnny Hallyday</actor>
+    </credits>
+    <date>2004</date>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261213000313 +0100" stop="20261213010549 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/38.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-akkor-es-most.png" />
+    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261213004128 +0100" stop="20261213004536 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+  <programme start="20261213004536 +0100" stop="20261213024629 +0100" channel="cinemaster4k">
+    <title lang="hu">NOX KONCERT - MVM DOME 2025 (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-nox-koncert-mvm-dome-2025.png" />
+    <desc lang="hu">A NOX nagyszabású koncertje az MVM Dome-ból, 2025-ből, 4K minőségben.
+Év: 2025</desc>
+    <date>2025</date>
+  </programme>
+  <programme start="20261213010042 +0100" stop="20261213010550 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló012</title>
+  </programme>
+  <programme start="20261213010549 +0100" stop="20261213022123 +0100" channel="vivatv">
+    <title lang="hu">VIVA CHART SHOW 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-chart-show.png" />
+    <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
+  </programme>
+  <programme start="20261213010550 +0100" stop="20261213024214 +0100" channel="cinemaster2">
+    <title lang="hu">MEGLESNI ÉS MEGSZERETNI</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/5EZLyngSPYpBhHMWIvQKNOWgsZ5.jpg" />
+    <desc lang="hu">Sam egy kisvárosban él, csillagász és született álmodozó. Maggie New York-i, fényképész és végtelenül cinikus. Egymás tökéletes ellentétei, akiknek mégis akad egy közös vonásuk: mindketten eszeveszetten szerelmesek.
+Év: 1997 | Korhatár: 12 | Szereplők: Meg Ryan, Matthew Broderick, Kelly Preston, Tchéky Karyo, Maureen Stapleton</desc>
+    <credits>
+      <actor>Meg Ryan</actor>
+      <actor>Matthew Broderick</actor>
+      <actor>Kelly Preston</actor>
+      <actor>Tchéky Karyo</actor>
+      <actor>Maureen Stapleton</actor>
+    </credits>
+    <date>1997</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213011143 +0100" stop="20261213011357 +0100" channel="besthits">
+    <title lang="hu">-BH_Ajánló01</title>
+  </programme>
+  <programme start="20261213011357 +0100" stop="20261213100714 +0100" channel="besthits">
+    <title lang="hu">BEST MIX</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-mix.png" />
+    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
+  </programme>
+  <programme start="20261213013927 +0100" stop="20261213014557 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló015S</title>
+  </programme>
+  <programme start="20261213014331 +0100" stop="20261213014537 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló005</title>
+  </programme>
+  <programme start="20261213014537 +0100" stop="20261213041807 +0100" channel="cinemaster">
+    <title lang="hu">HARRY POTTER 1: A BÖLCSEK KÖVE</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/qrKcg4CbBm3165QNT3kQWQnqlTM.jpg" />
+    <desc lang="hu">Szülei halála után Harry Potter mostohaszülőknél nevelkedik. Sanyarú a sorsa, a lépcső alatti kuckóban lakik és elviselhetetlen az unokatestvére. Ám hamarosan kiderül, hogy Harry nem közönséges kisfiú, hanem egy varázsló házaspár árvája, aki csak átmenetileg keveredett a lényegről mit sem sejtő muglik közé.
+Év: 2001 | Korhatár: 16 | Szereplők: Daniel Radcliffe, Rupert Grint, Emma Watson, Richard Harris, Tom Felton</desc>
+    <credits>
+      <actor>Daniel Radcliffe</actor>
+      <actor>Rupert Grint</actor>
+      <actor>Emma Watson</actor>
+      <actor>Richard Harris</actor>
+      <actor>Tom Felton</actor>
+    </credits>
+    <date>2001</date>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261213014557 +0100" stop="20261213032812 +0100" channel="retrotv">
+    <title lang="hu">MY GIRL - AZ ELSŐ SZERELEM</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/zh5md1Muhvkznw2XszOQFmvdS9R.jpg" />
+    <desc lang="hu">Vada Sultenfuss életében a halál nagy szerepet játszik, ami rögeszméjévé válik. Az édesanyját elveszítette és az édesapja egy temetkezési vállalkozásból tartja el a családját. Részt vesz egy költészettel ismerkedő nyári kurzuson, hogy elkápráztassa az angol tanárját, akibe szerelmes.
+Év: 1991 | Korhatár: 12 | Szereplők: Anna Chlumsky, Macaulay Culkin, Dan Aykroyd, Jamie Lee Curtis, Richard Masur</desc>
+    <credits>
+      <actor>Anna Chlumsky</actor>
+      <actor>Macaulay Culkin</actor>
+      <actor>Dan Aykroyd</actor>
+      <actor>Jamie Lee Curtis</actor>
+      <actor>Richard Masur</actor>
+    </credits>
+    <date>1991</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213022123 +0100" stop="20261213031833 +0100" channel="vivatv">
+    <title lang="hu">BEST OF VIVA 2026/44.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-best-of-viva.png" />
+    <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
+  </programme>
+  <programme start="20261213024214 +0100" stop="20261213024528 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló007</title>
+  </programme>
+  <programme start="20261213024528 +0100" stop="20261213043709 +0100" channel="cinemaster2">
+    <title lang="hu">MINDENKÉPPEN TALÁN</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-mindenkeppen-talan.png" />
+    <desc lang="hu">Egy elvált apa meséli el tízéves lányának, hogyan ismerte meg az anyját — három nő, három történet, és egy titok, amelyet a végére tartogat.
+Év: 2008 | Korhatár: 12 | Szereplők: Ryan Reynolds, Isla Fisher, Derek Luke, Abigail Breslin, Elizabeth Banks</desc>
+    <credits>
+      <actor>Ryan Reynolds</actor>
+      <actor>Isla Fisher</actor>
+      <actor>Derek Luke</actor>
+      <actor>Abigail Breslin</actor>
+      <actor>Elizabeth Banks</actor>
+    </credits>
+    <date>2008</date>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213024629 +0100" stop="20261213025037 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+  <programme start="20261213025037 +0100" stop="20261213064416 +0100" channel="cinemaster4k">
+    <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 9. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-vilag-legszebb-tajai.png" />
+    <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261213031833 +0100" stop="20261213041907 +0100" channel="vivatv">
+    <title lang="hu">VIVA DANCE13 2026/39.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-dance13.png" />
+    <desc lang="hu">Dance-slágerek és mixek: a 13 legpörgősebb táncdal, utána DJ-mix.</desc>
+  </programme>
+  <programme start="20261213032812 +0100" stop="20261213033010 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló005S</title>
+  </programme>
+  <programme start="20261213033010 +0100" stop="20261213042740 +0100" channel="retrotv">
+    <title lang="hu">MIX AKTÁK: MAGYAR RETRO '90s VOL. 3</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-mix-aktak-magyar-retro-90s-vol-3.png" />
+    <desc lang="hu">A kilencvenes évek magyar retro slágereinek mixe, harmadik rész.</desc>
+  </programme>
+  <programme start="20261213041807 +0100" stop="20261213042517 +0100" channel="cinemaster">
+    <title lang="hu">-CM_Ajánló015</title>
+  </programme>
+  <programme start="20261213041907 +0100" stop="20261213052001 +0100" channel="vivatv">
+    <title lang="hu">VIVA - 1ÓRA - VIVA FRISSENSÜLTEK</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-1ora-viva-frissensultek.png" />
+    <desc lang="hu">Egy óra a legfrissebb megjelenésekből: új klipek és dalok a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261213042517 +0100" stop="20261213052517 +0100" channel="cinemaster">
+    <title lang="hu">MŰSORSZÜNET•</title>
+  </programme>
+  <programme start="20261213042740 +0100" stop="20261213043550 +0100" channel="retrotv">
+    <title lang="hu">-RTV_Ajánló020</title>
+  </programme>
+  <programme start="20261213043550 +0100" stop="20261213053550 +0100" channel="retrotv">
+    <title lang="hu">MŰSORSZÜNET•••</title>
+  </programme>
+  <programme start="20261213043709 +0100" stop="20261213044519 +0100" channel="cinemaster2">
+    <title lang="hu">-CM2_Ajánló018</title>
+  </programme>
+  <programme start="20261213044519 +0100" stop="20261213054519 +0100" channel="cinemaster2">
+    <title lang="hu">MŰSORSZÜNET••</title>
+  </programme>
+  <programme start="20261213052001 +0100" stop="20261213061813 +0100" channel="vivatv">
+    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/36.</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-viva-akkor-es-most.png" />
+    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
+  </programme>
+  <programme start="20261213064416 +0100" stop="20261213064556 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló003</title>
+  </programme>
+  <programme start="20261213064556 +0100" stop="20261213072113 +0100" channel="cinemaster4k">
+    <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 3. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-a-vilag-legszebb-tajai.png" />
+    <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261213072113 +0100" stop="20261213072239 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló001</title>
+  </programme>
+  <programme start="20261213072239 +0100" stop="20261213075641 +0100" channel="cinemaster4k">
+    <title lang="hu">CSODÁLATOS TERMÉSZET, 2. (4K)</title>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-csodalatos-termeszet.png" />
+    <desc lang="hu">Természetfilm a Föld csodálatos élővilágáról és tájairól, 4K minőségben.</desc>
+  </programme>
+  <programme start="20261213075641 +0100" stop="20261213080049 +0100" channel="cinemaster4k">
+    <title lang="hu">-CM+4K_Ajánló005</title>
+  </programme>
+  <programme start="20261213100714 +0100" stop="20261213100928 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló01</title>
   </programme>
 </tv>
