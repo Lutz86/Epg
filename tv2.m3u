@@ -30,7 +30,7 @@ http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/retro-tv.m3u8
 #EXTINF:0 tvg-id="HBO.hu" type="stream" channelId="1330" name="HBO HD" tvg-name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big",HBO HD
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=3236&extension=ts
+http://line.liondnscloud.ru:80/live/432e3712/8eef54e6/263581.ts
 #EXTINF:0 tvg-id="HBO2.hu" type="stream" channelId="935" name="HBO 2" tvg-name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big",HBO 2
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=3235&extension=ts
 #EXTINF:0 tvg-id="HBO3.hu" type="stream" channelId="3184" name="HBO 3" tvg-name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big",HBO 3
