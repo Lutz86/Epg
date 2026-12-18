@@ -120,7 +120,7 @@ http://213.163.13.122:1559/udp/239.1.10.144:2000
 #EXTINF:0 tvg-id="SpektrumHome.hu" type="stream" channelId="2935" name="Spektrum Home" tvg-name="Spektrum Home" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Sprektrumhome.png",Spektrum Home
 http://213.163.13.122:1559/udp/239.1.10.166:2000
 #EXTINF:0 tvg-id="RTLOtthon.hu" type="stream" channelId="2935" name="*RTL Otthon*" tvg-name="*RTL Otthon*" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTLothon.png",*RTL Otthon*
-http://213.163.13.122:1559/udp/239.1.10.93:2000
+http://88.212.7.14/live/rtl_otthon_atk/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTINF:0 tvg-id="FoodNetwork.hu" type="stream" channelId="1244" name="Food Network" tvg-name="Food Network" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Foodnetwork.png" size="Big",Food Network
 http://london-cache-2.antik.sk:81/live/fn_hungary/index.m3u8
 #EXTINF:0 tvg-id="TVPaprika.hu" type="stream" channelId="2936" name="TV Paprika" tvg-name="TV Paprika" logo="https://os.md/C64H.png",TV Paprika
