@@ -1023,6 +1023,26 @@
   <channel id="cinemaster4k">
     <display-name>Cinemaster 4K</display-name>
   </channel>
+  <channel id="twitch-biu_kitsune">
+    <display-name>Biu_Kitsune</display-name>
+    <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/9d372652-f01c-4f48-84b8-7a4f8408dabc-profile_image-300x300.png" />
+  </channel>
+  <channel id="twitch-zsotyaplays">
+    <display-name>ZsotyaPlays</display-name>
+    <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/cf7bb11d-bef4-4d34-8ea5-bff4576cb218-profile_image-300x300.png" />
+  </channel>
+  <channel id="twitch-moakaash">
+    <display-name>MoaKaaSH</display-name>
+    <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/f941de10-20c7-4bf3-b86e-5ec3889ceb97-profile_image-300x300.png" />
+  </channel>
+  <channel id="twitch-mogacs">
+    <display-name>Mogacs</display-name>
+    <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/36122788-6094-423e-b6b0-e4f834da360b-profile_image-300x300.png" />
+  </channel>
+  <channel id="twitch-minnah_mia">
+    <display-name>Minnah_Mia</display-name>
+    <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/56e882d1-46f3-458a-a144-42c7fcd49624-profile_image-300x300.png" />
+  </channel>
   <programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="360TuneBox.hu">
     <title lang="hu">Dj Mixes Premiere</title>
     <desc lang="hu">DJ Mixes performed at live events - clubbing music sets</desc>
@@ -151878,5 +151898,40 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261219091945 +0100" stop="20261219092108 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló_K</title>
+  </programme>
+  <programme start="20261218210410 +0000" stop="20261219093410 +0000" channel="twitch-biu_kitsune">
+    <title lang="hu">Nem élőben</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">Biu_Kitsune jelenleg nem élőben. twitch.tv/biu_kitsune</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/f6b09cf1-71b7-4881-b0e1-02138f708cdd-channel_offline_image-1920x1080.jpeg" />
+  </programme>
+  <programme start="20261218162919 +0000" stop="20261219093410 +0000" channel="twitch-zsotyaplays">
+    <title lang="hu">MINDENT ÉN IRÁNYÍTOK!! BEFEJEZÉS INCOMING!! MAGYAR FELIRATTAL #10 #nothingimpossible</title>
+    <sub-title lang="hu">CONTROL Resonant</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/zsotyaplays | Nézők: 14 | Nyelv: HU</desc>
+    <category lang="hu">CONTROL Resonant</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/1338428218_IGDB-285x380.jpg" />
+  </programme>
+  <programme start="20261218175335 +0000" stop="20261219093410 +0000" channel="twitch-moakaash">
+    <title lang="hu">KARÁCSONYI NYEREMÉNYJÁTÉK 18. NAP MA: wowika és dolgok történése A LEGNAGYOBB STREAMATHON 2911. NAPJÁN !kontroller !switch2</title>
+    <sub-title lang="hu">Grand Theft Auto VI</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/moakaash | Nézők: 138 | Nyelv: HU</desc>
+    <category lang="hu">Grand Theft Auto VI</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-285x380.jpg" />
+  </programme>
+  <programme start="20261218201525 +0000" stop="20261219093410 +0000" channel="twitch-mogacs">
+    <title lang="hu">🌴 GTA 6 #10 – Zenélünk és bűnözünk tovább 🇭🇺 | Magyar hanggal🔥 | !dc !shop !ego</title>
+    <sub-title lang="hu">Grand Theft Auto VI</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/mogacs | Nézők: 138 | Nyelv: HU</desc>
+    <category lang="hu">Grand Theft Auto VI</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-285x380.jpg" />
+  </programme>
+  <programme start="20261218210410 +0000" stop="20261219093410 +0000" channel="twitch-minnah_mia">
+    <title lang="hu">Nem élőben</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">Minnah_Mia jelenleg nem élőben. twitch.tv/minnah_mia</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/267d951d-afb4-4080-bfd1-5e40647530d1-channel_offline_image-1920x1080.jpeg" />
   </programme>
 </tv>
