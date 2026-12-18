@@ -149360,410 +149360,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://image.tmdb.org/t/p/w500/zfredju0Nk5pyaLpbD4SJ7dYAmw.jpg" />
     <desc lang="hu">Ed Mancini, a bevásárlóközpontok mágnása megbízza Emilyt, hogy vezesse a legnagyobb befektetők karácsonyi gáláját, ezért Emily a Mikulás-kiképzőtáborba indul, hogy ihletet és egy tökéletes Mikulást találjon, és sikeressé tegye az estét.</desc>
   </programme>
-  <programme start="20261216055200 +0100" stop="20261216064939 +0100" channel="vivatv">
-    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/41.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
-    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261216055938 +0100" stop="20261216065952 +0100" channel="cinemaster4k">
-    <title lang="hu">CSODÁLATOS TÁJAK - NÉMETORSZÁG (4K)</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-tajak-nemetorszag.png" />
-    <desc lang="hu">Természetfilm Németország legszebb tájairól, 4K minőségben.</desc>
-  </programme>
-  <programme start="20261216062658 +0100" stop="20261216063004 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló007S</title>
-  </programme>
-  <programme start="20261216063004 +0100" stop="20261216081056 +0100" channel="retrotv">
-    <title lang="hu">BÚJÓCSKA</title>
-    <icon src="https://image.tmdb.org/t/p/w500/orY4PX3TNFdCbdVwhKY32UKMvoA.jpg" />
-    <desc lang="hu">Dr. Richard Goodman nemrégiben özvegyült meg. A pszichiáter a kilencéves kislányával együtt próbálja túltenni magát felesége hirtelen elvesztésén. Emily azonban nehéz eset: képtelen feldolgozni a történeteket. Apja megkéri egykori tanítványát, Dr. Katherine Carsont, hogy segítsen a világtól egyre jobban elzárkózó kislánynak. Több hónapos kezelés után Goodman úgy dönt, hogy New Yorkból egy csendes kisvárosba költöznek. Ám ez sem javít a helyzeten, sőt, Emily egyre több időt tölt új, képzelt barátja társaságában, aki élvezettel játssza halálos játékait.
-Év: 2005 | Korhatár: 18 | Szereplők: Robert De Niro, Dakota Fanning, Famke Janssen, Elisabeth Shue, Amy Irving</desc>
-    <credits>
-      <actor>Robert De Niro</actor>
-      <actor>Dakota Fanning</actor>
-      <actor>Famke Janssen</actor>
-      <actor>Elisabeth Shue</actor>
-      <actor>Amy Irving</actor>
-    </credits>
-    <date>2005</date>
-    <rating>
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261216064126 +0100" stop="20261216064532 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló008</title>
-  </programme>
-  <programme start="20261216064532 +0100" stop="20261216082605 +0100" channel="cinemaster">
-    <title lang="hu">FELELSZ VAGY MERSZ?</title>
-    <icon src="https://image.tmdb.org/t/p/w500/ei2waWQAG8NP244WShIFgGu9IOu.jpg" />
-    <desc lang="hu">Egy ártatlannak induló “felelsz vagy mersz” játék halálosra fordul, amikor valaki –vagy valami– elkezdi megbüntetni azokat, akik hazudnak, vagy nem merik megtenni, amit választottak.
-Év: 2018 | Korhatár: 16 | Szereplők: Lucy Hale, Nolan Gerard Funk, Violett Beane, Tyler Posey, Hayden Szeto</desc>
-    <credits>
-      <actor>Lucy Hale</actor>
-      <actor>Nolan Gerard Funk</actor>
-      <actor>Violett Beane</actor>
-      <actor>Tyler Posey</actor>
-      <actor>Hayden Szeto</actor>
-    </credits>
-    <date>2018</date>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261216064939 +0100" stop="20261216074813 +0100" channel="vivatv">
-    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/43.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
-    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261216065952 +0100" stop="20261216080007 +0100" channel="cinemaster4k">
-    <title lang="hu">CSODÁLATOS TERMÉSZET, 1. (4K)</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-termeszet.png" />
-    <desc lang="hu">Természetfilm a Föld csodálatos élővilágáról és tájairól, 4K minőségben.</desc>
-  </programme>
-  <programme start="20261216074552 +0100" stop="20261216075516 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló020</title>
-  </programme>
-  <programme start="20261216074813 +0100" stop="20261216084846 +0100" channel="vivatv">
-    <title lang="hu">VIVA ITTHON 2026/45.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-itthon.png" />
-    <desc lang="hu">Magyar zene itthon: hazai előadók legfrissebb klipjei.</desc>
-  </programme>
-  <programme start="20261216075516 +0100" stop="20261216083703 +0100" channel="cinemaster2">
-    <title lang="hu">DÖGLÖTT AKTÁK, V/15.</title>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
-    <desc lang="hu">A philadelphiai nyomozócsoport lezáratlan, régi bűnügyeket nyit újra, és a múlt nyomai alapján keresi az igazságot.</desc>
-  </programme>
-  <programme start="20261216080007 +0100" stop="20261216080151 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló004</title>
-  </programme>
-  <programme start="20261216080200 +0100" stop="20261216090810 +0100" channel="cinemaster4k">
-    <title lang="hu">INDUL A BAKTERHÁZ (4K)</title>
-    <icon src="https://image.tmdb.org/t/p/w500/fgAd27qMb8fKcxbTLOAHL9LIZWp.jpg" />
-    <desc lang="hu">Nehéz az élet a tanyavilágban. Regős Bendegúz, az égetni valóan rossz csemete sokat tudna róla mesélni. Gyerekkorában sokféle dolgot tartottak felőle: hogy csodagyerek, meg, hogy akasztották volna fel kétnapos korában. Most az anyja elszegődteti a bakterházba. A kisfiú szenved a pénzéhes lókupec, a lusta bakter, a fukar paraszt, de legfőképpen a Büdös Banya miatt.
-Év: 1980 | Korhatár: 16 | Szereplők: Olvasztó Imre, Koltai Róbert, Horváth Teri, Haumann Péter, Molnár Piroska</desc>
-    <credits>
-      <actor>Olvasztó Imre</actor>
-      <actor>Koltai Róbert</actor>
-      <actor>Horváth Teri</actor>
-      <actor>Haumann Péter</actor>
-      <actor>Molnár Piroska</actor>
-    </credits>
-    <date>1980</date>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261216081056 +0100" stop="20261216081506 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló010</title>
-  </programme>
-  <programme start="20261216081506 +0100" stop="20261216094116 +0100" channel="retrotv">
-    <title lang="hu">SZUPERHEKUS KUTYABŐRBEN</title>
-    <icon src="https://image.tmdb.org/t/p/w500/csO3e3AXlv2S4sJECBq0DrRRLw3.jpg" />
-    <desc lang="hu">Megölnek egy San Diegó-i nyomozót, aki nagyszabású bűnügyben nyomoz. Munkáját Jack Wilder (Chuck Norris) nyomozó veszi át, s az üggyel együtt meghalt barátja leghűbb segítőjét, a kutyáját is örökli. A két kopó remekül kiegészíti egymást: az egyik erős mint a bivaly, gyors mint a villám, a másik pedig megbízható és szuperintelligens. Persze mi sem természetesebb, hogy az utóbbinak van négy lába.
-Év: 1995 | Korhatár: 16 | Szereplők: Chuck Norris, Michele Lamar Richards, Clyde Kusatsu, Herta Ware, Carmine Caridi</desc>
-    <credits>
-      <actor>Chuck Norris</actor>
-      <actor>Michele Lamar Richards</actor>
-      <actor>Clyde Kusatsu</actor>
-      <actor>Herta Ware</actor>
-      <actor>Carmine Caridi</actor>
-    </credits>
-    <date>1995</date>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261216082605 +0100" stop="20261216083033 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló010</title>
-  </programme>
-  <programme start="20261216083033 +0100" stop="20261216104348 +0100" channel="cinemaster">
-    <title lang="hu">A KILENCEDIK KAPU</title>
-    <icon src="https://image.tmdb.org/t/p/w500/rxw9l9YNL14ODdmAavUwHLBjiDo.jpg" />
-    <desc lang="hu">Dean Corso könyvkereskedõ a ritka, régi és ennél fogva természetesen drága könyvekre specializálódott, afféle könyvdetektív. Egy nap Boris Balkan New York-i könyvgyűjtõ felfogadja, hogy frissen szerzett könyvét, A sötétség fejedelmének kilenc kapuját összehasonlítsa az Európában fellelhetõ másik két példánnyal, hogy saját példájának eredetiségét bizonyítsa. Egyszerű ügynek tűnik, mégis halálos játszma lesz belõle. A sátáni könyvek nyomozása során biztosra vehetõ, hogy Corso jó úton jár, hiszen a könyv tulajdonosainak halálozási aránya jelentõsen megnõ (természetesen nem végelgyengülésben). Corso mindamellett, hogy igyekszik kideríteni, mi is a három könyv rejtvényének a megfejtése, elsõsorban igyekszik életben maradni.
-Év: 1999 | Korhatár: 16 | Szereplők: Johnny Depp, Frank Langella, Lena Olin, Emmanuelle Seigner, Barbara Jefford</desc>
-    <credits>
-      <actor>Johnny Depp</actor>
-      <actor>Frank Langella</actor>
-      <actor>Lena Olin</actor>
-      <actor>Emmanuelle Seigner</actor>
-      <actor>Barbara Jefford</actor>
-    </credits>
-    <date>1999</date>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261216083703 +0100" stop="20261216084513 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló018</title>
-  </programme>
-  <programme start="20261216084513 +0100" stop="20261216092635 +0100" channel="cinemaster2">
-    <title lang="hu">SZÜLETETT FELESÉGEK, III/16.</title>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
-    <desc lang="hu">A Wisteria Lane látszólag tökéletes feleségeinek élete tele van titkokkal, intrikákkal és váratlan fordulatokkal.</desc>
-  </programme>
-  <programme start="20261216084846 +0100" stop="20261216094930 +0100" channel="vivatv">
-    <title lang="hu">BEST OF VIVA 2026/46.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-of-viva.png" />
-    <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
-  </programme>
-  <programme start="20261216090810 +0100" stop="20261216091016 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló005</title>
-  </programme>
-  <programme start="20261216090924 +0100" stop="20261216091138 +0100" channel="besthits">
-    <title lang="hu">-BH_Ajánló01</title>
-  </programme>
-  <programme start="20261216091016 +0100" stop="20261216103822 +0100" channel="cinemaster4k">
-    <title lang="hu">TELEDILI (4K)</title>
-    <icon src="https://image.tmdb.org/t/p/w500/yd2MN9zA30eGjf89DaaNoUXbRNp.jpg" />
-    <desc lang="hu">A Kanble család teljesen hétköznapi életet él. A szülők kapcsolata azonban nem felhőtlen, ugyanis a családfő túl sok időt tölt a tévé előtt. Egy szép napon Knablené nem bírja tovább a gyűrődést, és összetöri a tévékészüléket. Ez persze még tovább fokozza a köztük lévő feszültséget. Már-már elviselhetetlenné válik a hangulat, amikor is egy fura ügynök kopogtat az ajtón. Az ügynök ajánlata, egy szupertévé, amelyen 666 csatornát lehet fogni. Mielőtt még Knable apukában realizálódna, hogy tulajdonképpen eladta egy televízióért a lelkét, a készülék beszippantja, és egy bizarr világba repíti őket...
-Év: 1992 | Korhatár: 12 | Szereplők: John Ritter, Pam Dawber, Jeffrey Jones, David Tom, Heather McComb</desc>
-    <credits>
-      <actor>John Ritter</actor>
-      <actor>Pam Dawber</actor>
-      <actor>Jeffrey Jones</actor>
-      <actor>David Tom</actor>
-      <actor>Heather McComb</actor>
-    </credits>
-    <date>1992</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261216091200 +0100" stop="20261216101244 +0100" channel="besthits">
-    <title lang="hu">CSAK A ZENE VAN...: BONEY M LIVE KONCERT - BÉCS 1979</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csak-a-zene-van-boney-m-live-koncert-becs-1979.png" />
-  </programme>
-  <programme start="20261216092635 +0100" stop="20261216093039 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló009</title>
-  </programme>
-  <programme start="20261216093039 +0100" stop="20261216101124 +0100" channel="cinemaster2">
-    <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/19.</title>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
-    <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
-  </programme>
-  <programme start="20261216094116 +0100" stop="20261216094522 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló009S</title>
-  </programme>
-  <programme start="20261216094522 +0100" stop="20261216111456 +0100" channel="retrotv">
-    <title lang="hu">IDEGRONCS DERBI</title>
-    <icon src="https://image.tmdb.org/t/p/w500/rYoZR4EtrfziT5WXhZzcNbH5GuE.jpg" />
-    <desc lang="hu">Két férfi élete és szakmai karrierje legfontosabb napján: az egyik üzletember, a másik útonálló. Az, hogy találkoznak, sőt muszáj egy teljes napot egy autóban tölteniük, mindkettejük számára katasztrófa. Az üzletember fontos tárgyalása előtt kénytelen saját és a szomszédja összes nyamvadt csemetéjét elfuvarozni az iskolába. A rabló pedig egy sikertelen bankrablás helyszínéről menekülve éppen az ő kocsijukba ugrik be túszokat szedni. Az még hagyján, hogy nyomában a rendőrség, de most a háta mögött, a hátsó ülésen még öt elviselhetetlen takonypóc is terpeszkedik.
-Év: 1996 | Korhatár: 12 | Szereplők: Tom Arnold, David Paymer, Rhea Perlman, Rod Steiger, Kim Coates</desc>
-    <credits>
-      <actor>Tom Arnold</actor>
-      <actor>David Paymer</actor>
-      <actor>Rhea Perlman</actor>
-      <actor>Rod Steiger</actor>
-      <actor>Kim Coates</actor>
-    </credits>
-    <date>1996</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261216094930 +0100" stop="20261216102313 +0100" channel="vivatv">
-    <title lang="hu">VIVA - JÖN AZ ÜNNEP! 16.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
-    <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261216101124 +0100" stop="20261216101532 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló010</title>
-  </programme>
-  <programme start="20261216101244 +0100" stop="20261216101458 +0100" channel="besthits">
-    <title lang="hu">-BH_Ajánló01</title>
-  </programme>
-  <programme start="20261216101458 +0100" stop="20261216115052 +0100" channel="besthits">
-    <title lang="hu">CSAK A ZENE VAN...: SCOOTER KONCERT 2013</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csak-a-zene-van-scooter-koncert-2013.png" />
-    <desc lang="hu">A Scooter német technozenekar 2013-as koncertje.</desc>
-  </programme>
-  <programme start="20261216101532 +0100" stop="20261216115752 +0100" channel="cinemaster2">
-    <title lang="hu">NAGYFIÚK</title>
-    <icon src="https://image.tmdb.org/t/p/w500/cQGM5k1NtU85n4TUlrOrwijSCcm.jpg" />
-    <desc lang="hu">Harminc évvel a középiskola befejezése után újra találkozik egymással az öt egykori jó barát. Szomorú aktualitása a dolognak, hogy meghalt a kosárlabdaedzőjük, akivel megnyerték a bajnokságot. Ha már a temetésére végre összejött a csapat, kihasználják az alkalmat, és együtt töltik a hétvégét a feleségeik és gyerekeik társaságában, méghozzá az edzőjük tóparti házában, ahol régen a győzelmüket is ünnepelték.
-Év: 2010 | Korhatár: 12 | Szereplők: Adam Sandler, Kevin James, Chris Rock, David Spade, Rob Schneider</desc>
-    <credits>
-      <actor>Adam Sandler</actor>
-      <actor>Kevin James</actor>
-      <actor>Chris Rock</actor>
-      <actor>David Spade</actor>
-      <actor>Rob Schneider</actor>
-    </credits>
-    <date>2010</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261216102313 +0100" stop="20261216114101 +0100" channel="vivatv">
-    <title lang="hu">VIVA CHART SHOW 2026/42.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-chart-show.png" />
-    <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
-  </programme>
-  <programme start="20261216103822 +0100" stop="20261216104006 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló004</title>
-  </programme>
-  <programme start="20261216104006 +0100" stop="20261216123057 +0100" channel="cinemaster4k">
-    <title lang="hu">SZÖKEVÉNYVONAT (4K)</title>
-    <icon src="https://image.tmdb.org/t/p/w500/yEvMuhIdwPhhEtikAihxUTM1u75.jpg" />
-    <desc lang="hu">Akár az állatokkal, úgy bánik az alaszkai szuperbiztonságos börtön igazgatója az elítéltekkel. Két veszélyes bűnözőnek, Mannynek és Bucknak azonban mégis sikerül megszöknie. A két menekülő felkapaszkodik az arra haladó, egymáshoz kapcsolt mozdonyokra. A szökevény vonat segítségével a két mindenre elszánt elítélt és az általuk túszul ejtett fiatal nő megkísérli a lehetetlent: élve kijutni a jeges pokolból. A mozdonyvezető szívrohamot kap, a szerelvény elszabadul. Ráadásul az őket mindig is gyűlölő, ugyanakkor tőlük nem sokban különböző igazgató a nyomukban van.
-Év: 1985 | Korhatár: 16 | Szereplők: Jon Voight, Eric Roberts, Rebecca De Mornay, Kyle T. Heffner, John P. Ryan</desc>
-    <credits>
-      <actor>Jon Voight</actor>
-      <actor>Eric Roberts</actor>
-      <actor>Rebecca De Mornay</actor>
-      <actor>Kyle T. Heffner</actor>
-      <actor>John P. Ryan</actor>
-    </credits>
-    <date>1985</date>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261216104348 +0100" stop="20261216104532 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló004</title>
-  </programme>
-  <programme start="20261216104532 +0100" stop="20261216123031 +0100" channel="cinemaster">
-    <title lang="hu">OLLÓKEZŰ EDWARD</title>
-    <icon src="https://image.tmdb.org/t/p/w500/e0FqKFvGPdQNWG8tF9cZBtev9Em.jpg" />
-    <desc lang="hu">Fiút barkácsolt magának az öreg, különc feltaláló. Az Edward névre keresztelt, érző, gondolkodó lény majdnem teljesen kész, már csak a kezei helyén éktelenkednek ollók. Sajnos ott is maradnak, mert az öreg meghal, mielőtt a művét befejezhette volna. A jószívű Peg talál rá a lakatlan kastélyban. Magához veszi a megárvult fiút, tudja, hogy a félelmetes kinézet melegszívű, érző lényt takar. Edwardot lassan a városka többi lakója is megkedveli, különösen, hogy az ollói révén hasznossá tudja magát tenni. Hamarosan beleszeret a csinos Kimbe, ám ez nem mindenkinek nyeri el a tetszését.
-Év: 1990 | Korhatár: 12 | Szereplők: Johnny Depp, Winona Ryder, Dianne Wiest, Anthony Michael Hall, Kathy Baker</desc>
-    <credits>
-      <actor>Johnny Depp</actor>
-      <actor>Winona Ryder</actor>
-      <actor>Dianne Wiest</actor>
-      <actor>Anthony Michael Hall</actor>
-      <actor>Kathy Baker</actor>
-    </credits>
-    <date>1990</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261216111456 +0100" stop="20261216112024 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló013</title>
-  </programme>
-  <programme start="20261216112024 +0100" stop="20261216130319 +0100" channel="retrotv">
-    <title lang="hu">BUNYÓ KARÁCSONYIG</title>
-    <icon src="https://image.tmdb.org/t/p/w500/kZYAN78ARDZZLDPig4yBnNsNUW2.jpg" />
-    <desc lang="hu">Moses (Bud Spencer) a vadnyugat egyik legügyesebb és legádázabb fejvadásza. E dicső foglalkozással igyekszik eltartani népes családját. Jól jönne neki az 5000 dollár, amit az elvetemült Sam Stone (Boots Southerland) fejére tűztek ki. Moses házában váratlanul megjelenik testvére, Travis (Terence Hill), akit nem igazán kedvel. Moses szívesen szabadulna öccse társaságától, de képtelen lerázni. Ráadásul állandóan összetűzésbe keverednek. Sam Stone elfogása sem megy simán, mert mindig sikerül átejtenie a fivéreket.
-Év: 1994 | Korhatár: 12 | Szereplők: Terence Hill, Bud Spencer, Boots Southerland, Ruth Buzzi, Neil Summers</desc>
-    <credits>
-      <actor>Terence Hill</actor>
-      <actor>Bud Spencer</actor>
-      <actor>Boots Southerland</actor>
-      <actor>Ruth Buzzi</actor>
-      <actor>Neil Summers</actor>
-    </credits>
-    <date>1994</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261216114101 +0100" stop="20261216123809 +0100" channel="vivatv">
-    <title lang="hu">VIVA DANCE13 2026/47.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-dance13.png" />
-    <desc lang="hu">Dance-slágerek és mixek: a 13 legpörgősebb táncdal, utána DJ-mix.</desc>
-  </programme>
-  <programme start="20261216115052 +0100" stop="20261216115530 +0100" channel="besthits">
-    <title lang="hu">-BH_Ajánló02</title>
-  </programme>
-  <programme start="20261216115530 +0100" stop="20261216204847 +0100" channel="besthits">
-    <title lang="hu">BEST MIX</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-mix.png" />
-    <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
-  </programme>
-  <programme start="20261216115752 +0100" stop="20261216120002 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló005</title>
-  </programme>
-  <programme start="20261216120002 +0100" stop="20261216133906 +0100" channel="cinemaster2">
-    <title lang="hu">AZ 50 ELSŐ RANDI</title>
-    <icon src="https://image.tmdb.org/t/p/w500/lzUI2Cg7OMfcUNv3f7MywYNBjs6.jpg" />
-    <desc lang="hu">Henry a paradicsomi Hawaii-on éli az unatkozó playboyok édes életét. Egyik reggel azonban találkozik a csinos Lucyval, akinek remek a humora, bájos a mosolya és palacsintájából épp meseházat épít a tányérján. Egyszóval teljesen belehabarodik a lányba. Minden nagyszerűen alakul, de másnap kiderül, hogy Lucy semmire sem emlékszik a vidám randiból, mivel rövid távú memóriája egy autóbalesetben jóvátehetetlenül megsérült. Így Henrynek nem marad más választása: minden nap újból nekiveselkedik, hogy meghódítja Lucyt.
-Év: 2004 | Korhatár: 12 | Szereplők: Adam Sandler, Drew Barrymore, Rob Schneider, Sean Astin, Lusia Strus</desc>
-    <credits>
-      <actor>Adam Sandler</actor>
-      <actor>Drew Barrymore</actor>
-      <actor>Rob Schneider</actor>
-      <actor>Sean Astin</actor>
-      <actor>Lusia Strus</actor>
-    </credits>
-    <date>2004</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261216123031 +0100" stop="20261216123533 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
-  </programme>
-  <programme start="20261216123057 +0100" stop="20261216123505 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló005</title>
-  </programme>
-  <programme start="20261216123505 +0100" stop="20261216143213 +0100" channel="cinemaster4k">
-    <title lang="hu">SZÉTTÖRVE (4K)</title>
-    <icon src="https://image.tmdb.org/t/p/w500/ow2BSQGKJtZpH2zZY1rmX8eXKAi.jpg" />
-    <desc lang="hu">Miközben a disszociatív identitászavar mentális megosztottsága régóta lenyűgözi és próbára teszi a tudományt, él az a vélekedés is, hogy egyeseknél sajátos testi attribútumok rendelődnek minden személyiséghez és adott esetben fizikálisan is több személyiségre oszlik az az egyetlen illető. Noha Kevin már feltárt 23 személyiséget pszichiáterének, Dr. Fletchernek, még van egy rejtett személyisége, amely felbukkan és dominálja a többit. Miután elrabol három tinédzser lányt, köztük az önfejű és eszes Caseyt, Kevinben kitör a harc a túlélésért a többi személyiségével - és a körülötte lévőkkel - miközben elkezdnek leomlani benne a különböző énjeit elválasztó falak.
-Év: 2017 | Korhatár: 16 | Szereplők: James McAvoy, Anya Taylor-Joy, Haley Lu Richardson, Jessica Sula, Betty Buckley</desc>
-    <credits>
-      <actor>James McAvoy</actor>
-      <actor>Anya Taylor-Joy</actor>
-      <actor>Haley Lu Richardson</actor>
-      <actor>Jessica Sula</actor>
-      <actor>Betty Buckley</actor>
-    </credits>
-    <date>2017</date>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261216123533 +0100" stop="20261216144819 +0100" channel="cinemaster">
-    <title lang="hu">BÉRGYILKOSOK</title>
-    <icon src="https://image.tmdb.org/t/p/w500/e28WTCx40slsHMPGSFvX8TeNGwV.jpg" />
-    <desc lang="hu">Rath-t még a hidegháború éveiben szervezték be egy munkára, amelynek elvégzésére csak néhány kivételes ember volt képes. Rath bérgyilkos volt, aki mindig tudta, melyik oldalon áll. A világ azonban megváltozott: a hidegháború a múlté, egyszerre minden bizonytalanná, átláthatatlanná vált. Bain már ennek a régi szabályokat elvető világnak a gyermeke. A szakma íratlan törvényei számára semmit sem jelentenek, egyetlen célja, hogy mindenáron ő legyen az elsőszámú profi, a bérgyilkosok királya. Ehhez azonban el kell távolítania Rath-t, azaz meg kell ölnie a veterán mestert. A macska-egér harc megkezdődik, az üldöző és üldözött személye azonban hamarosan felcserélődik.
-Év: 1995 | Korhatár: 16 | Szereplők: Sylvester Stallone, Antonio Banderas, Julianne Moore, Anatoli Davydov, Muse Watson</desc>
-    <credits>
-      <actor>Sylvester Stallone</actor>
-      <actor>Antonio Banderas</actor>
-      <actor>Julianne Moore</actor>
-      <actor>Anatoli Davydov</actor>
-      <actor>Muse Watson</actor>
-    </credits>
-    <date>1995</date>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261216123809 +0100" stop="20261216133853 +0100" channel="vivatv">
-    <title lang="hu">BEST OF VIVA 2026/46.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-of-viva.png" />
-    <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
-  </programme>
-  <programme start="20261216130319 +0100" stop="20261216130517 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló005S</title>
-  </programme>
-  <programme start="20261216130517 +0100" stop="20261216145635 +0100" channel="retrotv">
-    <title lang="hu">ÓVAKODJ A TÖRPÉTŐL!</title>
-    <icon src="https://image.tmdb.org/t/p/w500/7T8e1sGD6UNn7YPJxy8wMU0jNg7.jpg" />
-    <desc lang="hu">Óvakodj a törpétől! - figyelmezteti a csinos, szőke lányt a sebesült férfi. De ki az a törpe? - rémüldözik a nemrég elvált Gloria, akinek egy csapásra fölpezsdül az unalmas könyvtárosi élete. A lány azt sem tudja, ki az a fiatalember, akit fölvett a kocsijába, és most itt hever holtan. Mire tisztázhatná a helyzetet, a hulla eltűnik és természetesen senki sem hisz neki. Ezután is furcsábbnál furcsább dolgok történnek vele. Gloria azonban visszaveri az albínó támadását, lerázza a szexőrültet, önvédelemből elteszi láb alól a gyilkost. Egyedül csak Carlson felügyelő segítségére számíthat.
-Év: 1978 | Korhatár: 12 | Szereplők: Goldie Hawn, Chevy Chase, Burgess Meredith, Eugene Roche, Dudley Moore</desc>
-    <credits>
-      <actor>Goldie Hawn</actor>
-      <actor>Chevy Chase</actor>
-      <actor>Burgess Meredith</actor>
-      <actor>Eugene Roche</actor>
-      <actor>Dudley Moore</actor>
-    </credits>
-    <date>1978</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261216133853 +0100" stop="20261216144555 +0100" channel="vivatv">
     <title lang="hu">VIVA CLUB ROTATION 2026/37.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-club-rotation.png" />
     <desc lang="hu">Klubzenék forgásban: a legfrissebb dance és elektronikus slágerek.</desc>
-  </programme>
-  <programme start="20261216133906 +0100" stop="20261216134514 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló014</title>
   </programme>
   <programme start="20261216134514 +0100" stop="20261216151646 +0100" channel="cinemaster2">
     <title lang="hu">HOTEL TRANSYLVANIA - AHOL A SZÖRNYEK LAZULNAK</title>
@@ -149781,9 +149381,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>6</value>
     </rating>
-  </programme>
-  <programme start="20261216143213 +0100" stop="20261216143547 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló007</title>
   </programme>
   <programme start="20261216143547 +0100" stop="20261216162203 +0100" channel="cinemaster4k">
     <title lang="hu">SZÖRNYECSKÉK (4K)</title>
@@ -149807,9 +149404,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
   </programme>
-  <programme start="20261216144819 +0100" stop="20261216145025 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló005</title>
-  </programme>
   <programme start="20261216145025 +0100" stop="20261216163929 +0100" channel="cinemaster">
     <title lang="hu">FŰRÉSZ 3</title>
     <icon src="https://image.tmdb.org/t/p/w500/4iO9n24Rb10peXV0JH2EldIOrAp.jpg" />
@@ -149827,9 +149421,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>X</value>
     </rating>
   </programme>
-  <programme start="20261216145635 +0100" stop="20261216150045 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló010</title>
-  </programme>
   <programme start="20261216150045 +0100" stop="20261216165459 +0100" channel="retrotv">
     <title lang="hu">ANGYALOK VÁROSA</title>
     <icon src="https://image.tmdb.org/t/p/w500/tPSZJTSK4e5qwaJATaxtiARWF2d.jpg" />
@@ -149846,9 +149437,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261216151646 +0100" stop="20261216152000 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló007</title>
   </programme>
   <programme start="20261216151938 +0100" stop="20261216164159 +0100" channel="vivatv">
     <title lang="hu">VIVA LIVE - SOULWAVE</title>
@@ -149872,9 +149460,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261216162203 +0100" stop="20261216162537 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló007</title>
-  </programme>
   <programme start="20261216162537 +0100" stop="20261216175758 +0100" channel="cinemaster4k">
     <title lang="hu">JURASSIC PARK 3 (4K)</title>
     <icon src="https://image.tmdb.org/t/p/w500/7yqei034xu9WVZzNo7RqvTYjk0Z.jpg" />
@@ -149891,9 +149476,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261216163929 +0100" stop="20261216164537 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló013</title>
   </programme>
   <programme start="20261216164159 +0100" stop="20261216173909 +0100" channel="vivatv">
     <title lang="hu">BEST OF VIVA 2026/44.</title>
@@ -149917,9 +149499,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261216164917 +0100" stop="20261216165041 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló002</title>
-  </programme>
   <programme start="20261216165041 +0100" stop="20261216184352 +0100" channel="cinemaster2">
     <title lang="hu">AZ IGAZI CSODA</title>
     <icon src="https://image.tmdb.org/t/p/w500/pkpIJ5CcJOkoUV9JVxrPZxOMmHE.jpg" />
@@ -149937,16 +149516,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261216165459 +0100" stop="20261216170009 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló012</title>
-  </programme>
   <programme start="20261216170009 +0100" stop="20261216172324 +0100" channel="retrotv">
     <title lang="hu">EGY RÉM RENDES CSALÁD, II/20.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/10311.jpg" />
     <desc lang="hu">Al Bundy, a szerencsétlen cipőeladó és családja mindennapjai a humor és a káosz jegyében.</desc>
-  </programme>
-  <programme start="20261216172324 +0100" stop="20261216173006 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló016</title>
   </programme>
   <programme start="20261216173006 +0100" stop="20261216181858 +0100" channel="retrotv">
     <title lang="hu">A SIMLIS ÉS A SZENDE, IV/3.</title>
@@ -149957,9 +149530,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA CHART SHOW 2026/42.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-chart-show.png" />
     <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
-  </programme>
-  <programme start="20261216175758 +0100" stop="20261216180004 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló005</title>
   </programme>
   <programme start="20261216180004 +0100" stop="20261216195300 +0100" channel="cinemaster4k">
     <title lang="hu">TWISTER (4K)</title>
@@ -149977,12 +149547,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>12</value>
     </rating>
-  </programme>
-  <programme start="20261216181441 +0100" stop="20261216182023 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló012</title>
-  </programme>
-  <programme start="20261216181858 +0100" stop="20261216182500 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló014</title>
   </programme>
   <programme start="20261216182023 +0100" stop="20261216195513 +0100" channel="cinemaster">
     <title lang="hu">BONCASZTAL</title>
@@ -150006,9 +149570,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/42/107373.jpg" />
     <desc lang="hu">Milagros, az árva lány, aki a gazdag Di Carlo család házában szolgál, és beleszeret a család fiába, Ivóba.</desc>
   </programme>
-  <programme start="20261216184352 +0100" stop="20261216184536 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló004</title>
-  </programme>
   <programme start="20261216184536 +0100" stop="20261216192844 +0100" channel="cinemaster2">
     <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/20.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
@@ -150018,9 +149579,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - JÖN AZ ÜNNEP! 16.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261216190421 +0100" stop="20261216190543 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló002</title>
   </programme>
   <programme start="20261216190543 +0100" stop="20261216190627 +0100" channel="retrotv">
     <title lang="hu">ESTI MESE</title>
@@ -150036,9 +149594,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">JÓ ÉJSZAKÁT, GYEREKEK!</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-jo-ejszakat-gyerekek.png" />
     <desc lang="hu">Magyar gyermekműsor: jó éjszakát kívánó esti mese és altató a legkisebbeknek.</desc>
-  </programme>
-  <programme start="20261216191450 +0100" stop="20261216192000 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló012</title>
   </programme>
   <programme start="20261216192000 +0100" stop="20261216205659 +0100" channel="retrotv">
     <title lang="hu">SZUPERHEKUSOK</title>
@@ -150057,9 +149612,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261216192844 +0100" stop="20261216193010 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló001</title>
-  </programme>
   <programme start="20261216193010 +0100" stop="20261216201134 +0100" channel="cinemaster2">
     <title lang="hu">SZÜLETETT FELESÉGEK, III/17.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
@@ -150069,12 +149621,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - 1ÓRA - EGY FIÚ, EGY LÁNY</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-1ora-egy-fiu-egy-lany.png" />
     <desc lang="hu">A VIVA egyórás zenei válogatása „Egy fiú, egy lány” címmel.</desc>
-  </programme>
-  <programme start="20261216195300 +0100" stop="20261216200010 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló015</title>
-  </programme>
-  <programme start="20261216195513 +0100" stop="20261216200015 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
   </programme>
   <programme start="20261216200010 +0100" stop="20261216215043 +0100" channel="cinemaster4k">
     <title lang="hu">SVINDLEREK (4K)</title>
@@ -150110,9 +149656,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261216201134 +0100" stop="20261216201538 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló009</title>
-  </programme>
   <programme start="20261216201538 +0100" stop="20261216205905 +0100" channel="cinemaster2">
     <title lang="hu">DÖGLÖTT AKTÁK, V/16.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
@@ -150130,12 +149673,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">KLIPP ARENA RETRO GIGAMIX 3.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-klipp-arena-retro-gigamix-3.png" />
     <desc lang="hu">Retro videoklip-válogatás: a '80-as, '90-es évek legnagyobb slágerei egyvelegben.</desc>
-  </programme>
-  <programme start="20261216205659 +0100" stop="20261216210005 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló007S</title>
-  </programme>
-  <programme start="20261216205905 +0100" stop="20261216210043 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló003</title>
   </programme>
   <programme start="20261216210005 +0100" stop="20261216224149 +0100" channel="retrotv">
     <title lang="hu">KÜLÖNBEN DÜHBE JÖVÜNK</title>
@@ -150184,9 +149721,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-vj-pixxel-magyar-retro-hazibuli-mix.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261216215043 +0100" stop="20261216215511 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló010</title>
-  </programme>
   <programme start="20261216215511 +0100" stop="20261217000416 +0100" channel="cinemaster4k">
     <title lang="hu">ÜVEG (4K)</title>
     <icon src="https://image.tmdb.org/t/p/w500/AgU050OVrM6PWXgwRIgwC2kHiRA.jpg" />
@@ -150203,9 +149737,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261216215637 +0100" stop="20261216220011 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló007</title>
   </programme>
   <programme start="20261216220011 +0100" stop="20261216234847 +0100" channel="cinemaster">
     <title lang="hu">ALICE CSODAORSZÁGBAN</title>
@@ -150236,12 +149767,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">CSAK A ZENE VAN...: DEEP PURPLE KONCERT 2006 - LIVE AT MONTREUX</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csak-a-zene-van-deep-purple-koncert-2006-live-at-montreux.png" />
     <desc lang="hu">Zenei műsor</desc>
-  </programme>
-  <programme start="20261216224141 +0100" stop="20261216224549 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló010</title>
-  </programme>
-  <programme start="20261216224149 +0100" stop="20261216224521 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló008</title>
   </programme>
   <programme start="20261216224521 +0100" stop="20261217005647 +0100" channel="retrotv">
     <title lang="hu">HANNIBAL</title>
@@ -150282,9 +149807,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-chart-show.png" />
     <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
   </programme>
-  <programme start="20261216234847 +0100" stop="20261216235053 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló005</title>
-  </programme>
   <programme start="20261216235053 +0100" stop="20261217012625 +0100" channel="cinemaster">
     <title lang="hu">FŰRÉSZ 4</title>
     <icon src="https://image.tmdb.org/t/p/w500/AgOHgdxPRQKwTrNQFVCQvrhaL4K.jpg" />
@@ -150302,9 +149824,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>X</value>
     </rating>
   </programme>
-  <programme start="20261217000416 +0100" stop="20261217000542 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló001</title>
-  </programme>
   <programme start="20261217000542 +0100" stop="20261217040128 +0100" channel="cinemaster4k">
     <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 7. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-vilag-legszebb-tajai.png" />
@@ -150317,9 +149836,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">BEST MIX</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-mix.png" />
     <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
-  </programme>
-  <programme start="20261217004303 +0100" stop="20261217004513 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló005</title>
   </programme>
   <programme start="20261217004513 +0100" stop="20261217021433 +0100" channel="cinemaster2">
     <title lang="hu">HOTEL TRANSYLVANIA 2 - AHOL MÉG MINDIG SZÖRNYEN JÓ</title>
@@ -150343,9 +149859,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
     <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
   </programme>
-  <programme start="20261217005647 +0100" stop="20261217010053 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló009S</title>
-  </programme>
   <programme start="20261217010053 +0100" stop="20261217023012 +0100" channel="retrotv">
     <title lang="hu">6:3, AVAGY JÁTSZD ÚJRA TUTTI!</title>
     <icon src="https://image.tmdb.org/t/p/w500/ji2acEgaWGMTyYAhRGC2R3TLUjU.jpg" />
@@ -150360,9 +149873,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     </credits>
     <date>1999</date>
   </programme>
-  <programme start="20261217012625 +0100" stop="20261217013031 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló008</title>
-  </programme>
   <programme start="20261217013031 +0100" stop="20261217030034 +0100" channel="cinemaster">
     <title lang="hu">VADÁSZAT</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-vadaszat.png" />
@@ -150372,9 +149882,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - AKKOR ÉS MOST 2026/35.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
     <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261217021433 +0100" stop="20261217021557 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló002</title>
   </programme>
   <programme start="20261217021557 +0100" stop="20261217042147 +0100" channel="cinemaster2">
     <title lang="hu">ÉLETREVALÓK</title>
@@ -150392,9 +149899,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261217023012 +0100" stop="20261217023522 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló012</title>
   </programme>
   <programme start="20261217023046 +0100" stop="20261217033430 +0100" channel="vivatv">
     <title lang="hu">VIVA - 1ÓRA - EGY FIÚ, EGY LÁNY</title>
@@ -150418,9 +149922,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261217030034 +0100" stop="20261217030536 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
-  </programme>
   <programme start="20261217030536 +0100" stop="20261217043318 +0100" channel="cinemaster">
     <title lang="hu">BŐRPOFA</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-borpofa.png" />
@@ -150436,12 +149937,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-vilag-legszebb-tajai.png" />
     <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
   </programme>
-  <programme start="20261217041756 +0100" stop="20261217042552 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló019S</title>
-  </programme>
-  <programme start="20261217042147 +0100" stop="20261217043015 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló019</title>
-  </programme>
   <programme start="20261217042552 +0100" stop="20261217052552 +0100" channel="retrotv">
     <title lang="hu">MŰSORSZÜNET•••</title>
   </programme>
@@ -150452,9 +149947,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261217043015 +0100" stop="20261217053015 +0100" channel="cinemaster2">
     <title lang="hu">MŰSORSZÜNET••</title>
-  </programme>
-  <programme start="20261217043318 +0100" stop="20261217044028 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló015</title>
   </programme>
   <programme start="20261217043345 +0100" stop="20261217053403 +0100" channel="vivatv">
     <title lang="hu">VIVA DANCE13 2026/50.</title>
@@ -150468,15 +149960,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 3. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-vilag-legszebb-tajai.png" />
     <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
-  </programme>
-  <programme start="20261217045900 +0100" stop="20261217050026 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló001</title>
-  </programme>
-  <programme start="20261217045900 +0100" stop="20261217050024 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló002</title>
-  </programme>
-  <programme start="20261217045900 +0100" stop="20261217050040 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló003</title>
   </programme>
   <programme start="20261217050024 +0100" stop="20261217062941 +0100" channel="cinemaster2">
     <title lang="hu">BEAN - AZ IGAZI KATASZTRÓFAFILM</title>
@@ -150544,12 +150027,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-tajak-svajc.png" />
     <desc lang="hu">Természetfilm Svájc legszebb tájairól, 4K minőségben.</desc>
   </programme>
-  <programme start="20261217062930 +0100" stop="20261217063056 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló001</title>
-  </programme>
-  <programme start="20261217062941 +0100" stop="20261217063549 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló014</title>
-  </programme>
   <programme start="20261217063056 +0100" stop="20261217080546 +0100" channel="cinemaster">
     <title lang="hu">BONCASZTAL</title>
     <icon src="https://image.tmdb.org/t/p/w500/j2uldxOm5gOtWG5YQ9wblR0BQoG.jpg" />
@@ -150589,9 +150066,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261217063739 +0100" stop="20261217064045 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló007S</title>
-  </programme>
   <programme start="20261217064045 +0100" stop="20261217082229 +0100" channel="retrotv">
     <title lang="hu">KÜLÖNBEN DÜHBE JÖVÜNK</title>
     <icon src="https://image.tmdb.org/t/p/w500/lJNrSlga4cFbTDivW5p2KbBnVlq.jpg" />
@@ -150609,9 +150083,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261217070628 +0100" stop="20261217071036 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló005</title>
-  </programme>
   <programme start="20261217071036 +0100" stop="20261217075137 +0100" channel="cinemaster4k">
     <title lang="hu">CSODÁLATOS TERMÉSZET, 4. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-termeszet.png" />
@@ -150621,9 +150092,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA ITTHON 2026/46.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-itthon.png" />
     <desc lang="hu">Magyar zene itthon: hazai előadók legfrissebb klipjei.</desc>
-  </programme>
-  <programme start="20261217075137 +0100" stop="20261217080009 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló018</title>
   </programme>
   <programme start="20261217080000 +0100" stop="20261217095256 +0100" channel="cinemaster4k">
     <title lang="hu">TWISTER (4K)</title>
@@ -150642,9 +150110,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261217080546 +0100" stop="20261217081048 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
-  </programme>
   <programme start="20261217081048 +0100" stop="20261217100710 +0100" channel="cinemaster">
     <title lang="hu">SWEENEY TODD - A FLEET STREET DÉMONI BORBÉLYA</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-sweeney-todd-a-fleet-street-demoni-borbelya.png" />
@@ -150661,12 +150126,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261217082229 +0100" stop="20261217083001 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló018S</title>
-  </programme>
-  <programme start="20261217082900 +0100" stop="20261217083026 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló001</title>
   </programme>
   <programme start="20261217083001 +0100" stop="20261217111206 +0100" channel="retrotv">
     <title lang="hu">HÍD A KWAI FOLYÓN</title>
@@ -150695,9 +150154,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-of-viva.png" />
     <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
   </programme>
-  <programme start="20261217091353 +0100" stop="20261217091517 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló002</title>
-  </programme>
   <programme start="20261217091517 +0100" stop="20261217095634 +0100" channel="cinemaster2">
     <title lang="hu">SZÜLETETT FELESÉGEK, III/18.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
@@ -150718,12 +150174,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - JÖN AZ ÜNNEP! 5.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261217095256 +0100" stop="20261217100006 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló015</title>
-  </programme>
-  <programme start="20261217095634 +0100" stop="20261217100038 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló009</title>
   </programme>
   <programme start="20261217100006 +0100" stop="20261217115039 +0100" channel="cinemaster4k">
     <title lang="hu">SVINDLEREK (4K)</title>
@@ -150747,9 +150197,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
     <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
   </programme>
-  <programme start="20261217100710 +0100" stop="20261217101044 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló007</title>
-  </programme>
   <programme start="20261217101044 +0100" stop="20261217115920 +0100" channel="cinemaster">
     <title lang="hu">ALICE CSODAORSZÁGBAN</title>
     <icon src="https://image.tmdb.org/t/p/w500/tbi6MFKz5aQAQPgDCGdNSQzMmUN.jpg" />
@@ -150772,9 +150219,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-chart-show.png" />
     <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
   </programme>
-  <programme start="20261217104346 +0100" stop="20261217104512 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló001</title>
-  </programme>
   <programme start="20261217104512 +0100" stop="20261217122610 +0100" channel="cinemaster2">
     <title lang="hu">NAGYFIÚK 2</title>
     <icon src="https://image.tmdb.org/t/p/w500/6e7GjwSyYK4X8DmqNOjPEqsMKTH.jpg" />
@@ -150791,9 +150235,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>12</value>
     </rating>
-  </programme>
-  <programme start="20261217111206 +0100" stop="20261217111512 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló007S</title>
   </programme>
   <programme start="20261217111512 +0100" stop="20261217132638 +0100" channel="retrotv">
     <title lang="hu">HANNIBAL</title>
@@ -150817,9 +150258,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-dance13.png" />
     <desc lang="hu">Dance-slágerek: a 13 legpörgősebb táncdal.</desc>
   </programme>
-  <programme start="20261217115039 +0100" stop="20261217115541 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló011</title>
-  </programme>
   <programme start="20261217115541 +0100" stop="20261217140446 +0100" channel="cinemaster4k">
     <title lang="hu">ÜVEG (4K)</title>
     <icon src="https://image.tmdb.org/t/p/w500/AgU050OVrM6PWXgwRIgwC2kHiRA.jpg" />
@@ -150837,9 +150275,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261217115920 +0100" stop="20261217120044 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló002</title>
-  </programme>
   <programme start="20261217120044 +0100" stop="20261217133616 +0100" channel="cinemaster">
     <title lang="hu">FŰRÉSZ 4</title>
     <icon src="https://image.tmdb.org/t/p/w500/AgOHgdxPRQKwTrNQFVCQvrhaL4K.jpg" />
@@ -150856,9 +150291,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>X</value>
     </rating>
-  </programme>
-  <programme start="20261217122610 +0100" stop="20261217123018 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló010</title>
   </programme>
   <programme start="20261217123018 +0100" stop="20261217142732 +0100" channel="cinemaster2">
     <title lang="hu">KAVARÁS</title>
@@ -150882,9 +150314,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-of-viva.png" />
     <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
   </programme>
-  <programme start="20261217132638 +0100" stop="20261217133010 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló008</title>
-  </programme>
   <programme start="20261217133010 +0100" stop="20261217150820 +0100" channel="retrotv">
     <title lang="hu">A POGÁNY MADONNA</title>
     <icon src="https://image.tmdb.org/t/p/w500/xAmaILotHQHaU64YYSVGlrsutac.jpg" />
@@ -150898,9 +150327,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <actor>Kállai Ferenc</actor>
     </credits>
     <date>1981</date>
-  </programme>
-  <programme start="20261217133616 +0100" stop="20261217134022 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló008</title>
   </programme>
   <programme start="20261217133737 +0100" stop="20261217144015 +0100" channel="vivatv">
     <title lang="hu">VIVA CLUB ROTATION 2026/38.</title>
@@ -150924,9 +150350,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261217140446 +0100" stop="20261217141028 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló012</title>
-  </programme>
   <programme start="20261217141028 +0100" stop="20261217160458 +0100" channel="cinemaster4k">
     <title lang="hu">POLTERGEIST - KOPOGÓ SZELLEM (4K)</title>
     <icon src="https://image.tmdb.org/t/p/w500/8y4QbcSs20PkQLQEm8QKvUn69Rc.jpg" />
@@ -150943,9 +150366,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>12</value>
     </rating>
-  </programme>
-  <programme start="20261217142732 +0100" stop="20261217143008 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló006</title>
   </programme>
   <programme start="20261217143008 +0100" stop="20261217155928 +0100" channel="cinemaster2">
     <title lang="hu">HOTEL TRANSYLVANIA 2 - AHOL MÉG MINDIG SZÖRNYEN JÓ</title>
@@ -150969,9 +150389,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
   </programme>
-  <programme start="20261217150820 +0100" stop="20261217151526 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló017</title>
-  </programme>
   <programme start="20261217151034 +0100" stop="20261217171435 +0100" channel="vivatv">
     <title lang="hu">VIVA LIVE - HAUBER &amp; BONANZA</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-live-hauber-bonanza.png" />
@@ -150994,9 +150411,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261217152139 +0100" stop="20261217152545 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló008</title>
-  </programme>
   <programme start="20261217152545 +0100" stop="20261217170749 +0100" channel="cinemaster">
     <title lang="hu">A 16-OS SZINT</title>
     <icon src="https://image.tmdb.org/t/p/w500/kILAL9kJdW3f6wk9Ai0tavgi6mp.jpg" />
@@ -151014,9 +150428,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261217155928 +0100" stop="20261217160054 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló001</title>
-  </programme>
   <programme start="20261217160054 +0100" stop="20261217162554 +0100" channel="cinemaster2">
     <title lang="hu">MINDENKI</title>
     <icon src="https://image.tmdb.org/t/p/w500/u3uIuiLTFz1cTopUuPQPZXbnu0S.jpg" />
@@ -151030,9 +150441,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <actor>Garami Mónika</actor>
     </credits>
     <date>2016</date>
-  </programme>
-  <programme start="20261217160458 +0100" stop="20261217161000 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló011</title>
   </programme>
   <programme start="20261217161000 +0100" stop="20261217175728 +0100" channel="cinemaster4k">
     <title lang="hu">A KAPTÁR - RACCOON CITY VISSZAVÁR (4K)</title>
@@ -151051,9 +150459,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261217162554 +0100" stop="20261217163518 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló020</title>
-  </programme>
   <programme start="20261217163518 +0100" stop="20261217184030 +0100" channel="cinemaster2">
     <title lang="hu">MRS. DOUBTFIRE - APA CSAK EGY VAN</title>
     <icon src="https://image.tmdb.org/t/p/w500/uQ2yEkXvaVvgyWRIfB468fWykh0.jpg" />
@@ -151071,16 +150476,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261217165648 +0100" stop="20261217170020 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló008</title>
-  </programme>
   <programme start="20261217170020 +0100" stop="20261217172335 +0100" channel="retrotv">
     <title lang="hu">EGY RÉM RENDES CSALÁD, II/21.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/10311.jpg" />
     <desc lang="hu">Al Bundy, a szerencsétlen cipőeladó és családja mindennapjai a humor és a káosz jegyében.</desc>
-  </programme>
-  <programme start="20261217170749 +0100" stop="20261217171019 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló006</title>
   </programme>
   <programme start="20261217171019 +0100" stop="20261217185116 +0100" channel="cinemaster">
     <title lang="hu">LONGLEGS - A RÉM</title>
@@ -151104,16 +150503,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-of-viva.png" />
     <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
   </programme>
-  <programme start="20261217172335 +0100" stop="20261217173017 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló016</title>
-  </programme>
   <programme start="20261217173017 +0100" stop="20261217181707 +0100" channel="retrotv">
     <title lang="hu">A SIMLIS ÉS A SZENDE, IV/4.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/8/21190.jpg" />
     <desc lang="hu">Maddie Hayes, a volt modell és David Addison, a laza magándetektív közösen vezetik a Blue Moon nyomozóirodát.</desc>
-  </programme>
-  <programme start="20261217175728 +0100" stop="20261217180102 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló007</title>
   </programme>
   <programme start="20261217180102 +0100" stop="20261217195923 +0100" channel="cinemaster4k">
     <title lang="hu">ÜZENETEK ISABELLE-NEK (4K)</title>
@@ -151140,9 +150533,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261217181631 +0100" stop="20261217182109 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló02</title>
   </programme>
-  <programme start="20261217181707 +0100" stop="20261217182517 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló020</title>
-  </programme>
   <programme start="20261217182109 +0100" stop="20261217214020 +0100" channel="besthits">
     <title lang="hu">SZTÁRBAN SZTÁR, IX/1.</title>
     <icon src="https://image.tmdb.org/t/p/w500/sB9FL9dElZJUMoOF8RXjWhppv04.jpg" />
@@ -151153,16 +150543,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/42/107373.jpg" />
     <desc lang="hu">Milagros, az árva lány, aki a gazdag Di Carlo család házában szolgál, és beleszeret a család fiába, Ivóba.</desc>
   </programme>
-  <programme start="20261217184030 +0100" stop="20261217184538 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló012</title>
-  </programme>
   <programme start="20261217184538 +0100" stop="20261217192841 +0100" channel="cinemaster2">
     <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/21.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
     <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
-  </programme>
-  <programme start="20261217185116 +0100" stop="20261217185544 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló010</title>
   </programme>
   <programme start="20261217185544 +0100" stop="20261217205756 +0100" channel="cinemaster">
     <title lang="hu">A POKOLBÓL</title>
@@ -151181,9 +150565,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261217190934 +0100" stop="20261217191056 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló002</title>
-  </programme>
   <programme start="20261217191056 +0100" stop="20261217191140 +0100" channel="retrotv">
     <title lang="hu">ESTI MESE</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-esti-mese.png" />
@@ -151198,9 +150579,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">JÓ ÉJSZAKÁT, GYEREKEK!</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-jo-ejszakat-gyerekek.png" />
     <desc lang="hu">Magyar gyermekműsor: jó éjszakát kívánó esti mese és altató a legkisebbeknek.</desc>
-  </programme>
-  <programme start="20261217191928 +0100" stop="20261217192054 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló001</title>
   </programme>
   <programme start="20261217192054 +0100" stop="20261217205430 +0100" channel="retrotv">
     <title lang="hu">EGÉRTANYA</title>
@@ -151219,9 +150597,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261217192841 +0100" stop="20261217193019 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló003</title>
-  </programme>
   <programme start="20261217193019 +0100" stop="20261217201136 +0100" channel="cinemaster2">
     <title lang="hu">SZÜLETETT FELESÉGEK, III/18.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
@@ -151231,9 +150606,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - JÖN AZ ÜNNEP! 5.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261217195923 +0100" stop="20261217200047 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló002</title>
   </programme>
   <programme start="20261217200047 +0100" stop="20261217214215 +0100" channel="cinemaster4k">
     <title lang="hu">STREET FIGHTER - HARC A VÉGSŐKIG (4K)</title>
@@ -151257,22 +150629,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-1ora-utazzunk.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261217201136 +0100" stop="20261217201540 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló009</title>
-  </programme>
   <programme start="20261217201540 +0100" stop="20261217205709 +0100" channel="cinemaster2">
     <title lang="hu">DÖGLÖTT AKTÁK, V/17.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
     <desc lang="hu">A philadelphiai nyomozócsoport lezáratlan, régi bűnügyeket nyit újra, és a múlt nyomai alapján keresi az igazságot.</desc>
-  </programme>
-  <programme start="20261217205430 +0100" stop="20261217210032 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló014</title>
-  </programme>
-  <programme start="20261217205709 +0100" stop="20261217210023 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló007</title>
-  </programme>
-  <programme start="20261217205756 +0100" stop="20261217210026 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló006</title>
   </programme>
   <programme start="20261217210023 +0100" stop="20261217223328 +0100" channel="cinemaster2">
     <title lang="hu">APAFEJ.</title>
@@ -151333,9 +150693,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261217214020 +0100" stop="20261217214458 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló02</title>
   </programme>
-  <programme start="20261217214215 +0100" stop="20261217214549 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló007</title>
-  </programme>
   <programme start="20261217214458 +0100" stop="20261217223015 +0100" channel="besthits">
     <title lang="hu">KLIPP ARENA RETRO GIGAMIX 4.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-klipp-arena-retro-gigamix-4.png" />
@@ -151366,9 +150723,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261217223015 +0100" stop="20261217223453 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló02</title>
   </programme>
-  <programme start="20261217223328 +0100" stop="20261217223538 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló005</title>
-  </programme>
   <programme start="20261217223453 +0100" stop="20261217232123 +0100" channel="besthits">
     <title lang="hu">VJ PIXXEL: RETRO RECALL REMIX VIDEO DISCO MIX</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-vj-pixxel-retro-recall-remix-video-disco-mix.png" />
@@ -151391,16 +150745,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261217225050 +0100" stop="20261217225518 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló010</title>
-  </programme>
   <programme start="20261217225518 +0100" stop="20261218003022 +0100" channel="cinemaster">
     <title lang="hu">FŰRÉSZ 5</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-furesz-5.png" />
     <desc lang="hu">Film</desc>
-  </programme>
-  <programme start="20261217225542 +0100" stop="20261217230052 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló012</title>
   </programme>
   <programme start="20261217230052 +0100" stop="20261218005328 +0100" channel="retrotv">
     <title lang="hu">ÖSSZEOMLÁS</title>
@@ -151432,9 +150780,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csak-a-zene-van-bonnie-tyler-koncert-donauinselfest-2023.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261217233454 +0100" stop="20261217234036 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló012</title>
-  </programme>
   <programme start="20261217234036 +0100" stop="20261218013011 +0100" channel="cinemaster4k">
     <title lang="hu">A NEGYEDIK (4K)</title>
     <icon src="https://image.tmdb.org/t/p/w500/iq7UjyR7SMEH0qD3YDshvvM6q1u.jpg" />
@@ -151451,9 +150796,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261218000530 +0100" stop="20261218001038 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló012</title>
   </programme>
   <programme start="20261218001038 +0100" stop="20261218014802 +0100" channel="cinemaster2">
     <title lang="hu">HOTEL TRANSYLVANIA 3 - SZÖRNYEN RÉMES VAKÁCIÓ</title>
@@ -151476,9 +150818,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA CHART SHOW 2026/43.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-chart-show.png" />
     <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
-  </programme>
-  <programme start="20261218003022 +0100" stop="20261218003524 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
   </programme>
   <programme start="20261218003113 +0100" stop="20261218003551 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló02</title>
@@ -151505,9 +150844,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-mix.png" />
     <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
   </programme>
-  <programme start="20261218005328 +0100" stop="20261218010034 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló017</title>
-  </programme>
   <programme start="20261218010034 +0100" stop="20261218031553 +0100" channel="retrotv">
     <title lang="hu">ÖSSZEESKÜVÉS-ELMÉLET</title>
     <icon src="https://image.tmdb.org/t/p/w500/jpkxH1wuOZ72DXUIyJvdAAUwI5c.jpg" />
@@ -151525,9 +150861,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261218013011 +0100" stop="20261218013513 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló011</title>
-  </programme>
   <programme start="20261218013214 +0100" stop="20261218023026 +0100" channel="vivatv">
     <title lang="hu">VIVA - AKKOR ÉS MOST 2026/36.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
@@ -151537,9 +150870,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 8. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-vilag-legszebb-tajai.png" />
     <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
-  </programme>
-  <programme start="20261218014802 +0100" stop="20261218015506 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló016</title>
   </programme>
   <programme start="20261218015506 +0100" stop="20261218040324 +0100" channel="cinemaster2">
     <title lang="hu">MINDEN VÉGZET NEHÉZ</title>
@@ -151557,9 +150887,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>12</value>
     </rating>
-  </programme>
-  <programme start="20261218020558 +0100" stop="20261218021006 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló009</title>
   </programme>
   <programme start="20261218021006 +0100" stop="20261218043020 +0100" channel="cinemaster">
     <title lang="hu">VÖRÖS VERÉB</title>
@@ -151583,9 +150910,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
     <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
   </programme>
-  <programme start="20261218031553 +0100" stop="20261218032003 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló010</title>
-  </programme>
   <programme start="20261218032003 +0100" stop="20261218044653 +0100" channel="retrotv">
     <title lang="hu">JÓFIÚ</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-jofiu.png" />
@@ -151596,14 +150920,8 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-1ora-utazzunk.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261218040324 +0100" stop="20261218041028 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló016</title>
-  </programme>
   <programme start="20261218041028 +0100" stop="20261218051028 +0100" channel="cinemaster2">
     <title lang="hu">MŰSORSZÜNET••</title>
-  </programme>
-  <programme start="20261218043020 +0100" stop="20261218043522 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
   </programme>
   <programme start="20261218043522 +0100" stop="20261218053522 +0100" channel="cinemaster">
     <title lang="hu">MŰSORSZÜNET•</title>
@@ -151613,20 +150931,8 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-dance13.png" />
     <desc lang="hu">Dance-slágerek és mixek: a 13 legpörgősebb táncdal, utána DJ-mix.</desc>
   </programme>
-  <programme start="20261218044653 +0100" stop="20261218045059 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló009S</title>
-  </programme>
   <programme start="20261218045059 +0100" stop="20261218055059 +0100" channel="retrotv">
     <title lang="hu">MŰSORSZÜNET•••</title>
-  </programme>
-  <programme start="20261218045900 +0100" stop="20261218050026 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló001</title>
-  </programme>
-  <programme start="20261218045900 +0100" stop="20261218050024 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló002</title>
-  </programme>
-  <programme start="20261218045900 +0100" stop="20261218050040 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló003</title>
   </programme>
   <programme start="20261218050024 +0100" stop="20261218062829 +0100" channel="cinemaster2">
     <title lang="hu">KARIBI VAKÁCIÓ</title>
@@ -151694,9 +151000,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-tajak-nemetorszag.png" />
     <desc lang="hu">Természetfilm Németország legszebb tájairól, 4K minőségben.</desc>
   </programme>
-  <programme start="20261218062829 +0100" stop="20261218063011 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló_K</title>
-  </programme>
   <programme start="20261218063011 +0100" stop="20261218075844 +0100" channel="cinemaster2">
     <title lang="hu">OVIAPU</title>
     <icon src="https://image.tmdb.org/t/p/w500/A3TCMDbUSrXetk2gfySn33ga319.jpg" />
@@ -151718,9 +151021,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - AKKOR ÉS MOST 2026/49.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
     <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261218064230 +0100" stop="20261218064500 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló006</title>
   </programme>
   <programme start="20261218064500 +0100" stop="20261218082617 +0100" channel="cinemaster">
     <title lang="hu">A 23-AS SZÁM</title>
@@ -151749,9 +151049,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
     <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
   </programme>
-  <programme start="20261218071206 +0100" stop="20261218071512 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló007S</title>
-  </programme>
   <programme start="20261218071512 +0100" stop="20261218084848 +0100" channel="retrotv">
     <title lang="hu">EGÉRTANYA</title>
     <icon src="https://image.tmdb.org/t/p/w500/aGeAjfojfPojN4K7qVaK3480vJF.jpg" />
@@ -151774,19 +151071,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-termeszet.png" />
     <desc lang="hu">Természetfilm a Föld csodálatos élővilágáról és tájairól, 4K minőségben.</desc>
   </programme>
-  <programme start="20261218074127 +0100" stop="20261218074256 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218074256 +0100" stop="20261218084448 +0100" channel="vivatv">
     <title lang="hu">VIVA ITTHON 2026/47.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-itthon.png" />
     <desc lang="hu">Magyar zene itthon: hazai előadók legfrissebb klipjei.</desc>
-  </programme>
-  <programme start="20261218075844 +0100" stop="20261218080026 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló_K</title>
-  </programme>
-  <programme start="20261218075854 +0100" stop="20261218080038 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló004</title>
   </programme>
   <programme start="20261218080026 +0100" stop="20261218084155 +0100" channel="cinemaster2">
     <title lang="hu">DÖGLÖTT AKTÁK, V/17.</title>
@@ -151810,9 +151098,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218082617 +0100" stop="20261218083025 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló009</title>
-  </programme>
   <programme start="20261218083025 +0100" stop="20261218101122 +0100" channel="cinemaster">
     <title lang="hu">LONGLEGS - A RÉM</title>
     <icon src="https://image.tmdb.org/t/p/w500/gSy0vCKwp2Zar075K6idlpYo45N.jpg" />
@@ -151830,12 +151115,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261218084155 +0100" stop="20261218084529 +0100" channel="cinemaster2">
-    <title lang="hu">-CM_Ajánló007</title>
-  </programme>
-  <programme start="20261218084448 +0100" stop="20261218084617 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218084529 +0100" stop="20261218092646 +0100" channel="cinemaster2">
     <title lang="hu">SZÜLETETT FELESÉGEK, III/18.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11549.jpg" />
@@ -151845,9 +151124,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">BEST OF VIVA 2026/48.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-of-viva.png" />
     <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
-  </programme>
-  <programme start="20261218084848 +0100" stop="20261218085030 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló_K</title>
   </programme>
   <programme start="20261218085030 +0100" stop="20261218104540 +0100" channel="retrotv">
     <title lang="hu">ÉS MEGINT DÜHBE JÖVÜNK</title>
@@ -151866,9 +151142,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218092646 +0100" stop="20261218093000 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló007</title>
-  </programme>
   <programme start="20261218092908 +0100" stop="20261218093122 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló01</title>
   </programme>
@@ -151881,9 +151154,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">CSAK A ZENE VAN...: BONNIE TYLER KONCERT - DONAUINSELFEST 2023</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csak-a-zene-van-bonnie-tyler-koncert-donauinselfest-2023.png" />
     <desc lang="hu">Zenei műsor</desc>
-  </programme>
-  <programme start="20261218094228 +0100" stop="20261218094410 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló_K</title>
   </programme>
   <programme start="20261218094410 +0100" stop="20261218113315 +0100" channel="cinemaster4k">
     <title lang="hu">PSYCHO (4K)</title>
@@ -151906,12 +151176,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - JÖN AZ ÜNNEP! 6.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261218101122 +0100" stop="20261218101528 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló008</title>
-  </programme>
-  <programme start="20261218101303 +0100" stop="20261218101513 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló005</title>
   </programme>
   <programme start="20261218101513 +0100" stop="20261218114818 +0100" channel="cinemaster2">
     <title lang="hu">APAFEJ.</title>
@@ -151947,9 +151211,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218101656 +0100" stop="20261218101825 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218101825 +0100" stop="20261218113744 +0100" channel="vivatv">
     <title lang="hu">VIVA CHART SHOW 2026/44.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-chart-show.png" />
@@ -151962,9 +151223,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">BEST MIX</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-mix.png" />
     <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
-  </programme>
-  <programme start="20261218104540 +0100" stop="20261218105020 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló011</title>
   </programme>
   <programme start="20261218105020 +0100" stop="20261218124256 +0100" channel="retrotv">
     <title lang="hu">ÖSSZEOMLÁS</title>
@@ -151983,9 +151241,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218113315 +0100" stop="20261218113521 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló005</title>
-  </programme>
   <programme start="20261218113521 +0100" stop="20261218132456 +0100" channel="cinemaster4k">
     <title lang="hu">A NEGYEDIK (4K)</title>
     <icon src="https://image.tmdb.org/t/p/w500/iq7UjyR7SMEH0qD3YDshvvM6q1u.jpg" />
@@ -152003,16 +151258,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218113744 +0100" stop="20261218113913 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218113913 +0100" stop="20261218123828 +0100" channel="vivatv">
     <title lang="hu">VIVA DANCE13 2026/49.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-dance13.png" />
     <desc lang="hu">Dance-slágerek: a 13 legpörgősebb táncdal.</desc>
-  </programme>
-  <programme start="20261218114818 +0100" stop="20261218115000 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló_K</title>
   </programme>
   <programme start="20261218115000 +0100" stop="20261218131952 +0100" channel="cinemaster2">
     <title lang="hu">BILLY MADISON - A DILIDIÁK</title>
@@ -152031,9 +151280,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218121740 +0100" stop="20261218122010 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló006</title>
-  </programme>
   <programme start="20261218122010 +0100" stop="20261218141034 +0100" channel="cinemaster">
     <title lang="hu">EBENEZER</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-ebenezer.png" />
@@ -152051,16 +151297,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261218123828 +0100" stop="20261218123957 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218123957 +0100" stop="20261218134355 +0100" channel="vivatv">
     <title lang="hu">BEST OF VIVA 2026/48.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-of-viva.png" />
     <desc lang="hu">A VIVA legjobb klipjei: a hét legnépszerűbb videoklipjei egy csokorban.</desc>
-  </programme>
-  <programme start="20261218124256 +0100" stop="20261218124530 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló006</title>
   </programme>
   <programme start="20261218124530 +0100" stop="20261218144611 +0100" channel="retrotv">
     <title lang="hu">ÉBREDÉSEK</title>
@@ -152078,12 +151318,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261218131952 +0100" stop="20261218132518 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló013</title>
-  </programme>
-  <programme start="20261218132456 +0100" stop="20261218133038 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló012</title>
   </programme>
   <programme start="20261218132518 +0100" stop="20261218150242 +0100" channel="cinemaster2">
     <title lang="hu">HOTEL TRANSYLVANIA 3 - SZÖRNYEN RÉMES VAKÁCIÓ</title>
@@ -152107,16 +151341,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-poltergeist-2-a-tulso-oldal.png" />
     <desc lang="hu">Film</desc>
   </programme>
-  <programme start="20261218134355 +0100" stop="20261218134524 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218134524 +0100" stop="20261218144553 +0100" channel="vivatv">
     <title lang="hu">VIVA CLUB ROTATION 2026/39.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-club-rotation.png" />
     <desc lang="hu">Klubzenék forgásban: a legfrissebb dance és elektronikus slágerek.</desc>
-  </programme>
-  <programme start="20261218141034 +0100" stop="20261218141536 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
   </programme>
   <programme start="20261218141536 +0100" stop="20261218155040 +0100" channel="cinemaster">
     <title lang="hu">FŰRÉSZ 5</title>
@@ -152127,9 +151355,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">VIVA - JÖN AZ ÜNNEP! 6.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261218144611 +0100" stop="20261218145527 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló022</title>
   </programme>
   <programme start="20261218145527 +0100" stop="20261218165530 +0100" channel="retrotv">
     <title lang="hu">ÉDESEK ÉS MOSTOHÁK</title>
@@ -152147,12 +151372,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261218150115 +0100" stop="20261218150523 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló005</title>
-  </programme>
-  <programme start="20261218150242 +0100" stop="20261218150518 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló006</title>
   </programme>
   <programme start="20261218150518 +0100" stop="20261218171336 +0100" channel="cinemaster2">
     <title lang="hu">MINDEN VÉGZET NEHÉZ</title>
@@ -152188,16 +151407,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218151234 +0100" stop="20261218151403 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218151403 +0100" stop="20261218174115 +0100" channel="vivatv">
     <title lang="hu">VIVA LIVE - MARGARET ISLAND</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-live-margaret-island.png" />
     <desc lang="hu">Zenei műsor</desc>
-  </programme>
-  <programme start="20261218155040 +0100" stop="20261218155508 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló010</title>
   </programme>
   <programme start="20261218155508 +0100" stop="20261218172542 +0100" channel="cinemaster">
     <title lang="hu">ÁLMOK OTTHONA</title>
@@ -152216,9 +151429,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218164755 +0100" stop="20261218165001 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló005</title>
-  </programme>
   <programme start="20261218165001 +0100" stop="20261218190736 +0100" channel="cinemaster4k">
     <title lang="hu">ZORRO ÁLARCA (4K)</title>
     <icon src="https://image.tmdb.org/t/p/w500/pnmzhS3O1xp7cUERMO4fhyJZWlC.jpg" />
@@ -152236,16 +151446,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218165530 +0100" stop="20261218170010 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló011</title>
-  </programme>
   <programme start="20261218170010 +0100" stop="20261218172323 +0100" channel="retrotv">
     <title lang="hu">EGY RÉM RENDES CSALÁD, II/22.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/10311.jpg" />
     <desc lang="hu">Al Bundy, a szerencsétlen cipőeladó és családja mindennapjai a humor és a káosz jegyében.</desc>
-  </programme>
-  <programme start="20261218171336 +0100" stop="20261218171518 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló_K</title>
   </programme>
   <programme start="20261218171518 +0100" stop="20261218184410 +0100" channel="cinemaster2">
     <title lang="hu">ZANOX - KOCKÁZATOK ÉS MELLÉKHATÁSOK</title>
@@ -152263,12 +151467,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261218172323 +0100" stop="20261218173029 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló017</title>
-  </programme>
-  <programme start="20261218172542 +0100" stop="20261218173044 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló011</title>
   </programme>
   <programme start="20261218173029 +0100" stop="20261218181817 +0100" channel="retrotv">
     <title lang="hu">A SIMLIS ÉS A SZENDE, IV/5.</title>
@@ -152292,49 +151490,25 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261218174115 +0100" stop="20261218174244 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218174244 +0100" stop="20261218190203 +0100" channel="vivatv">
     <title lang="hu">VIVA CHART SHOW 2026/44.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-chart-show.png" />
     <desc lang="hu">A VIVA slágerlistája: a hét legnépszerűbb dalai és klipjei, visszaszámlálva.</desc>
-  </programme>
-  <programme start="20261218181817 +0100" stop="20261218181959 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló_K</title>
-  </programme>
-  <programme start="20261218181959 +0100" stop="20261218182509 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló012</title>
   </programme>
   <programme start="20261218182509 +0100" stop="20261218190443 +0100" channel="retrotv">
     <title lang="hu">VAD ANGYAL, 111.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/42/107373.jpg" />
     <desc lang="hu">Milagros, az árva lány, aki a gazdag Di Carlo család házában szolgál, és beleszeret a család fiába, Ivóba.</desc>
   </programme>
-  <programme start="20261218184410 +0100" stop="20261218184552 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló_K</title>
-  </programme>
   <programme start="20261218184552 +0100" stop="20261218192900 +0100" channel="cinemaster2">
     <title lang="hu">SZELLEMEKKEL SUTTOGÓ, I/22.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/4/11745.jpg" />
     <desc lang="hu">Melinda Gordon látja és hallja a holtak szellemeit, és segít nekik lezárni földi ügyeiket, hogy békében távozhassanak.</desc>
   </programme>
-  <programme start="20261218190203 +0100" stop="20261218190332 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218190332 +0100" stop="20261218193013 +0100" channel="vivatv">
     <title lang="hu">VIVA - JÖN AZ ÜNNEP! 6.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-jon-az-unnep.png" />
     <desc lang="hu">Ünnepi hangulat: karácsonyi dalok és téli slágerek a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261218190443 +0100" stop="20261218191011 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló013</title>
-  </programme>
-  <programme start="20261218190736 +0100" stop="20261218190902 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló001</title>
-  </programme>
-  <programme start="20261218190902 +0100" stop="20261218191044 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló_K</title>
   </programme>
   <programme start="20261218191011 +0100" stop="20261218191055 +0100" channel="retrotv">
     <title lang="hu">ESTI MESE</title>
@@ -152365,9 +151539,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-jo-ejszakat-gyerekek.png" />
     <desc lang="hu">Magyar gyermekműsor: jó éjszakát kívánó esti mese és altató a legkisebbeknek.</desc>
   </programme>
-  <programme start="20261218191832 +0100" stop="20261218192014 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló_K</title>
-  </programme>
   <programme start="20261218192014 +0100" stop="20261218205422 +0100" channel="retrotv">
     <title lang="hu">ÁLLJ VAGY JÖVÖK!</title>
     <icon src="https://image.tmdb.org/t/p/w500/44MvFZEZh9KcwTxYxV6wCoRuRfI.jpg" />
@@ -152384,9 +151555,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>16</value>
     </rating>
-  </programme>
-  <programme start="20261218192900 +0100" stop="20261218193024 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló002</title>
   </programme>
   <programme start="20261218193013 +0100" stop="20261218203414 +0100" channel="vivatv">
     <title lang="hu">BEST OF VIVA 2026/47.</title>
@@ -152406,12 +151574,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-klipp-arena-retro-gigamix-5.png" />
     <desc lang="hu">Retro slágerek egyvelege a Klipp Arena válogatásában, ötödik rész.</desc>
   </programme>
-  <programme start="20261218195058 +0100" stop="20261218195906 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló017</title>
-  </programme>
-  <programme start="20261218195906 +0100" stop="20261218200048 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló_K</title>
-  </programme>
   <programme start="20261218200048 +0100" stop="20261218222756 +0100" channel="cinemaster">
     <title lang="hu">FEDŐNEVE: DONNIE BRASCO</title>
     <icon src="https://image.tmdb.org/t/p/w500/kMXXqrGGCiPdxtwEsHveiSvaDRL.jpg" />
@@ -152429,9 +151591,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261218201148 +0100" stop="20261218201512 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló008</title>
-  </programme>
   <programme start="20261218201512 +0100" stop="20261218205831 +0100" channel="cinemaster2">
     <title lang="hu">DÖGLÖTT AKTÁK, V/18.</title>
     <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/6/15363.jpg" />
@@ -152445,25 +151604,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-aws-madach-2018.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261218203414 +0100" stop="20261218203543 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218203543 +0100" stop="20261218213735 +0100" channel="vivatv">
     <title lang="hu">VIVA ITTHON 2026/47.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-itthon.png" />
     <desc lang="hu">Magyar zene itthon: hazai előadók legfrissebb klipjei.</desc>
-  </programme>
-  <programme start="20261218205422 +0100" stop="20261218205604 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló_K</title>
-  </programme>
-  <programme start="20261218205604 +0100" stop="20261218210010 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló009S</title>
-  </programme>
-  <programme start="20261218205831 +0100" stop="20261218210013 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló_K</title>
-  </programme>
-  <programme start="20261218205836 +0100" stop="20261218210018 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló_K</title>
   </programme>
   <programme start="20261218210010 +0100" stop="20261218220522 +0100" channel="retrotv">
     <title lang="hu">CSAK A ZENE VAN...: BONNIE TYLER KONCERT - DONAUINSELFEST 2023</title>
@@ -152480,16 +151624,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-kor.png" />
     <desc lang="hu">Film</desc>
   </programme>
-  <programme start="20261218213735 +0100" stop="20261218213904 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218213904 +0100" stop="20261218220842 +0100" channel="vivatv">
     <title lang="hu">VIVA - AKKOR ÉS MOST 2026/49.</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
     <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261218214311 +0100" stop="20261218214521 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló005</title>
   </programme>
   <programme start="20261218214433 +0100" stop="20261218214556 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló_K</title>
@@ -152516,15 +151654,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csak-a-zene-van-elvis-presley-koncert.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261218220522 +0100" stop="20261218220828 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló007S</title>
-  </programme>
-  <programme start="20261218220828 +0100" stop="20261218221010 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló_K</title>
-  </programme>
-  <programme start="20261218220842 +0100" stop="20261218221011 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218221010 +0100" stop="20261218235401 +0100" channel="retrotv">
     <title lang="hu">NINCS KETTŐ NÉGY NÉLKÜL</title>
     <icon src="https://image.tmdb.org/t/p/w500/p9VszbExieq1t0OCI0GiHGfCQCW.jpg" />
@@ -152547,9 +151676,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-club-rotation.png" />
     <desc lang="hu">Klubzenék forgásban: a legfrissebb dance és elektronikus slágerek.</desc>
   </programme>
-  <programme start="20261218222756 +0100" stop="20261218223002 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló005</title>
-  </programme>
   <programme start="20261218223002 +0100" stop="20261218235900 +0100" channel="cinemaster">
     <title lang="hu">RÉMÁLOM AZ ELM UTCÁBAN</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-remalom-az-elm-utcaban.png" />
@@ -152563,24 +151689,15 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csak-a-zene-van-omega-koncert-1999.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261218225534 +0100" stop="20261218230002 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló010</title>
-  </programme>
   <programme start="20261218230002 +0100" stop="20261219010833 +0100" channel="cinemaster4k">
     <title lang="hu">A SZÜRKE 50 ÁRNYALATA (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-szurke-50-arnyalata.png" />
     <desc lang="hu">Film</desc>
   </programme>
-  <programme start="20261218231323 +0100" stop="20261218231452 +0100" channel="vivatv">
-    <title lang="hu">-VIVA_Ajánló_K</title>
-  </programme>
   <programme start="20261218231452 +0100" stop="20261219001527 +0100" channel="vivatv">
     <title lang="hu">VIVA - 1ÓRA - MOST WANTED</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-1ora-most-wanted.png" />
     <desc lang="hu">Zenei műsor</desc>
-  </programme>
-  <programme start="20261218233023 +0100" stop="20261218233531 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló012</title>
   </programme>
   <programme start="20261218233531 +0100" stop="20261219011335 +0100" channel="cinemaster2">
     <title lang="hu">A CIPŐBŰVÖLŐ</title>
@@ -152599,9 +151716,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218235401 +0100" stop="20261218235543 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló_K</title>
-  </programme>
   <programme start="20261218235543 +0100" stop="20261219012416 +0100" channel="retrotv">
     <title lang="hu">OVIAPU</title>
     <icon src="https://image.tmdb.org/t/p/w500/A3TCMDbUSrXetk2gfySn33ga319.jpg" />
@@ -152618,9 +151732,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>KN</value>
     </rating>
-  </programme>
-  <programme start="20261218235900 +0100" stop="20261219000042 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló_K</title>
   </programme>
   <programme start="20261219000042 +0100" stop="20261219012834 +0100" channel="cinemaster">
     <title lang="hu">FŰRÉSZ 6</title>
@@ -152640,24 +151751,15 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-best-mix.png" />
     <desc lang="hu">A Best Hits zenei válogatása: a legnagyobb slágerek egyvelege videoklipekkel.</desc>
   </programme>
-  <programme start="20261219010833 +0100" stop="20261219011017 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló004</title>
-  </programme>
   <programme start="20261219011017 +0100" stop="20261219050356 +0100" channel="cinemaster4k">
     <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 9. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-vilag-legszebb-tajai.png" />
     <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
   </programme>
-  <programme start="20261219011335 +0100" stop="20261219011517 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló_K</title>
-  </programme>
   <programme start="20261219011517 +0100" stop="20261219024251 +0100" channel="cinemaster2">
     <title lang="hu">HOTEL TRANSYLVANIA 4 - TRANSZFORMÁNIA</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-hotel-transylvania-4-transzformania.png" />
     <desc lang="hu">Film</desc>
-  </programme>
-  <programme start="20261219012416 +0100" stop="20261219012558 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló_K</title>
   </programme>
   <programme start="20261219012558 +0100" stop="20261219034506 +0100" channel="retrotv">
     <title lang="hu">HARCOSOK KLUBJA</title>
@@ -152675,9 +151777,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <rating>
       <value>18</value>
     </rating>
-  </programme>
-  <programme start="20261219012834 +0100" stop="20261219013018 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló004</title>
   </programme>
   <programme start="20261219013018 +0100" stop="20261219031223 +0100" channel="cinemaster">
     <title lang="hu">NAGYFATER ELSZABADUL</title>
@@ -152706,16 +151805,10 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
     <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
   </programme>
-  <programme start="20261219024251 +0100" stop="20261219024527 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló006</title>
-  </programme>
   <programme start="20261219024527 +0100" stop="20261219045328 +0100" channel="cinemaster2">
     <title lang="hu">APÁD-ANYÁD IDEJÖJJÖN!</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-apad-anyad-idejojjon.png" />
     <desc lang="hu">Film</desc>
-  </programme>
-  <programme start="20261219031223 +0100" stop="20261219031557 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló007</title>
   </programme>
   <programme start="20261219031557 +0100" stop="20261219044957 +0100" channel="cinemaster">
     <title lang="hu">IDEGGYOGYÓ</title>
@@ -152739,9 +151832,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-dance13.png" />
     <desc lang="hu">Dance-slágerek és mixek: a 13 legpörgősebb táncdal, utána DJ-mix.</desc>
   </programme>
-  <programme start="20261219034506 +0100" stop="20261219035016 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló012</title>
-  </programme>
   <programme start="20261219035016 +0100" stop="20261219044746 +0100" channel="retrotv">
     <title lang="hu">MIX AKTÁK: MAGYAR RETRO '90s VOL. 3</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-mix-aktak-magyar-retro-90s-vol-3.png" />
@@ -152752,26 +151842,14 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-dance13.png" />
     <desc lang="hu">Dance-slágerek és mixek: a 13 legpörgősebb táncdal, utána DJ-mix.</desc>
   </programme>
-  <programme start="20261219044746 +0100" stop="20261219045052 +0100" channel="retrotv">
-    <title lang="hu">-RTV_Ajánló007S</title>
-  </programme>
-  <programme start="20261219044957 +0100" stop="20261219045539 +0100" channel="cinemaster">
-    <title lang="hu">-CM_Ajánló012</title>
-  </programme>
   <programme start="20261219045052 +0100" stop="20261219055052 +0100" channel="retrotv">
     <title lang="hu">MŰSORSZÜNET•••</title>
-  </programme>
-  <programme start="20261219045328 +0100" stop="20261219050032 +0100" channel="cinemaster2">
-    <title lang="hu">-CM2_Ajánló016</title>
   </programme>
   <programme start="20261219045539 +0100" stop="20261219055539 +0100" channel="cinemaster">
     <title lang="hu">MŰSORSZÜNET•</title>
   </programme>
   <programme start="20261219050032 +0100" stop="20261219060032 +0100" channel="cinemaster2">
     <title lang="hu">MŰSORSZÜNET••</title>
-  </programme>
-  <programme start="20261219050356 +0100" stop="20261219050538 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló_K</title>
   </programme>
   <programme start="20261219050538 +0100" stop="20261219054055 +0100" channel="cinemaster4k">
     <title lang="hu">A VILÁG LEGSZEBB TÁJAI, 3. (4K)</title>
@@ -152788,9 +151866,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-a-vilag-legszebb-tajai.png" />
     <desc lang="hu">Lélegzetelállító természetfilm a világ legszebb tájairól, 4K minőségben.</desc>
   </programme>
-  <programme start="20261219061338 +0100" stop="20261219061520 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM+4K_Ajánló_K</title>
-  </programme>
   <programme start="20261219061520 +0100" stop="20261219065621 +0100" channel="cinemaster4k">
     <title lang="hu">CSODÁLATOS TERMÉSZET, 4. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-termeszet.png" />
@@ -152800,9 +151875,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <title lang="hu">CSODÁLATOS TÁJAK - NORVÉGIA (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-tajak-norvegia.png" />
     <desc lang="hu">Természetfilm Norvégia tájairól, 4K minőségben.</desc>
-  </programme>
-  <programme start="20261219075716 +0100" stop="20261219075946 +0100" channel="cinemaster4k">
-    <title lang="hu">-CM_Ajánló006</title>
   </programme>
   <programme start="20261219091945 +0100" stop="20261219092108 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló_K</title>
