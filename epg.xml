@@ -150909,35 +150909,35 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <category lang="hu">Rádió</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-poster.jpg" />
   </programme>
-  <programme start="20261219125018 +0000" stop="20261220041111 +0000" channel="twitch-biu_kitsune">
+  <programme start="20261219125018 +0000" stop="20261220041612 +0000" channel="twitch-biu_kitsune">
     <title lang="hu">⬜ITASSUK LE A DÉMONT⬜🔞 !dc , !socials , !rogue</title>
     <sub-title lang="hu">Drunken Goddess Reflux</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/biu_kitsune | Nézők: 37 | Nyelv: HU</desc>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/biu_kitsune | Nézők: 36 | Nyelv: HU</desc>
     <category lang="hu">Drunken Goddess Reflux</category>
     <icon src="https://static-cdn.jtvnw.net/ttv-boxart/456056841_IGDB-285x380.jpg" />
   </programme>
-  <programme start="20261219154111 +0000" stop="20261220041111 +0000" channel="twitch-zsotyaplays">
+  <programme start="20261219154612 +0000" stop="20261220041612 +0000" channel="twitch-zsotyaplays">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">ZsotyaPlays jelenleg offline. twitch.tv/zsotyaplays</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-zsotyaplays.jpg" />
   </programme>
-  <programme start="20261219154111 +0000" stop="20261220041111 +0000" channel="twitch-moakaash">
+  <programme start="20261219154612 +0000" stop="20261220041612 +0000" channel="twitch-moakaash">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">MoaKaaSH jelenleg offline. twitch.tv/moakaash</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-moakaash.jpg" />
   </programme>
-  <programme start="20261219154111 +0000" stop="20261220041111 +0000" channel="twitch-mogacs">
+  <programme start="20261219154612 +0000" stop="20261220041612 +0000" channel="twitch-mogacs">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Mogacs jelenleg offline. twitch.tv/mogacs</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mogacs.jpg" />
   </programme>
-  <programme start="20261219154111 +0000" stop="20261220041111 +0000" channel="twitch-minnah_mia">
+  <programme start="20261219154612 +0000" stop="20261220041612 +0000" channel="twitch-minnah_mia">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Minnah_Mia jelenleg offline. twitch.tv/minnah_mia</desc>
