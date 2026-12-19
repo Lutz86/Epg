@@ -14,25 +14,26 @@ http://213.163.13.122:1559/udp/239.1.10.143:2000
 #EXTINF:-1 tvg-id="vivatv" tvg-name="VIVA TV" tvg-logo="https://img.catcast.tv/uploads/18102026/logos/15170-6ad5331897cec.jpg" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/viva-tv.m3u8?utc={utc}&lutc={lutc}",VIVA TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/viva-tv.m3u8
+#EXTINF:-1 tvg-id="retro-radio-live" tvg-name="Retro Rádió" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png",Retro Rádió
+https://icast.connectmedia.hu/5001/live.mp3
+#EXTINF:-1 tvg-id="radio1-live" tvg-name="Rádió 1" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png",Rádió 1
+https://icast.connectmedia.hu/5201/live.mp3
 #EXTINF:0 type="stream" channelId="-1" name="Roofman – A besurranó" tvg-name="Oxygen Music" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Oxygen%20music.png" size="Big",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:0 tvg-id="CanalPlusAction.hu" type="stream" channelId="-1" name="Canal+ Action" tvg-name="Canal+ Action" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big",Canal+ Action
 http://newserv3.torba.fun/YvXXEc286G/mpegts?token=diL0T5fknLiaY97r
 #EXTINF:0 tvg-id="cinemaster" type="stream" channelId="-1" name="Cinemaster" tvg-name="Cinemaster" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster.webp" size="Big",Cinemaster
-http://scriptandstream.nhely.hu/streams/cinemaster.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
 #EXTINF:-1 tvg-id="cinemaster2" tvg-name="Cinemaster 2" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster%202.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8?utc={utc}&lutc={lutc}",Cinemaster 2
-http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8
-#EXTINF:-1 tvg-id="cinemaster4k" tvg-name="Cinemaster 4K" tvg-logo="https://cinemastergroup.github.io/online-tv/logo/cinemaster+4k-onscreen.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8?utc={utc}&lutc={lutc}",Cinemaster 4K
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8
+http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8
 #EXTINF:-1 tvg-id="retrotv" tvg-name="Retro TV" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Retro%20tv.webp" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/retro-tv.m3u8?utc={utc}&lutc={lutc}",Retro TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/retro-tv.m3u8
 #EXTINF:0 tvg-id="HBO.hu" type="stream" channelId="1330" name="HBO HD" tvg-name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big",HBO HD
 http://213.163.13.122:1559/udp/239.1.10.37:2000
 #EXTINF:0 tvg-id="HBO2.hu" type="stream" channelId="935" name="HBO 2" tvg-name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big",HBO 2
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=3235&extension=ts
+http://213.163.13.122:1559/udp/239.1.10.38:2000
 #EXTINF:0 tvg-id="HBO3.hu" type="stream" channelId="3184" name="HBO 3" tvg-name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big",HBO 3
 http://213.163.13.122:1559/udp/239.1.10.39:2000
 #EXTINF:0 tvg-id="Cinemax.hu" type="stream" channelId="2888" name="Cinemax HD" tvg-name="Cinemax HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax.png" size="Big",Cinemax HD
@@ -112,21 +113,21 @@ http://84.17.50.115:81/live/history_hun/index.m3u8
 #EXTINF:0 tvg-id="History.ro" type="stream" channelId="1455" name="*History2*" tvg-name="*History2*" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/History.png" size="Big",*History2*
 http://mmttss.com:8080/47963def765a9249/KingaVarga/133548
 #EXTINF:0 tvg-id="Spektrum.hu" type="stream" channelId="3025" name="Spektrum" tvg-name="Spektrum" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/SPEKTRUM.png" size="Big",Spektrum
-http://london-cache-2.antik.sk:81/live/spektrum_hun/index.m3u8
+http://213.163.13.122:1559/udp/239.1.10.165:2000
 #EXTINF:0 tvg-id="HGTV.hu" type="stream" channelId="1418" name="HGTV" tvg-name="HGTV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HGTV.png" size="Big",HGTV
 http://london-cache-2.antik.sk:81/live/hgtv_hun/index.m3u8
 #EXTINF:0 tvg-id="FEM3.hu" type="stream" channelId="4711" name="FEM3" tvg-name="FEM3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/FEM3.png",FEM3
 http://213.163.13.122:1559/udp/239.1.10.144:2000
 #EXTINF:0 tvg-id="SpektrumHome.hu" type="stream" channelId="2935" name="Spektrum Home" tvg-name="Spektrum Home" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Sprektrumhome.png",Spektrum Home
-http://london-cache-2.antik.sk:81/live/spektrum_home_hun/index.m3u8
+http://213.163.13.122:1559/udp/239.1.10.166:2000
 #EXTINF:0 tvg-id="RTLOtthon.hu" type="stream" channelId="2935" name="*RTL Otthon*" tvg-name="*RTL Otthon*" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTLothon.png",*RTL Otthon*
 http://213.163.13.122:1559/udp/239.1.10.93:2000
 #EXTINF:0 tvg-id="FoodNetwork.hu" type="stream" channelId="1244" name="Food Network" tvg-name="Food Network" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Foodnetwork.png" size="Big",Food Network
 http://london-cache-2.antik.sk:81/live/fn_hungary/index.m3u8
 #EXTINF:0 tvg-id="TVPaprika.hu" type="stream" channelId="2936" name="TV Paprika" tvg-name="TV Paprika" logo="https://os.md/C64H.png",TV Paprika
-http://london-cache-2.antik.sk:81/live/parpika_hun/index.m3u8
+http://213.163.13.122:1559/udp/239.1.10.35:2000
 #EXTINF:0 tvg-id="TV2Sef.hu" type="stream" channelId="-1" name="TV2 Séf" tvg-name="TV2 Séf" logo="https://os.md/RN7F.png",TV2 Séf
-http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://213.163.13.122:1559/udp/239.1.10.147:2000
 #EXTINF:0 tvg-id="TravelChannel.hu" type="stream" channelId="54" name="Travel Channel" tvg-name="Travel Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Travel%20chanel.png",Travel Channel
 http://213.163.13.122:1559/udp/239.1.10.104:2000
 #EXTINF:0 tvg-id="TLC.hu" type="stream" channelId="67" name="TLC" tvg-name="TLC" logo="https://os.md/E6X3.png",TLC
@@ -136,15 +137,15 @@ http://213.163.13.122:1559/udp/239.1.10.163:2000
 #EXTINF:0 tvg-id="ID.hu" type="stream" channelId="59" name="ID" tvg-name="ID" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/ID.png",ID
 http://213.163.13.122:1559/udp/239.1.10.70:2000
 #EXTINF:0 tvg-id="CartoonNetwork.hu" type="stream" channelId="40" name="Cartoon Network" tvg-name="Cartoon Network" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cartoon%20Network.png",Cartoon Network
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=3212&extension=ts
+http://213.163.13.122:1559/udp/239.1.10.74:2000
 #EXTINF:0 tvg-id="Cartoonito.hu" type="stream" channelId="1305" name="Cartoonito" tvg-name="Cartoonito" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cartoonito.png",Cartoonito
 http://213.163.13.122:1559/udp/239.1.10.87:2000
 #EXTINF:0 tvg-id="DisneyChannel.hu" type="stream" channelId="19" name="Disney Channel" tvg-name="Disney Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Disney%20chanel.png",Disney Channel
-http://london-cache-2.antik.sk:81/live/disney_channel_hun/index.m3u8
+http://213.163.13.122:1559/udp/239.1.10.88:2000
 #EXTINF:0 tvg-id="Minimax.hu" type="stream" channelId="2938" name="Minimax" tvg-name="Minimax" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Minimax.png",Minimax
-http://london-cache-2.antik.sk:81/live/minimax_hun/index.m3u8
+http://213.163.13.122:1559/udp/239.1.10.26:2000
 #EXTINF:0 tvg-id="Nickelodeon.hu" type="stream" channelId="41" name="Nickelodeon" tvg-name="Nickelodeon" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Nickleodeon.png",Nickelodeon
-http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://213.163.13.122:1559/udp/239.1.10.105:2000
 #EXTINF:0 tvg-id="TV2Kids.hu" type="stream" channelId="-1" name="TV2 Kids" tvg-name="TV2 Kids" logo="http://steveboy.uw.hu/logo/tv-2-kids.png",TV2 Kids
 http://213.163.13.122:1559/udp/239.1.10.148:2000
 #EXTINF:0 tvg-id="NickJr.hu" type="stream" channelId="322" name="Nick Jr." tvg-name="Nick Jr." logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Nick%20jr.png",Nick Jr.
