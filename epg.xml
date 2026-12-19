@@ -3779,8 +3779,20 @@
   </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="AMC.hu">
     <title lang="hu">Paranoia</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-p-paranoia.png" />
-    <desc lang="hu">New York közepén a toronyházak labirintusában számtalan mamutcég ontja magából a dollármilliárdos megbízásokat. Ha ott egyszer is hibázol, máris az utcán találod magadat, hacsak meg nem zsarol a főnököd.</desc>
+    <icon src="https://image.tmdb.org/t/p/w500/yhSYpNJYFjd7IZdN1jwysZcjpxd.jpg" />
+    <desc lang="hu">New York közepén a toronyházak labirintusában számtalan mamutcég ontja magából a dollármilliárdos megbízásokat. Ha ott egyszer is hibázol, máris az utcán találod magadat, hacsak meg nem zsarol a főnököd.
+Év: 2013 | Korhatár: 12 | Szereplők: Liam Hemsworth, Harrison Ford, Gary Oldman, Amber Heard, Josh Holloway</desc>
+    <credits>
+      <actor>Liam Hemsworth</actor>
+      <actor>Harrison Ford</actor>
+      <actor>Gary Oldman</actor>
+      <actor>Amber Heard</actor>
+      <actor>Josh Holloway</actor>
+    </credits>
+    <date>2013</date>
+    <rating>
+      <value>12</value>
+    </rating>
   </programme>
   <programme start="20261219200000 +0000" stop="20261219215000 +0000" channel="AMC.hu">
     <title lang="hu">A minden6ó</title>
@@ -57411,8 +57423,16 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261219173500 +0000" stop="20261219190000 +0000" channel="FilmBoxPremium.hu">
     <title lang="hu">Szerelem a felhők felett</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-p-szerelem-a-felhok-felett.png" />
-    <desc lang="hu">Film</desc>
+    <icon src="https://image.tmdb.org/t/p/w500/xuHJXGiWjn4MuC940NxWvTmWMRX.jpg" />
+    <desc lang="hu">Év: 2025 | Szereplők: Paul Greene, McKenzie Westmore, Gail O'Grady, Lorenzo Lamas, Alexis Zollicoffer</desc>
+    <credits>
+      <actor>Paul Greene</actor>
+      <actor>McKenzie Westmore</actor>
+      <actor>Gail O'Grady</actor>
+      <actor>Lorenzo Lamas</actor>
+      <actor>Alexis Zollicoffer</actor>
+    </credits>
+    <date>2025</date>
   </programme>
   <programme start="20261219190000 +0000" stop="20261219202500 +0000" channel="FilmBoxPremium.hu">
     <title lang="hu">A Starstruck Christmas</title>
@@ -114384,8 +114404,20 @@ Szereplők: Claudio Abbado</desc>
   </programme>
   <programme start="20261219194500 +0000" stop="20261219220000 +0000" channel="RTLHAROM.hu">
     <title lang="hu">Különben dühbe jövünk</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/hu-p-kulonben-duhbe-jovunk.png" />
-    <desc lang="hu">Ben és a Kölyök sivatagi autóversenyre készülnek, de valaki mindenképp meg akarja akadályozni győzelmüket.</desc>
+    <icon src="https://image.tmdb.org/t/p/w500/lJNrSlga4cFbTDivW5p2KbBnVlq.jpg" />
+    <desc lang="hu">Ben és a Kölyök sivatagi autóversenyre készülnek, de valaki mindenképp meg akarja akadályozni győzelmüket.
+Év: 1974 | Korhatár: 12 | Szereplők: Terence Hill, Bud Spencer, John Sharp, Patty Shepard, Donald Pleasence</desc>
+    <credits>
+      <actor>Terence Hill</actor>
+      <actor>Bud Spencer</actor>
+      <actor>John Sharp</actor>
+      <actor>Patty Shepard</actor>
+      <actor>Donald Pleasence</actor>
+    </credits>
+    <date>1974</date>
+    <rating>
+      <value>12</value>
+    </rating>
   </programme>
   <programme start="20261219220000 +0000" stop="20261220003000 +0000" channel="RTLHAROM.hu">
     <title lang="hu">Ötéves jegyesség</title>
@@ -147963,77 +147995,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     </credits>
     <date>2019</date>
   </programme>
-  <programme start="20261217053219 +0100" stop="20261217060621 +0100" channel="cinemaster4k">
-    <title lang="hu">CSODÁLATOS TERMÉSZET, 2. (4K)</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-termeszet.png" />
-    <desc lang="hu">Természetfilm a Föld csodálatos élővilágáról és tájairól, 4K minőségben.</desc>
-  </programme>
-  <programme start="20261217053400 +0100" stop="20261217063416 +0100" channel="vivatv">
-    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/46.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
-    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261217060621 +0100" stop="20261217070628 +0100" channel="cinemaster4k">
-    <title lang="hu">CSODÁLATOS TÁJAK - SVÁJC (4K)</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-tajak-svajc.png" />
-    <desc lang="hu">Természetfilm Svájc legszebb tájairól, 4K minőségben.</desc>
-  </programme>
-  <programme start="20261217063056 +0100" stop="20261217080546 +0100" channel="cinemaster">
-    <title lang="hu">BONCASZTAL</title>
-    <icon src="https://image.tmdb.org/t/p/w500/j2uldxOm5gOtWG5YQ9wblR0BQoG.jpg" />
-    <desc lang="hu">Ted Gray (Milo Ventimiglia), a tehetséges orvos-jelölt patológiai tanulmányokat végez a Philadelphia University Hospitalnél. A kurzuson olyan munkatársakból álló csoportba kerül, amelyen csak a legtehetségesebbek vesznek részt. Ted örül a kiemelkedően jó képzésnek, de csakhamar rájön, hogy barátai több mint különös játékot űznek. Megpróbálják elkövetni a tökéletes gyilkosságot, úgy hogy senki ne tudja kideríteni a halál okát.
-Év: 2008 | Korhatár: 18 | Szereplők: Milo Ventimiglia, Alyssa Milano, Michael Weston, Lauren Lee Smith, Johnny Whitworth</desc>
-    <credits>
-      <actor>Milo Ventimiglia</actor>
-      <actor>Alyssa Milano</actor>
-      <actor>Michael Weston</actor>
-      <actor>Lauren Lee Smith</actor>
-      <actor>Johnny Whitworth</actor>
-    </credits>
-    <date>2008</date>
-    <rating>
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261217063416 +0100" stop="20261217073828 +0100" channel="vivatv">
-    <title lang="hu">VIVA - AKKOR ÉS MOST 2026/47.</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-viva-akkor-es-most.png" />
-    <desc lang="hu">Akkor és most: régi és új slágerek egymás mellett, a VIVA válogatásában.</desc>
-  </programme>
-  <programme start="20261217063549 +0100" stop="20261217082900 +0100" channel="cinemaster2">
-    <title lang="hu">AZ IGAZI CSODA</title>
-    <icon src="https://image.tmdb.org/t/p/w500/pkpIJ5CcJOkoUV9JVxrPZxOMmHE.jpg" />
-    <desc lang="hu">August Pullman úgy született, hogy arca különösen eltorzult. A fiúnak meg kell küzdenie azért, hogy új iskolájában mindenki megértse, hogy ő ettől még egy rendes gyerek és hogy a szépség és kinézet maga csupán a felszín és nem ez ami igazán számít.
-Év: 2017 | Korhatár: 12 | Szereplők: Jacob Tremblay, Julia Roberts, Owen Wilson, Izabela Vidovic, Noah Jupe</desc>
-    <credits>
-      <actor>Jacob Tremblay</actor>
-      <actor>Julia Roberts</actor>
-      <actor>Owen Wilson</actor>
-      <actor>Izabela Vidovic</actor>
-      <actor>Noah Jupe</actor>
-    </credits>
-    <date>2017</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261217064045 +0100" stop="20261217082229 +0100" channel="retrotv">
-    <title lang="hu">KÜLÖNBEN DÜHBE JÖVÜNK</title>
-    <icon src="https://image.tmdb.org/t/p/w500/lJNrSlga4cFbTDivW5p2KbBnVlq.jpg" />
-    <desc lang="hu">Ben egy rozzant autószerelő műhely tulajdonosa Madrid egyik poros külvárosában, Kid profi autóversenyző. Régi ismerősök, de nem nagyon szívelik egymást. Mindketten indulnak egy ralikrosszversenyen, amelynek fődíja egy piros színű, sárga tetős Puma Dune Buggy hobbyautó. Miután holtversenyben győznek, a helyi kis vidámpark kocsmájában „sör-virsli versenyen” próbálják eldönteni, kié legyen az autó. A helyi maffia vezére, a Főnök azonban a vidámpark helyére egy hatalmas felhőkarcolót akar építeni, emberei éppen Ben és Kid sör-virsli mérkőzésekor érkeznek, hogy a vidámparkot erőszakkal bezárják. A látogatókat elzavarják, a kocsmát szétverik, az akciónak a vadonatúj nyereményautó is áldozatul esik. Ben és Kid ezt nem hagyják annyiban, a gengszterfőnöktől visszakövetelik autójukat.
-Év: 1974 | Korhatár: 12 | Szereplők: Terence Hill, Bud Spencer, John Sharp, Patty Shepard, Donald Pleasence</desc>
-    <credits>
-      <actor>Terence Hill</actor>
-      <actor>Bud Spencer</actor>
-      <actor>John Sharp</actor>
-      <actor>Patty Shepard</actor>
-      <actor>Donald Pleasence</actor>
-    </credits>
-    <date>1974</date>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261217071036 +0100" stop="20261217075137 +0100" channel="cinemaster4k">
     <title lang="hu">CSODÁLATOS TERMÉSZET, 4. (4K)</title>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-csodalatos-termeszet.png" />
@@ -150733,8 +150694,20 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   </programme>
   <programme start="20261219230532 +0100" stop="20261220003200 +0100" channel="cinemaster">
     <title lang="hu">FŰRÉSZ 7</title>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-furesz-7.png" />
-    <desc lang="hu">Film</desc>
+    <icon src="https://image.tmdb.org/t/p/w500/upwuns3sTRmZoYRLFcMVGgjPBWt.jpg" />
+    <desc lang="hu">Fűrész sorozat hetedik részében teljesen új, eddig soha nem látott módon nézhetjük Jigsaw játékszereinek működésbe lépését. A Fűrész 3D-ben halálos harc bontakozik ki Jigsaw öröksége körül, a halálos csapdák eddigi túlélői összefognak, és megpróbálnak a játékok mélyén rejlő sötét titok nyomára bukkanni.
+Év: 2010 | Korhatár: 18 | Szereplők: Tobin Bell, Costas Mandylor, Betsy Russell, Cary Elwes, Sean Patrick Flanery</desc>
+    <credits>
+      <actor>Tobin Bell</actor>
+      <actor>Costas Mandylor</actor>
+      <actor>Betsy Russell</actor>
+      <actor>Cary Elwes</actor>
+      <actor>Sean Patrick Flanery</actor>
+    </credits>
+    <date>2010</date>
+    <rating>
+      <value>18</value>
+    </rating>
   </programme>
   <programme start="20261219230755 +0100" stop="20261219231009 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló01</title>
@@ -150914,35 +150887,35 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261220090342 +0100" stop="20261220090505 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló_K</title>
   </programme>
-  <programme start="20261219045621 +0000" stop="20261219172621 +0000" channel="twitch-biu_kitsune">
+  <programme start="20261219061610 +0000" stop="20261219184610 +0000" channel="twitch-biu_kitsune">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Biu_Kitsune jelenleg offline. twitch.tv/biu_kitsune</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-biu_kitsune.jpg" />
   </programme>
-  <programme start="20261219045621 +0000" stop="20261219172621 +0000" channel="twitch-zsotyaplays">
+  <programme start="20261219061610 +0000" stop="20261219184610 +0000" channel="twitch-zsotyaplays">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">ZsotyaPlays jelenleg offline. twitch.tv/zsotyaplays</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-zsotyaplays.jpg" />
   </programme>
-  <programme start="20261219045621 +0000" stop="20261219172621 +0000" channel="twitch-moakaash">
+  <programme start="20261219061610 +0000" stop="20261219184610 +0000" channel="twitch-moakaash">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">MoaKaaSH jelenleg offline. twitch.tv/moakaash</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-moakaash.jpg" />
   </programme>
-  <programme start="20261219045621 +0000" stop="20261219172621 +0000" channel="twitch-mogacs">
+  <programme start="20261219061610 +0000" stop="20261219184610 +0000" channel="twitch-mogacs">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Mogacs jelenleg offline. twitch.tv/mogacs</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mogacs.jpg" />
   </programme>
-  <programme start="20261219045621 +0000" stop="20261219172621 +0000" channel="twitch-minnah_mia">
+  <programme start="20261219061610 +0000" stop="20261219184610 +0000" channel="twitch-minnah_mia">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Minnah_Mia jelenleg offline. twitch.tv/minnah_mia</desc>
