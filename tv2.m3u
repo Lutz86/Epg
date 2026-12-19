@@ -21,7 +21,7 @@ http://newserv3.torba.fun/YvXXEc286G/mpegts?token=diL0T5fknLiaY97r
 #EXTINF:0 tvg-id="cinemaster" type="stream" channelId="-1" name="Cinemaster" tvg-name="Cinemaster" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster.webp" size="Big",Cinemaster
 http://scriptandstream.nhely.hu/streams/cinemaster.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="cinemaster2" tvg-name="Cinemaster 2" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster%202.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8?utc={utc}&lutc={lutc}",Cinemaster 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8
 #EXTINF:-1 tvg-id="cinemaster4k" tvg-name="Cinemaster 4K" tvg-logo="https://cinemastergroup.github.io/online-tv/logo/cinemaster+4k-onscreen.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8?utc={utc}&lutc={lutc}",Cinemaster 4K
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
