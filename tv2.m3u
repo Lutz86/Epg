@@ -4,7 +4,7 @@ http://213.163.13.122:1559/udp/239.1.10.1:2000
 #EXTINF:0 tvg-id="M2.hu" type="stream" channelId="4504" name="M2" tvg-name="M2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M2.png" size="Big",M2
 http://213.163.13.122:1559/udp/239.1.10.2:2000
 #EXTINF:0 tvg-id="DunaTV.hu" type="stream" channelId="1027" name="Duna" tvg-name="Duna" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Dunatv.png" size="Big",Duna
-http://88.212.7.14/live/duna_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://213.163.13.122:1559/udp/239.1.10.3:2000
 #EXTINF:0 tvg-id="DunaWorld.hu" type="stream" channelId="4503" name="Duna World" tvg-name="Duna World" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Duna%20word.png" size="Big",Duna World
 http://213.163.13.122:1559/udp/239.1.10.4:2000
 #EXTINF:0 tvg-id="M4Sport.hu" type="stream" channelId="4506" name="M4 Sport" tvg-name="M4 Sport" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M4sport.png" size="Big",M4 Sport
@@ -97,7 +97,7 @@ http://newserv3.torba.fun/E7E1grHPCb/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="ATVExtra.hu" type="stream" channelId="-1" name="ATV Extra" tvg-name="ATV Extra" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/atv%20extra.png",ATV Extra
 http://newserv3.torba.fun/oFcuneeeAf/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="HirTV.hu" type="stream" channelId="4703" name="Hír TV" tvg-name="Hír TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Hirtv.png" size="Big",Hír TV
-https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
+http://newserv3.torba.fun/yodL5HfbGl/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="OzoneTV.hu" type="stream" channelId="4714" name="Ozone TV" tvg-name="Ozone TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Ozonetv.png" size="Big",Ozone TV
 http://88.212.7.14/live/ozone/index.m3u8
 #EXTINF:0 tvg-id="LifeTV.hu" type="stream" channelId="2904" name="Life TV" tvg-name="Life TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/lifetv.png" size="Big",Life TV
@@ -107,13 +107,13 @@ http://84.17.50.115:81/live/ngc_hun/index.m3u8
 #EXTINF:0 tvg-id="NationalGeographicWild.hu" type="stream" channelId="164" name="National Geographic Wild" tvg-name="National Geographic Wild" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Natgeowild.png",National Geographic Wild
 http://213.163.13.122:1559/udp/239.1.10.60:2000
 #EXTINF:0 tvg-id="DiscoveryChannel.hu" type="stream" channelId="57" name="Discovery Channel" tvg-name="Discovery Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Discoverychanel.png" size="Big",Discovery Channel
-http://88.212.7.14/live/discovery_hungary/index.m3u8
+http://213.163.13.122:1559/udp/239.1.10.150:2000
 #EXTINF:0 tvg-id="History.hu" type="stream" channelId="1455" name="History" tvg-name="History" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/History.png" size="Big",History
 http://84.17.50.115:81/live/history_hun/index.m3u8
 #EXTINF:0 tvg-id="History.ro" type="stream" channelId="1455" name="*History2*" tvg-name="*History2*" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/History.png" size="Big",*History2*
 http://mmttss.com:8080/47963def765a9249/KingaVarga/133548
 #EXTINF:0 tvg-id="Spektrum.hu" type="stream" channelId="3025" name="Spektrum" tvg-name="Spektrum" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/SPEKTRUM.png" size="Big",Spektrum
-http://88.212.7.14/live/spektrum_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://213.163.13.122:1559/udp/239.1.10.165:2000
 #EXTINF:0 tvg-id="HGTV.hu" type="stream" channelId="1418" name="HGTV" tvg-name="HGTV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HGTV.png" size="Big",HGTV
 http://london-cache-2.antik.sk:81/live/hgtv_hun/index.m3u8
 #EXTINF:0 tvg-id="FEM3.hu" type="stream" channelId="4711" name="FEM3" tvg-name="FEM3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/FEM3.png",FEM3
@@ -208,7 +208,7 @@ http://213.163.13.122:1559/udp/239.1.10.11:2000
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/best-hits.m3u8
 #EXTINF:-1 tvg-id="twitch-biu_kitsune" tvg-name="Biu_Kitsune" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9d372652-f01c-4f48-84b8-7a4f8408dabc-profile_image-300x300.png",Biu_Kitsune
-https://usher.ttvnw.net/api/channel/hls/biu_kitsune.m3u8?allow_source=true&allow_audio_only=true&allow_spectre=true&p=1311679&player_backend=mediaplayer&playlist_include_framerate=true&reassignments_supported=true&sig=8339fb6ea98deea655efe96bde5cc59ca3c8301b&supported_codecs=avc1&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22biu_kitsune%22%2C%22channel_id%22%3A83251866%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3Anull%2C%22expires%22%3A1797689479%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22web%22%2C%22player_type%22%3A%22site%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%2287.81.244.102%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D
+https://usher.ttvnw.net/api/channel/hls/biu_kitsune.m3u8?allow_source=true&allow_audio_only=true&allow_spectre=true&p=4164019&player_backend=mediaplayer&playlist_include_framerate=true&reassignments_supported=true&sig=b740d42abf979522288da7038b824e28c90dcebb&supported_codecs=avc1&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22biu_kitsune%22%2C%22channel_id%22%3A83251866%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3Anull%2C%22expires%22%3A1797690371%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22web%22%2C%22player_type%22%3A%22site%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%2287.81.232.110%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D
 #EXTINF:-1 tvg-id="twitch-zsotyaplays" tvg-name="ZsotyaPlays" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cf7bb11d-bef4-4d34-8ea5-bff4576cb218-profile_image-300x300.png",ZsotyaPlays
 https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-zsotyaplays.mp4
 #EXTINF:-1 tvg-id="twitch-moakaash" tvg-name="MoaKaaSH" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/f941de10-20c7-4bf3-b86e-5ec3889ceb97-profile_image-300x300.png",MoaKaaSH
