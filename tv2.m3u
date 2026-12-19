@@ -136,7 +136,7 @@ http://213.163.13.122:1559/udp/239.1.10.163:2000
 #EXTINF:0 tvg-id="ID.hu" type="stream" channelId="59" name="ID" tvg-name="ID" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/ID.png",ID
 http://213.163.13.122:1559/udp/239.1.10.70:2000
 #EXTINF:0 tvg-id="CartoonNetwork.hu" type="stream" channelId="40" name="Cartoon Network" tvg-name="Cartoon Network" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cartoon%20Network.png",Cartoon Network
-http://213.163.13.122:1559/udp/239.1.10.74:2000
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=3212&extension=ts
 #EXTINF:0 tvg-id="Cartoonito.hu" type="stream" channelId="1305" name="Cartoonito" tvg-name="Cartoonito" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cartoonito.png",Cartoonito
 http://213.163.13.122:1559/udp/239.1.10.87:2000
 #EXTINF:0 tvg-id="DisneyChannel.hu" type="stream" channelId="19" name="Disney Channel" tvg-name="Disney Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Disney%20chanel.png",Disney Channel
