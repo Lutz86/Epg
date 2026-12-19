@@ -49,7 +49,7 @@ http://newserv3.torba.fun/qaivms94AE/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="Viasat3.hu" type="stream" channelId="4705" name="Viasat 3" tvg-name="Viasat 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat3v2.png" size="Big",Viasat 3
 http://88.212.7.14/live/viasat3/index.m3u8
 #EXTINF:0 tvg-id="Viasat6.hu" type="stream" channelId="4709" name="Viasat 6" tvg-name="Viasat 6" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat6.png" size="Big",Viasat 6
-http://london-cache-2.antik.sk:81/live/viasat6/index.m3u8
+http://88.212.7.14/live/viasat6/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTINF:0 tvg-id="CoolTV.hu" type="stream" channelId="3949" name="Cool TV" tvg-name="Cool TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cool.png" size="Big",Cool TV
 http://newserv3.torba.fun/l4iMneP7IW/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="SuperTV2.hu" type="stream" channelId="4718" name="Super TV2" tvg-name="Super TV2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Supertv2.png" size="Big",Super TV2
