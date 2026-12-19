@@ -151899,35 +151899,35 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261219091945 +0100" stop="20261219092108 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló_K</title>
   </programme>
-  <programme start="20261219003611 +0000" stop="20261219130611 +0000" channel="twitch-biu_kitsune">
+  <programme start="20261219004117 +0000" stop="20261219131117 +0000" channel="twitch-biu_kitsune">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Biu_Kitsune jelenleg offline. twitch.tv/biu_kitsune</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-biu_kitsune.jpg" />
   </programme>
-  <programme start="20261219003611 +0000" stop="20261219130611 +0000" channel="twitch-zsotyaplays">
+  <programme start="20261219004117 +0000" stop="20261219131117 +0000" channel="twitch-zsotyaplays">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">ZsotyaPlays jelenleg offline. twitch.tv/zsotyaplays</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-zsotyaplays.jpg" />
   </programme>
-  <programme start="20261218175335 +0000" stop="20261219130611 +0000" channel="twitch-moakaash">
+  <programme start="20261218175335 +0000" stop="20261219131117 +0000" channel="twitch-moakaash">
     <title lang="hu">KARÁCSONYI NYEREMÉNYJÁTÉK 18. NAP MA: wowika és dolgok történése A LEGNAGYOBB STREAMATHON 2911. NAPJÁN !kontroller !switch2</title>
     <sub-title lang="hu">Heroes of Might and Magic III: The Restoration of Erathia</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/moakaash | Nézők: 137 | Nyelv: HU</desc>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/moakaash | Nézők: 134 | Nyelv: HU</desc>
     <category lang="hu">Heroes of Might and Magic III: The Restoration of Erathia</category>
     <icon src="https://static-cdn.jtvnw.net/ttv-boxart/12839_IGDB-285x380.jpg" />
   </programme>
-  <programme start="20261219003611 +0000" stop="20261219130611 +0000" channel="twitch-mogacs">
+  <programme start="20261219004117 +0000" stop="20261219131117 +0000" channel="twitch-mogacs">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Mogacs jelenleg offline. twitch.tv/mogacs</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mogacs.jpg" />
   </programme>
-  <programme start="20261219003611 +0000" stop="20261219130611 +0000" channel="twitch-minnah_mia">
+  <programme start="20261219004117 +0000" stop="20261219131117 +0000" channel="twitch-minnah_mia">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Minnah_Mia jelenleg offline. twitch.tv/minnah_mia</desc>
