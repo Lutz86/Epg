@@ -15,9 +15,9 @@ http://213.163.13.122:1559/udp/239.1.10.143:2000
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/viva-tv.m3u8
 #EXTINF:-1 tvg-id="retro-radio-live" tvg-name="Retro Rádió" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png",Retro Rádió
-https://icast.connectmedia.hu/5001/live.mp3
+https://videa.hu/player?v=OhxwhT0MUIfyRXJ1
 #EXTINF:-1 tvg-id="radio1-live" tvg-name="Rádió 1" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png",Rádió 1
-https://icast.connectmedia.hu/5201/live.mp3
+https://www.youtube.com/watch?v=WqsZxTh4Hgg
 #EXTINF:0 type="stream" channelId="-1" name="Roofman – A besurranó" tvg-name="Oxygen Music" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Oxygen%20music.png" size="Big",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:0 tvg-id="CanalPlusAction.hu" type="stream" channelId="-1" name="Canal+ Action" tvg-name="Canal+ Action" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big",Canal+ Action
