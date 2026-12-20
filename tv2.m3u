@@ -131,7 +131,7 @@ http://213.163.13.122:1559/udp/239.1.10.147:2000
 #EXTINF:0 tvg-id="TravelChannel.hu" type="stream" channelId="54" name="Travel Channel" tvg-name="Travel Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Travel%20chanel.png",Travel Channel
 http://88.212.7.14/live/travel_hun/index.m3u8
 #EXTINF:0 tvg-id="TLC.hu" type="stream" channelId="67" name="TLC" tvg-name="TLC" logo="https://os.md/E6X3.png",TLC
-http://213.163.13.122:1559/udp/239.1.10.151:2000
+http://88.212.7.14/live/tlc_hungary/index.m3u8
 #EXTINF:0 tvg-id="ViasatEpicDrama.hu" type="stream" channelId="3658" name="Epic Drama" tvg-name="Epic Drama" logo="https://os.md/8DP9KK7.png",Epic Drama
 http://213.163.13.122:1559/udp/239.1.10.163:2000
 #EXTINF:0 tvg-id="ID.hu" type="stream" channelId="59" name="ID" tvg-name="ID" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/ID.png",ID
