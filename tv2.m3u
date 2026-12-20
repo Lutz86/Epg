@@ -15,6 +15,10 @@ http://213.163.13.122:1559/udp/239.1.10.143:2000
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/viva-tv.m3u8
 #EXTINF:-1 tvg-id="retro-radio-live" tvg-name="Retro Rádió" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png",Retro Rádió
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:live-caching=10000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/156.0.0.0 Safari/537.36
 https://videa.hu/static/live/8.2564147.2441282.1.0.524.524/index.m3u8
 #EXTINF:-1 tvg-id="radio1-live" tvg-name="Rádió 1" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png",Rádió 1
 https://www.youtube.com/watch?v=WqsZxTh4Hgg
