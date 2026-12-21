@@ -147240,17 +147240,17 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-minnah_mia.jpg" />
   </programme>
-  <programme start="20261221090623 +0000" stop="20261221213623 +0000" channel="retro-radio-live">
+  <programme start="20261221091121 +0000" stop="20261221214121 +0000" channel="retro-radio-live">
     <title lang="hu">Retro Rádió élő adás</title>
     <sub-title lang="hu">Rádió</sub-title>
     <desc lang="hu">Retro Rádió élő adása.</desc>
     <category lang="hu">Rádió</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-poster.jpg" />
   </programme>
-  <programme start="20261221090623 +0000" stop="20261221213623 +0000" channel="radio1-live">
-    <title lang="hu">Offline</title>
+  <programme start="20261221091121 +0000" stop="20261221214121 +0000" channel="radio1-live">
+    <title lang="hu">Rádió 1 Live</title>
     <sub-title lang="hu">Rádió</sub-title>
-    <desc lang="hu">Rádió 1 jelenleg offline.</desc>
+    <desc lang="hu">Rádió 1 élő adása.</desc>
     <category lang="hu">Rádió</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-poster.jpg" />
   </programme>
