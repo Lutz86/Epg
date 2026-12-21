@@ -154610,35 +154610,35 @@ Szereplők: Tanja Tetzlaff</desc>
     <category lang="hu">Rádió</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-poster.jpg" />
   </programme>
-  <programme start="20261221020610 +0000" stop="20261221143610 +0000" channel="twitch-biu_kitsune">
+  <programme start="20261221021113 +0000" stop="20261221144113 +0000" channel="twitch-biu_kitsune">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Biu_Kitsune jelenleg offline. twitch.tv/biu_kitsune</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-biu_kitsune.jpg" />
   </programme>
-  <programme start="20261221020610 +0000" stop="20261221143610 +0000" channel="twitch-zsotyaplays">
+  <programme start="20261221021113 +0000" stop="20261221144113 +0000" channel="twitch-zsotyaplays">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">ZsotyaPlays jelenleg offline. twitch.tv/zsotyaplays</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-zsotyaplays.jpg" />
   </programme>
-  <programme start="20261220183101 +0000" stop="20261221143610 +0000" channel="twitch-moakaash">
+  <programme start="20261220183101 +0000" stop="20261221144113 +0000" channel="twitch-moakaash">
     <title lang="hu">KARÁCSONYI NYEREMÉNYJÁTÉK 20. NAP MA: wowika és valami A LEGNAGYOBB STREAMATHON 2913. NAPJÁN !kontroller !switch2</title>
     <sub-title lang="hu">Hades II</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/moakaash | Nézők: 122 | Nyelv: HU</desc>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/moakaash | Nézők: 118 | Nyelv: HU</desc>
     <category lang="hu">Hades II</category>
     <icon src="https://static-cdn.jtvnw.net/ttv-boxart/376500771_IGDB-285x380.jpg" />
   </programme>
-  <programme start="20261221020610 +0000" stop="20261221143610 +0000" channel="twitch-mogacs">
+  <programme start="20261221021113 +0000" stop="20261221144113 +0000" channel="twitch-mogacs">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Mogacs jelenleg offline. twitch.tv/mogacs</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mogacs.jpg" />
   </programme>
-  <programme start="20261221020610 +0000" stop="20261221143610 +0000" channel="twitch-minnah_mia">
+  <programme start="20261221021113 +0000" stop="20261221144113 +0000" channel="twitch-minnah_mia">
     <title lang="hu">Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
     <desc lang="hu">Minnah_Mia jelenleg offline. twitch.tv/minnah_mia</desc>
