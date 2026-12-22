@@ -86,7 +86,7 @@ http://84.17.50.115:81/live/mozi_plusz/index.m3u8
 #EXTINF:0 tvg-id="Moziverzum.hu" type="stream" channelId="4732" name="Moziverzum" tvg-name="Moziverzum" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Moziverzum.png" size="Big",Moziverzum
 http://84.17.50.115:81/live/moziverzum/index.m3u8
 #EXTINF:0 tvg-id="FilmMania.hu" type="stream" channelId="4727" name="Film Mánia" tvg-name="Film Mánia" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Film%20mania.png" size="Big",Film Mánia
-http://technologycloud.eu:80/play/live.php?mac=00:1A:79:C7:B5:CE&stream=74338&extension=ts&play_token=tn5Yq5ASzO
+http://torba.live/live/tv748398/63389149/339.ts
 #EXTINF:0 tvg-id="FilmCafe.hu" type="stream" channelId="4488" name="Film Café" tvg-name="Film Café" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Filmcafe.png",Film Café
 http://84.17.50.115:81/live/film_cafe/index.m3u8
 #EXTINF:0 tvg-id="MoziKlub.hu" type="stream" channelId="-1" name="Mozi Klub" tvg-name="Mozi Klub" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Moziklub.png" size="Big",Mozi Klub
