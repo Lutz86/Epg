@@ -34,7 +34,7 @@ http://scriptandstream.nhely.hu/streams/retro-tv.m3u8
 #EXTINF:0 tvg-id="HBO.hu" type="stream" channelId="1330" name="HBO HD" tvg-name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big",HBO HD
 http://torba.live/live/tv748398/63389149/138.ts
 #EXTINF:0 tvg-id="HBO2.hu" type="stream" channelId="935" name="HBO 2" tvg-name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big",HBO 2
-http://mmttss.com:8080/47963def765a9249/KingaVarga/1507
+http://torba.live/live/tv748398/63389149/535.ts
 #EXTINF:0 tvg-id="HBO3.hu" type="stream" channelId="3184" name="HBO 3" tvg-name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big",HBO 3
 http://mmttss.com:8080/47963def765a9249/KingaVarga/85770
 #EXTINF:0 tvg-id="Cinemax.hu" type="stream" channelId="2888" name="Cinemax HD" tvg-name="Cinemax HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax.png" size="Big",Cinemax HD
