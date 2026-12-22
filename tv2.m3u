@@ -98,7 +98,7 @@ http://newserv3.torba.fun/E7E1grHPCb/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="ATVExtra.hu" type="stream" channelId="-1" name="ATV Extra" tvg-name="ATV Extra" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/atv%20extra.png",ATV Extra
 http://newserv3.torba.fun/oFcuneeeAf/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="HirTV.hu" type="stream" channelId="4703" name="Hír TV" tvg-name="Hír TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Hirtv.png" size="Big",Hír TV
-http://mmttss.com:8080/47963def765a9249/KingaVarga/25753
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=3178&extension=ts
 #EXTINF:0 tvg-id="OzoneTV.hu" type="stream" channelId="4714" name="Ozone TV" tvg-name="Ozone TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Ozonetv.png" size="Big",Ozone TV
 http://88.212.7.14/live/ozone/index.m3u8
 #EXTINF:0 tvg-id="LifeTV.hu" type="stream" channelId="2904" name="Life TV" tvg-name="Life TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/lifetv.png" size="Big",Life TV
