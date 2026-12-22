@@ -1023,6 +1023,14 @@
   <channel id="cinemaster4k">
     <display-name>Cinemaster 4K</display-name>
   </channel>
+  <channel id="retro-radio-live">
+    <display-name>Retro Rádió</display-name>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png" />
+  </channel>
+  <channel id="radio1-live">
+    <display-name>Rádió 1</display-name>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png" />
+  </channel>
   <channel id="twitch-biu_kitsune">
     <display-name>Biu_Kitsune</display-name>
     <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/9d372652-f01c-4f48-84b8-7a4f8408dabc-profile_image-300x300.png" />
@@ -1106,14 +1114,6 @@
   <channel id="twitch-wearethevr">
     <display-name>WeAreTheVR</display-name>
     <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/66bb7337-a190-4a9d-a7a3-c5aee6b2c53c-profile_image-300x300.png" />
-  </channel>
-  <channel id="retro-radio-live">
-    <display-name>Retro Rádió</display-name>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png" />
-  </channel>
-  <channel id="radio1-live">
-    <display-name>Rádió 1</display-name>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png" />
   </channel>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="360TuneBox.hu">
     <title lang="hu">Dj Mixes Premiere</title>
@@ -151085,153 +151085,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
   <programme start="20261223084842 +0100" stop="20261223085056 +0100" channel="besthits">
     <title lang="hu">-BH_Ajánló01</title>
   </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-biu_kitsune">
-    <title lang="hu">12.22- 18:06 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">Biu_Kitsune jelenleg offline. twitch.tv/biu_kitsune</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-biu_kitsune.jpg" />
-  </programme>
-  <programme start="20261222170343 +0000" stop="20261223071614 +0000" channel="twitch-zsotyaplays">
-    <title lang="hu">🌨AZ ŰRHAJÓS ESETE A FAGYOTT BOLYGÓN!! 🌨MAGYAR FELIRATTAL!  #1 #nothingimpossible</title>
-    <sub-title lang="hu">Aphelion</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/zsotyaplays | Nézők: 17 | Nyelv: HU</desc>
-    <category lang="hu">Aphelion</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/1262514471_IGDB-285x380.jpg" />
-  </programme>
-  <programme start="20261222184152 +0000" stop="20261223071614 +0000" channel="twitch-moakaash">
-    <title lang="hu">KARÁCSONYI NYEREMÉNYJÁTÉK 22. NAP MA: jöhet Winterspring és Dire Maul West A LEGNAGYOBB STREAMATHON 2915. NAPJÁN !kontroller !switch2</title>
-    <sub-title lang="hu">World of Warcraft</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/moakaash | Nézők: 88 | Nyelv: HU</desc>
-    <category lang="hu">World of Warcraft</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/18122-285x380.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-mogacs">
-    <title lang="hu">12.21- 00:30 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">Mogacs jelenleg offline. twitch.tv/mogacs</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mogacs.jpg" />
-  </programme>
-  <programme start="20261222171912 +0000" stop="20261223071614 +0000" channel="twitch-minnah_mia">
-    <title lang="hu">⭐ITT VAGYOK⭐ SZOPATHON 322.nap🍕!vgen !throne !dc !flakon !mörcs</title>
-    <sub-title lang="hu">Just Chatting</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/minnah_mia | Nézők: 41 | Nyelv: HU</desc>
-    <category lang="hu">Just Chatting</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
-  </programme>
-  <programme start="20261222134623 +0000" stop="20261223071614 +0000" channel="twitch-kukkoriku">
-    <title lang="hu">Lore? Milyen lore?!👀 -🐔TIKATHON 41. epizód 【!weboldal !tip !merch !sa】</title>
-    <sub-title lang="hu">Just Chatting</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/kukkoriku | Nézők: 31 | Nyelv: HU</desc>
-    <category lang="hu">Just Chatting</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-shyhiruko">
-    <title lang="hu">12.21- 23:46 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">shyHiruko jelenleg offline. twitch.tv/shyhiruko</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-shyhiruko.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-killerbunnyinrage">
-    <title lang="hu">12.22- 16:11 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">killerbunnyinrage jelenleg offline. twitch.tv/killerbunnyinrage</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-killerbunnyinrage.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-barnigameplay">
-    <title lang="hu">12.22- 17:11 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">BarniGameplay jelenleg offline. twitch.tv/barnigameplay</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-barnigameplay.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-yeahunter">
-    <title lang="hu">12.22- 15:11 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">yeahunter jelenleg offline. twitch.tv/yeahunter</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-yeahunter.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-karabubi">
-    <title lang="hu">12.22- 00:36 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">Karabubi jelenleg offline. twitch.tv/karabubi</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-karabubi.jpg" />
-  </programme>
-  <programme start="20261222160113 +0000" stop="20261223071614 +0000" channel="twitch-noobmaris">
-    <title lang="hu">Sütisütő Verseny!😋Utána fun karácsonyi játszi!🎄</title>
-    <sub-title lang="hu">Fortnite</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/noobmaris | Nézők: 86 | Nyelv: HU</desc>
-    <category lang="hu">Fortnite</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/33214-285x380.jpg" />
-  </programme>
-  <programme start="20261222165549 +0000" stop="20261223071614 +0000" channel="twitch-klaudia">
-    <title lang="hu">Purrr 😊 !steel !jedi !donate</title>
-    <sub-title lang="hu">Just Chatting</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/klaudia | Nézők: 99 | Nyelv: EN</desc>
-    <category lang="hu">Just Chatting</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-patriotdabeast">
-    <title lang="hu">12.21- 00:44 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">PATRIOTdaBEAST jelenleg offline. twitch.tv/patriotdabeast</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-patriotdabeast.jpg" />
-  </programme>
-  <programme start="20261222181824 +0000" stop="20261223071614 +0000" channel="twitch-bennszulottbalna">
-    <title lang="hu">🐳 Györe Zoltán BEEF? | Karácsonyi Kringé 🐳</title>
-    <sub-title lang="hu">Just Chatting</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/bennszulottbalna | Nézők: 325 | Nyelv: HU</desc>
-    <category lang="hu">Just Chatting</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
-  </programme>
-  <programme start="20261222170151 +0000" stop="20261223071614 +0000" channel="twitch-happycherrychan">
-    <title lang="hu">☠️Karácsonyi horror! - !web !battlepass !gacha !dc • |MAGYAR VTUBER| •</title>
-    <sub-title lang="hu">Crimson Snow</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/happycherrychan | Nézők: 36 | Nyelv: HU</desc>
-    <category lang="hu">Crimson Snow</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/766247336_IGDB-285x380.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-mannin1337">
-    <title lang="hu">12.21- 20:31 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">mannin1337 jelenleg offline. twitch.tv/mannin1337</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mannin1337.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-chibidoki">
-    <title lang="hu">12.20- 01:47 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">chibidoki jelenleg offline. twitch.tv/chibidoki</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-chibidoki.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-2okos">
-    <title lang="hu">12.20- 17:18 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">2okos jelenleg offline. twitch.tv/2okos</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-2okos.jpg" />
-  </programme>
-  <programme start="20261222180154 +0000" stop="20261223071614 +0000" channel="twitch-karthas">
-    <title lang="hu">élekvirulok:) - !menetrend !skinclub</title>
-    <sub-title lang="hu">Just Chatting</sub-title>
-    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/karthas | Nézők: 261 | Nyelv: HU</desc>
-    <category lang="hu">Just Chatting</category>
-    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
-  </programme>
-  <programme start="20261222184614 +0000" stop="20261223071614 +0000" channel="twitch-wearethevr">
-    <title lang="hu">01.15- 14:19 / Offline</title>
-    <sub-title lang="hu">Twitch</sub-title>
-    <desc lang="hu">WeAreTheVR jelenleg offline. twitch.tv/wearethevr</desc>
-    <category lang="hu">Twitch</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-wearethevr.jpg" />
-  </programme>
   <programme start="20261222184716 +0000" stop="20261223071716 +0000" channel="retro-radio-live">
     <title lang="hu">Retro Rádió élő adás</title>
     <sub-title lang="hu">Rádió</sub-title>
@@ -151245,5 +151098,152 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <desc lang="hu">Rádió 1 jelenleg offline.</desc>
     <category lang="hu">Rádió</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-poster.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-biu_kitsune">
+    <title lang="hu">12.22- 18:06 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">Biu_Kitsune jelenleg offline. twitch.tv/biu_kitsune</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-biu_kitsune.jpg" />
+  </programme>
+  <programme start="20261222170343 +0000" stop="20261223072110 +0000" channel="twitch-zsotyaplays">
+    <title lang="hu">🌨AZ ŰRHAJÓS ESETE A FAGYOTT BOLYGÓN!! 🌨MAGYAR FELIRATTAL!  #1 #nothingimpossible</title>
+    <sub-title lang="hu">Aphelion</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/zsotyaplays | Nézők: 16 | Nyelv: HU</desc>
+    <category lang="hu">Aphelion</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/1262514471_IGDB-285x380.jpg" />
+  </programme>
+  <programme start="20261222184152 +0000" stop="20261223072110 +0000" channel="twitch-moakaash">
+    <title lang="hu">KARÁCSONYI NYEREMÉNYJÁTÉK 22. NAP MA: jöhet Winterspring és Dire Maul West A LEGNAGYOBB STREAMATHON 2915. NAPJÁN !kontroller !switch2</title>
+    <sub-title lang="hu">World of Warcraft</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/moakaash | Nézők: 101 | Nyelv: HU</desc>
+    <category lang="hu">World of Warcraft</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/18122-285x380.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-mogacs">
+    <title lang="hu">12.21- 00:30 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">Mogacs jelenleg offline. twitch.tv/mogacs</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mogacs.jpg" />
+  </programme>
+  <programme start="20261222171912 +0000" stop="20261223072110 +0000" channel="twitch-minnah_mia">
+    <title lang="hu">⭐ITT VAGYOK⭐ SZOPATHON 322.nap🍕!vgen !throne !dc !flakon !mörcs</title>
+    <sub-title lang="hu">Just Chatting</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/minnah_mia | Nézők: 38 | Nyelv: HU</desc>
+    <category lang="hu">Just Chatting</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
+  </programme>
+  <programme start="20261222134623 +0000" stop="20261223072110 +0000" channel="twitch-kukkoriku">
+    <title lang="hu">Lore? Milyen lore?!👀 -🐔TIKATHON 41. epizód 【!weboldal !tip !merch !sa】</title>
+    <sub-title lang="hu">Just Chatting</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/kukkoriku | Nézők: 34 | Nyelv: HU</desc>
+    <category lang="hu">Just Chatting</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-shyhiruko">
+    <title lang="hu">12.21- 23:46 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">shyHiruko jelenleg offline. twitch.tv/shyhiruko</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-shyhiruko.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-killerbunnyinrage">
+    <title lang="hu">12.22- 16:11 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">killerbunnyinrage jelenleg offline. twitch.tv/killerbunnyinrage</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-killerbunnyinrage.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-barnigameplay">
+    <title lang="hu">12.22- 17:11 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">BarniGameplay jelenleg offline. twitch.tv/barnigameplay</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-barnigameplay.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-yeahunter">
+    <title lang="hu">12.22- 15:11 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">yeahunter jelenleg offline. twitch.tv/yeahunter</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-yeahunter.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-karabubi">
+    <title lang="hu">12.22- 00:36 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">Karabubi jelenleg offline. twitch.tv/karabubi</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-karabubi.jpg" />
+  </programme>
+  <programme start="20261222160113 +0000" stop="20261223072110 +0000" channel="twitch-noobmaris">
+    <title lang="hu">Sütisütő Verseny!😋Utána fun karácsonyi játszi!🎄</title>
+    <sub-title lang="hu">Fortnite</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/noobmaris | Nézők: 87 | Nyelv: HU</desc>
+    <category lang="hu">Fortnite</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/33214-285x380.jpg" />
+  </programme>
+  <programme start="20261222165549 +0000" stop="20261223072110 +0000" channel="twitch-klaudia">
+    <title lang="hu">Purrr 😊 !steel !jedi !donate</title>
+    <sub-title lang="hu">Just Chatting</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/klaudia | Nézők: 105 | Nyelv: EN</desc>
+    <category lang="hu">Just Chatting</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-patriotdabeast">
+    <title lang="hu">12.21- 00:44 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">PATRIOTdaBEAST jelenleg offline. twitch.tv/patriotdabeast</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-patriotdabeast.jpg" />
+  </programme>
+  <programme start="20261222181824 +0000" stop="20261223072110 +0000" channel="twitch-bennszulottbalna">
+    <title lang="hu">🐳 Györe Zoltán BEEF? | Karácsonyi Kringé 🐳</title>
+    <sub-title lang="hu">Just Chatting</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/bennszulottbalna | Nézők: 329 | Nyelv: HU</desc>
+    <category lang="hu">Just Chatting</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
+  </programme>
+  <programme start="20261222170151 +0000" stop="20261223072110 +0000" channel="twitch-happycherrychan">
+    <title lang="hu">☠️Karácsonyi horror! - !web !battlepass !gacha !dc • |MAGYAR VTUBER| •</title>
+    <sub-title lang="hu">Just Chatting</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/happycherrychan | Nézők: 38 | Nyelv: HU</desc>
+    <category lang="hu">Just Chatting</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-mannin1337">
+    <title lang="hu">12.21- 20:31 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">mannin1337 jelenleg offline. twitch.tv/mannin1337</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mannin1337.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-chibidoki">
+    <title lang="hu">12.20- 01:47 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">chibidoki jelenleg offline. twitch.tv/chibidoki</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-chibidoki.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-2okos">
+    <title lang="hu">12.20- 17:18 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">2okos jelenleg offline. twitch.tv/2okos</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-2okos.jpg" />
+  </programme>
+  <programme start="20261222180154 +0000" stop="20261223072110 +0000" channel="twitch-karthas">
+    <title lang="hu">élekvirulok:) - !menetrend !skinclub</title>
+    <sub-title lang="hu">Just Chatting</sub-title>
+    <desc lang="hu">Élő adás a Twitch-en: twitch.tv/karthas | Nézők: 279 | Nyelv: HU</desc>
+    <category lang="hu">Just Chatting</category>
+    <icon src="https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg" />
+  </programme>
+  <programme start="20261222185110 +0000" stop="20261223072110 +0000" channel="twitch-wearethevr">
+    <title lang="hu">01.15- 14:19 / Offline</title>
+    <sub-title lang="hu">Twitch</sub-title>
+    <desc lang="hu">WeAreTheVR jelenleg offline. twitch.tv/wearethevr</desc>
+    <category lang="hu">Twitch</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-wearethevr.jpg" />
   </programme>
 </tv>
