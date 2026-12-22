@@ -8,7 +8,7 @@ http://88.212.7.14/live/duna_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 1
 #EXTINF:0 tvg-id="DunaWorld.hu" type="stream" channelId="4503" name="Duna World" tvg-name="Duna World" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Duna%20word.png" size="Big",Duna World
 http://88.212.7.14/live/duna_world_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTINF:0 tvg-id="M4Sport.hu" type="stream" channelId="4506" name="M4 Sport" tvg-name="M4 Sport" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M4sport.png" size="Big",M4 Sport
-http://213.163.13.122:1559/udp/239.1.10.135:2000
+http://88.212.7.14/live/uatlmvixrr/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTINF:0 tvg-id="M5.hu" type="stream" channelId="1071" name="M5" tvg-name="M5" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M5.png" size="Big",M5
 http://213.163.13.122:1559/udp/239.1.10.143:2000
 #EXTINF:-1 tvg-id="vivatv" tvg-name="VIVA TV" tvg-logo="https://img.catcast.tv/uploads/18102026/logos/15170-6ad5331897cec.jpg" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/viva-tv.m3u8?utc={utc}&lutc={lutc}",VIVA TV
