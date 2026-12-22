@@ -38,7 +38,7 @@ http://newserv3.torba.fun/a88omVq3Dt/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="HBO3.hu" type="stream" channelId="3184" name="HBO 3" tvg-name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big",HBO 3
 http://newserv3.torba.fun/UDBQ31PaMI/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="Cinemax.hu" type="stream" channelId="2888" name="Cinemax HD" tvg-name="Cinemax HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax.png" size="Big",Cinemax HD
-http://torba.live/live/tv748398/63389149/1507.ts
+http://newserv3.torba.fun/1vY1YGEQzB/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="Cinemax2.hu" tvg-name="*Cinemax2*" type="stream" channelId="1547" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax2.png" size="Big",*Cinemax2*
 http://newserv3.torba.fun/H6YleIePAl/mpegts?token=nOEt4if0zymSWFPa
 #EXTINF:0 tvg-id="RTLKlub.hu" type="stream" channelId="774" name="RTL" tvg-name="RTL" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL.png" size="Big",RTL
