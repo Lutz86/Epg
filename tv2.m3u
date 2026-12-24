@@ -18,7 +18,7 @@ http://scriptandstream.nhely.hu/streams/viva-tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/156.0.0.0 Safari/537.36
 https://videa.hu/static/live/8.2564147.2441282.1.0.524.524/index.m3u8
 #EXTINF:-1 tvg-id="radio1-live" tvg-name="Rádió 1" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png",Rádió 1
-https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-live-offline.mp4
+https://www.youtube.com/watch?v=WqsZxTh4Hgg
 #EXTINF:0 type="stream" channelId="-1" name="Roofman – A besurranó" tvg-name="Oxygen Music" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Oxygen%20music.png" size="Big",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:0 tvg-id="CanalPlusAction.hu" type="stream" channelId="-1" name="Canal+ Action" tvg-name="Canal+ Action" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big",Canal+ Action
