@@ -1023,14 +1023,6 @@
   <channel id="cinemaster4k">
     <display-name>Cinemaster 4K</display-name>
   </channel>
-  <channel id="retro-radio-live">
-    <display-name>Retro Rádió</display-name>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png" />
-  </channel>
-  <channel id="radio1-live">
-    <display-name>Rádió 1</display-name>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png" />
-  </channel>
   <channel id="twitch-biu_kitsune">
     <display-name>Biu_Kitsune</display-name>
     <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/9d372652-f01c-4f48-84b8-7a4f8408dabc-profile_image-300x300.png" />
@@ -1114,6 +1106,14 @@
   <channel id="twitch-wearethevr">
     <display-name>WeAreTheVR</display-name>
     <icon src="https://static-cdn.jtvnw.net/jtv_user_pictures/66bb7337-a190-4a9d-a7a3-c5aee6b2c53c-profile_image-300x300.png" />
+  </channel>
+  <channel id="retro-radio-live">
+    <display-name>Retro Rádió</display-name>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png" />
+  </channel>
+  <channel id="radio1-live">
+    <display-name>Rádió 1</display-name>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png" />
   </channel>
   <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="360TuneBox.hu">
     <title lang="hu">Dj Mixes Premiere</title>
@@ -146634,20 +146634,6 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/cine-p-andrea-matteo-virginia-bocelli-a-bocelli-csalad-karacsonya.png" />
     <desc lang="hu">Zenei műsor</desc>
   </programme>
-  <programme start="20261224105208 +0000" stop="20261224232208 +0000" channel="retro-radio-live">
-    <title lang="hu">Retro Rádió élő adás</title>
-    <sub-title lang="hu">Rádió</sub-title>
-    <desc lang="hu">Retro Rádió élő adása.</desc>
-    <category lang="hu">Rádió</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-poster.jpg" />
-  </programme>
-  <programme start="20261224105208 +0000" stop="20261224232208 +0000" channel="radio1-live">
-    <title lang="hu">Rádió 1 Live</title>
-    <sub-title lang="hu">Rádió</sub-title>
-    <desc lang="hu">Rádió 1 élő adása.</desc>
-    <category lang="hu">Rádió</category>
-    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-poster.jpg" />
-  </programme>
   <programme start="20261224112628 +0000" stop="20261224235628 +0000" channel="twitch-biu_kitsune">
     <title lang="hu">12.22- 18:06 / Offline</title>
     <sub-title lang="hu">Twitch</sub-title>
@@ -146794,5 +146780,19 @@ Szereplők: Pogány Judit, Kovács Zsolt</desc>
     <desc lang="hu">WeAreTheVR jelenleg offline. twitch.tv/wearethevr</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-wearethevr.jpg" />
+  </programme>
+  <programme start="20261224112724 +0000" stop="20261224235724 +0000" channel="retro-radio-live">
+    <title lang="hu">Retro Rádió élő adás</title>
+    <sub-title lang="hu">Rádió</sub-title>
+    <desc lang="hu">Retro Rádió élő adása.</desc>
+    <category lang="hu">Rádió</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-poster.jpg" />
+  </programme>
+  <programme start="20261224112724 +0000" stop="20261224235724 +0000" channel="radio1-live">
+    <title lang="hu">Offline</title>
+    <sub-title lang="hu">Rádió</sub-title>
+    <desc lang="hu">Rádió 1 jelenleg offline.</desc>
+    <category lang="hu">Rádió</category>
+    <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-poster.jpg" />
   </programme>
 </tv>
