@@ -1,0 +1,252 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/epg.xml" url-tvg="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/epg.xml"
+#EXTINF:0 tvg-id="M1.hu" type="stream" channelId="4502" name="M1" tvg-name="M1" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M1.png" size="Big",M1
+http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="M2.hu" type="stream" channelId="4504" name="M2" tvg-name="M2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M2.png" size="Big",M2
+http://213.163.13.122:1559/udp/239.1.10.2:2000
+#EXTINF:0 tvg-id="DunaTV.hu" type="stream" channelId="1027" name="Duna" tvg-name="Duna" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Dunatv.png" size="Big",Duna
+http://88.212.7.14/live/duna_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="DunaWorld.hu" type="stream" channelId="4503" name="Duna World" tvg-name="Duna World" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Duna%20word.png" size="Big",Duna World
+http://88.212.7.14/live/duna_world_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="M4Sport.hu" type="stream" channelId="4506" name="M4 Sport" tvg-name="M4 Sport" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M4sport.png" size="Big",M4 Sport
+http://88.212.7.14/live/uatlmvixrr/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="M5.hu" type="stream" channelId="1071" name="M5" tvg-name="M5" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/M5.png" size="Big",M5
+http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="vivatv" tvg-name="VIVA TV" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-VIVA_TV.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/viva-tv.m3u8?utc={utc}&lutc={lutc}",VIVA TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/viva-tv.m3u8
+#EXTINF:-1 tvg-id="retro-radio-live" tvg-name="Retro Rádió" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-logo.png",Retro Rádió
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/156.0.0.0 Safari/537.36
+https://videa.hu/static/live/8.2564147.2441282.1.0.524.524/index.m3u8
+#EXTINF:-1 tvg-id="radio1-live" tvg-name="Rádió 1" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/radio1-logo.png",Rádió 1
+https://www.youtube.com/watch?v=WqsZxTh4Hgg
+#EXTINF:0 type="stream" channelId="-1" name="Roofman – A besurranó" tvg-name="Oxygen Music" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Oxygen%20music.png" size="Big",Oxygen Music
+https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
+#EXTINF:0 tvg-id="CanalPlusAction.hu" type="stream" channelId="-1" name="Canal+ Action" tvg-name="Canal+ Action" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big",Canal+ Action
+http://newserv3.torba.fun/YvXXEc286G/mpegts?token=diL0T5fknLiaY97r
+#EXTINF:0 tvg-id="cinemaster" type="stream" channelId="-1" name="Cinemaster" tvg-name="Cinemaster" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster.webp" size="Big",Cinemaster
+http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
+#EXTINF:-1 tvg-id="cinemaster2" tvg-name="Cinemaster 2" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster%202.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8?utc={utc}&lutc={lutc}",Cinemaster 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8
+#EXTINF:-1 tvg-id="retrotv" tvg-name="Retro TV" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Retro%20tv.webp" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/retro-tv.m3u8?utc={utc}&lutc={lutc}",Retro TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/retro-tv.m3u8
+#EXTINF:0 tvg-id="HBO.hu" type="stream" channelId="1330" name="HBO HD" tvg-name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big",HBO HD
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/73.ts
+#EXTINF:0 tvg-id="HBO2.hu" type="stream" channelId="935" name="HBO 2" tvg-name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big",HBO 2
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/5766.ts
+#EXTINF:0 tvg-id="HBO3.hu" type="stream" channelId="3184" name="HBO 3" tvg-name="HBO 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO3.png" size="Big",HBO 3
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/5767.ts
+#EXTINF:0 tvg-id="Cinemax.hu" type="stream" channelId="2888" name="Cinemax HD" tvg-name="Cinemax HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax.png" size="Big",Cinemax HD
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/73038.ts
+#EXTINF:0 tvg-id="Cinemax2.hu" tvg-name="*Cinemax2*" type="stream" channelId="1547" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax2.png" size="Big",*Cinemax2*
+http://newserv3.torba.fun/H6YleIePAl/mpegts?token=nOEt4if0zymSWFPa
+#EXTINF:0 tvg-id="RTLKlub.hu" type="stream" channelId="774" name="RTL" tvg-name="RTL" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL.png" size="Big",RTL
+http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
+#EXTINF:0 tvg-id="TV2.hu" type="stream" channelId="-1" name="TV2" tvg-name="TV2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/TV2.png" size="Big",TV2
+http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
+#EXTINF:0 tvg-id="Viasat2.hu" type="stream" channelId="-1" name="Viasat 2" tvg-name="Viasat 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat2.png" size="Big",Viasat 2
+http://newserv3.torba.fun/qaivms94AE/mpegts?token=nOEt4if0zymSWFPa
+#EXTINF:0 tvg-id="Viasat3.hu" type="stream" channelId="4705" name="Viasat 3" tvg-name="Viasat 3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat3v2.png" size="Big",Viasat 3
+http://88.212.7.14/live/viasat3/index.m3u8
+#EXTINF:0 tvg-id="Viasat6.hu" type="stream" channelId="4709" name="Viasat 6" tvg-name="Viasat 6" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Viasat6.png" size="Big",Viasat 6
+http://88.212.7.14/live/viasat6/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="CoolTV.hu" type="stream" channelId="3949" name="Cool TV" tvg-name="Cool TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cool.png" size="Big",Cool TV
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/71.ts
+#EXTINF:0 tvg-id="SuperTV2.hu" type="stream" channelId="4718" name="Super TV2" tvg-name="Super TV2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Supertv2.png" size="Big",Super TV2
+http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="Prime.hu" type="stream" channelId="1783" name="Prime" tvg-name="Prime" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Prime.png" size="Big",Prime
+http://88.212.7.14/live/prime/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="RTLKETTO.hu" type="stream" channelId="-1" name="RTL Kettő" tvg-name="RTL Kettő" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL2.png" size="Big",RTL Kettő
+http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
+#EXTINF:0 tvg-id="RTLHAROM.hu" type="stream" channelId="-1" name="RTL Három" tvg-name="RTL Három" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL3.png" size="Big",RTL Három
+http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="RTLGold.hu" type="stream" channelId="4358" name="RTL Gold" tvg-name="RTL Gold" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL%20GOLD.png" size="Big",RTL Gold
+http://213.163.13.122:1559/udp/239.1.10.129:2000
+#EXTINF:0 tvg-id="TV2Comedy.hu" tvg-name="TV2 Comedy" type="stream" channelId="4721" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/TV2%20Comedy.png" size="Big",TV2 Comedy
+http://88.212.7.14/live/tv2_comedy/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="JockyTV.hu" type="stream" channelId="4726" name="Jocky TV" tvg-name="Jocky TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Jocky%20tv.png" size="Big",Jocky TV
+http://88.212.7.14/live/jocky/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="SorozatPlus.hu" type="stream" channelId="4729" name="Sorozat+" tvg-name="Sorozat+" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Sorozat%2B.png" size="Big",Sorozat+
+http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8
+#EXTINF:0 tvg-id="SorozatKlub.hu" type="stream" channelId="-1" name="Sorozat Klub" tvg-name="Sorozat Klub" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Sorozat%20klub.png" size="Big",Sorozat Klub
+http://213.163.13.122:1559/udp/239.1.10.72:2000
+#EXTINF:0 tvg-id="AXN.hu" tvg-name="AXN" type="stream" channelId="1573" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/AXN.png" size="Big",AXN
+http://84.17.50.115:81/live/axn_hun/index.m3u8
+#EXTINF:0 tvg-id="AXNWhite.ro" tvg-name="*AXN White*" type="stream" channelId="1573" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/AXNwine.png" size="Big",*AXN White*
+http://mmttss.com:8080/47963def765a9249/KingaVarga/130023
+#EXTINF:0 tvg-id="AXNBlack.ro" tvg-name="*AXN black*" type="stream" channelId="1573" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/AXNBlack.png" size="Big",*AXN black*
+http://mmttss.com:8080/47963def765a9249/KingaVarga/80543
+#EXTINF:0 tvg-id="AMC.hu" type="stream" channelId="2501" name="AMC" tvg-name="AMC" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/AMC.png" size="Big",AMC
+http://84.17.50.115:81/live/amc_hun/index.m3u8
+#EXTINF:0 tvg-id="FilmPlus.hu" type="stream" channelId="1605" name="Film+" tvg-name="Film+" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Film%2B.png",Film+
+http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
+#EXTINF:0 tvg-id="MoziPlus.hu" type="stream" channelId="4728" name="Mozi+" tvg-name="Mozi+" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Mozi%2B.png",Mozi+
+http://84.17.50.115:81/live/mozi_plusz/index.m3u8
+#EXTINF:0 tvg-id="Moziverzum.hu" type="stream" channelId="4732" name="Moziverzum" tvg-name="Moziverzum" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Moziverzum.png" size="Big",Moziverzum
+http://84.17.50.115:81/live/moziverzum/index.m3u8
+#EXTINF:0 tvg-id="FilmMania.hu" type="stream" channelId="4727" name="Film Mánia" tvg-name="Film Mánia" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Film%20mania.png" size="Big",Film Mánia
+http://newserv3.torba.fun/lYm2KVLjtc/mpegts?token=nOEt4if0zymSWFPa
+#EXTINF:0 tvg-id="FilmCafe.hu" type="stream" channelId="4488" name="Film Café" tvg-name="Film Café" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Filmcafe.png",Film Café
+http://84.17.50.115:81/live/film_cafe/index.m3u8
+#EXTINF:0 tvg-id="MoziKlub.hu" type="stream" channelId="-1" name="Mozi Klub" tvg-name="Mozi Klub" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Moziklub.png" size="Big",Mozi Klub
+http://213.163.13.122:1559/udp/239.1.10.84:2000
+#EXTINF:0 tvg-id="MagyarMoziTV.hu" type="stream" channelId="-1" name="Magyar Mozi TV" tvg-name="Magyar Mozi TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Magyarmozi.png" size="Big",Magyar Mozi TV
+http://213.163.13.122:1559/udp/239.1.10.76:2000
+#EXTINF:0 tvg-id="ATV.hu" type="stream" channelId="962" name="ATV" tvg-name="ATV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/atv.png" size="Big",ATV
+http://newserv3.torba.fun/E7E1grHPCb/mpegts?token=nOEt4if0zymSWFPa
+#EXTINF:0 tvg-id="ATVExtra.hu" type="stream" channelId="-1" name="ATV Extra" tvg-name="ATV Extra" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/atv%20extra.png",ATV Extra
+http://newserv3.torba.fun/oFcuneeeAf/mpegts?token=nOEt4if0zymSWFPa
+#EXTINF:0 tvg-id="HirTV.hu" type="stream" channelId="4703" name="Hír TV" tvg-name="Hír TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Hirtv.png" size="Big",Hír TV
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/12.ts
+#EXTINF:0 tvg-id="OzoneTV.hu" type="stream" channelId="4714" name="Ozone TV" tvg-name="Ozone TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Ozonetv.png" size="Big",Ozone TV
+http://88.212.7.14/live/ozone/index.m3u8
+#EXTINF:0 tvg-id="LifeTV.hu" type="stream" channelId="2904" name="Life TV" tvg-name="Life TV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/lifetv.png" size="Big",Life TV
+http://84.17.50.115:81/live/lifetv/index.m3u8
+#EXTINF:0 tvg-id="NationalGeographic.hu" type="stream" channelId="56" name="National Geographic" tvg-name="National Geographic" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/NATIONALGEOGRAPHIC.png",National Geographic
+http://84.17.50.115:81/live/ngc_hun/index.m3u8
+#EXTINF:0 tvg-id="NationalGeographicWild.hu" type="stream" channelId="164" name="National Geographic Wild" tvg-name="National Geographic Wild" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Natgeowild.png",National Geographic Wild
+http://213.163.13.122:1559/udp/239.1.10.60:2000
+#EXTINF:0 tvg-id="DiscoveryChannel.hu" type="stream" channelId="57" name="Discovery Channel" tvg-name="Discovery Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Discoverychanel.png" size="Big",Discovery Channel
+http://88.212.7.14/live/discovery_hungary/index.m3u8
+#EXTINF:0 tvg-id="History.hu" type="stream" channelId="1455" name="History" tvg-name="History" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/History.png" size="Big",History
+http://84.17.50.115:81/live/history_hun/index.m3u8
+#EXTINF:0 tvg-id="History.ro" type="stream" channelId="1455" name="*History2*" tvg-name="*History2*" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/History.png" size="Big",*History2*
+http://mmttss.com:8080/47963def765a9249/KingaVarga/133548
+#EXTINF:0 tvg-id="Spektrum.hu" type="stream" channelId="3025" name="Spektrum" tvg-name="Spektrum" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/SPEKTRUM.png" size="Big",Spektrum
+http://88.212.7.14/live/spektrum_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="HGTV.hu" type="stream" channelId="1418" name="HGTV" tvg-name="HGTV" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HGTV.png" size="Big",HGTV
+http://london-cache-2.antik.sk:81/live/hgtv_hun/index.m3u8
+#EXTINF:0 tvg-id="FEM3.hu" type="stream" channelId="4711" name="FEM3" tvg-name="FEM3" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/FEM3.png",FEM3
+http://213.163.13.122:1559/udp/239.1.10.144:2000
+#EXTINF:0 tvg-id="SpektrumHome.hu" type="stream" channelId="2935" name="Spektrum Home" tvg-name="Spektrum Home" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Sprektrumhome.png",Spektrum Home
+http://88.212.7.14/live/spektrum_home_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="RTLOtthon.hu" type="stream" channelId="2935" name="*RTL Otthon*" tvg-name="*RTL Otthon*" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTLothon.png",*RTL Otthon*
+http://88.212.7.14/live/rtl_otthon_atk/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="FoodNetwork.hu" type="stream" channelId="1244" name="Food Network" tvg-name="Food Network" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Foodnetwork.png" size="Big",Food Network
+http://london-cache-2.antik.sk:81/live/fn_hungary/index.m3u8
+#EXTINF:0 tvg-id="TVPaprika.hu" type="stream" channelId="2936" name="TV Paprika" tvg-name="TV Paprika" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-TV_Paprika.png",TV Paprika
+http://213.163.13.122:1559/udp/239.1.10.35:2000
+#EXTINF:0 tvg-id="TV2Sef.hu" type="stream" channelId="-1" name="TV2 Séf" tvg-name="TV2 Séf" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-TV2_Sef.png",TV2 Séf
+http://213.163.13.122:1559/udp/239.1.10.147:2000
+#EXTINF:0 tvg-id="TravelChannel.hu" type="stream" channelId="54" name="Travel Channel" tvg-name="Travel Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Travel%20chanel.png",Travel Channel
+http://88.212.7.14/live/travel_hun/index.m3u8
+#EXTINF:0 tvg-id="TLC.hu" type="stream" channelId="67" name="TLC" tvg-name="TLC" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-TLC.png",TLC
+http://88.212.7.14/live/tlc_hungary/index.m3u8
+#EXTINF:0 tvg-id="ViasatEpicDrama.hu" type="stream" channelId="3658" name="Epic Drama" tvg-name="Epic Drama" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Epic_Drama.png",Epic Drama
+http://213.163.13.122:1559/udp/239.1.10.163:2000
+#EXTINF:0 tvg-id="ID.hu" type="stream" channelId="59" name="ID" tvg-name="ID" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/ID.png",ID
+http://213.163.13.122:1559/udp/239.1.10.70:2000
+#EXTINF:0 tvg-id="CartoonNetwork.hu" type="stream" channelId="40" name="Cartoon Network" tvg-name="Cartoon Network" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cartoon%20Network.png",Cartoon Network
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=3212&extension=ts
+#EXTINF:0 tvg-id="Cartoonito.hu" type="stream" channelId="1305" name="Cartoonito" tvg-name="Cartoonito" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cartoonito.png",Cartoonito
+http://213.163.13.122:1559/udp/239.1.10.87:2000
+#EXTINF:0 tvg-id="DisneyChannel.hu" type="stream" channelId="19" name="Disney Channel" tvg-name="Disney Channel" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Disney%20chanel.png",Disney Channel
+http://88.212.7.14/live/disney_channel_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="Minimax.hu" type="stream" channelId="2938" name="Minimax" tvg-name="Minimax" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Minimax.png",Minimax
+http://88.212.7.14/live/minimax_hun/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="Nickelodeon.hu" type="stream" channelId="41" name="Nickelodeon" tvg-name="Nickelodeon" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Nickleodeon.png",Nickelodeon
+http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:0 tvg-id="TV2Kids.hu" type="stream" channelId="-1" name="TV2 Kids" tvg-name="TV2 Kids" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-TV2_Kids.png",TV2 Kids
+http://213.163.13.122:1559/udp/239.1.10.148:2000
+#EXTINF:0 tvg-id="NickJr.hu" type="stream" channelId="322" name="Nick Jr." tvg-name="Nick Jr." logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Nick%20jr.png",Nick Jr.
+http://213.163.13.122:1559/udp/239.1.10.140:2000
+#EXTINF:0 tvg-id="Nicktoons.hu" type="stream" channelId="2711" name="Nicktoons" tvg-name="Nicktoons" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Nicktoon.png",Nicktoons
+http://213.163.13.122:1559/udp/239.1.10.112:2000
+#EXTINF:0 tvg-id="Max4.hu" type="stream" channelId="1221" name="Max4" tvg-name="Max4" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Max4.png",Max4
+http://213.163.13.122:1559/udp/239.1.10.75:2000
+#EXTINF:0 tvg-id="Film4.hu" type="stream" channelId="1221" name="Film4" tvg-name="Film4" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Film4.png",Film4
+http://213.163.13.122:1559/udp/239.1.10.164:2000
+#EXTINF:0 tvg-id="Story4.hu" type="stream" channelId="4708" name="Story4" tvg-name="Story4" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Story4.png",Story4
+http://213.163.13.122:1559/udp/239.1.10.85:2000
+#EXTINF:0 tvg-id="Galaxy4.hu" type="stream" channelId="4720" name="Galaxy4" tvg-name="Galaxy4" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Galaxy4.png",Galaxy4
+http://213.163.13.122:1559/udp/239.1.10.133:2000
+#EXTINF:0 tvg-id="Arena4.hu" type="stream" channelId="4737" name="Arena4" tvg-name="Arena4" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Arena4.png",Arena4
+http://213.163.13.122:1559/udp/239.1.10.62:2000
+#EXTINF:0 tvg-id="Match4.hu" type="stream" channelId="-1" name="Match4" tvg-name="Match4" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Match4.png",Match4
+http://213.163.13.122:1559/udp/239.1.10.19:2000
+#EXTINF:0 tvg-id="Eurosport1.hu" type="stream" channelId="82" name="Eurosport 1" tvg-name="Eurosport 1" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Eurosport.png",Eurosport 1
+http://213.163.13.122:1559/udp/239.1.10.120:2000
+#EXTINF:0 tvg-id="Eurosport2.hu" type="stream" channelId="83" name="Eurosport 2" tvg-name="Eurosport 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Eurosport%202.png",Eurosport 2
+http://213.163.13.122:1559/udp/239.1.10.121:2000
+#EXTINF:0 tvg-id="Sport1.hu" type="stream" channelId="977" name="Sport 1" tvg-name="Sport 1" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Sport1.png",Sport 1
+http://213.163.13.122:1559/udp/239.1.10.109:2000
+#EXTINF:0 tvg-id="Sport2.hu" type="stream" channelId="-1" name="Sport 2" tvg-name="Sport 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Sport2.png",Sport 2
+http://213.163.13.122:1559/udp/239.1.10.167:2000
+#EXTINF:0 tvg-id="FilmboxExtra.hu" type="stream" channelId="2926" name="Filmbox Extra HD" tvg-name="Filmbox Extra HD" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Filmbox_Extra_HD.png",Filmbox Extra HD
+http://213.163.13.122:1559/udp/239.1.10.174:2000
+#EXTINF:0 tvg-id="FilmBoxPremium.hu" type="stream" channelId="2927" name="Filmbox Premium" tvg-name="Filmbox Premium" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Filmbox_Premium.png",Filmbox Premium
+http://213.163.13.122:1559/udp/239.1.10.176:2000
+#EXTINF:0 tvg-id="FilmboxFamily.hu" type="stream" channelId="3021" name="Filmbox Family" tvg-name="Filmbox Family" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Filmbox_Family.png",Filmbox Family
+http://213.163.13.122:1559/udp/239.1.10.177:2000
+#EXTINF:0 tvg-id="FilmBoxStars.hu" type="stream" channelId="-1" name="Filmbox Stars" tvg-name="Filmbox Stars" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Filmbox_Stars.png",Filmbox Stars
+http://213.163.13.122:1559/udp/239.1.10.175:2000
+#EXTINF:0 tvg-id="AnimalPlanet.hu" type="stream" channelId="50" name="Animal Planet" tvg-name="Animal Planet" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Animal%20planet.png",Animal Planet
+http://213.163.13.122:1559/udp/239.1.10.102:2000
+#EXTINF:0 tvg-id="BBCEarth.hu" type="stream" channelId="3192" name="BBC Earth" tvg-name="BBC Earth" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-BBC_Earth.png",BBC Earth
+http://213.163.13.122:1559/udp/239.1.10.106:2000
+#EXTINF:0 tvg-id="ViasatExplore.hu" type="stream" channelId="165" name="Viasat Explore" tvg-name="Viasat Explore" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Viasat_Explore.png",Viasat Explore
+http://213.163.13.122:1559/udp/239.1.10.28:2000
+#EXTINF:0 tvg-id="ViasatHistory.hu" type="stream" channelId="166" name="Viasat History" tvg-name="Viasat History" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Viasat_History.png",Viasat History
+http://213.163.13.122:1559/udp/239.1.10.78:2000
+#EXTINF:0 tvg-id="ViasatNature.hu" type="stream" channelId="172" name="Viasat Nature" tvg-name="Viasat Nature" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Viasat_Nature.png",Viasat Nature
+http://213.163.13.122:1559/udp/239.1.10.53:2000
+#EXTINF:0 tvg-id="FishingAndHunting.hu" type="stream" channelId="-1" name="The Fishing & Hunting" tvg-name="The Fishing & Hunting" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-The_Fishing_and_Hunting.png",The Fishing & Hunting
+http://213.163.13.122:1559/udp/239.1.10.98:2000
+#EXTINF:0 tvg-id="ZenebutikTV.hu" type="stream" channelId="4741" name="Zenebutik" tvg-name="Zenebutik" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Zenebutik.png",Zenebutik
+http://213.163.13.122:1559/udp/239.1.10.149:2000
+#EXTINF:0 tvg-id="Mezzo.hu" type="stream" channelId="43" name="Mezzo" tvg-name="Mezzo" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Mezzo.png",Mezzo
+http://213.163.13.122:1559/udp/239.1.10.107:2000
+#EXTINF:0 tvg-id="MTVEuro.hu" type="stream" channelId="1106" name="MTV European" tvg-name="MTV European" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Mtv%20europe.png",MTV European
+http://213.163.13.122:1559/udp/239.1.10.66:2000
+#EXTINF:0 tvg-id="MuzsikaTV.hu" type="stream" channelId="4333" name="Muzsika TV" tvg-name="Muzsika TV" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Muzsika_TV.png",Muzsika TV
+http://213.163.13.122:1559/udp/239.1.10.130:2000
+#EXTINF:0 tvg-id="DikhTV.hu" type="stream" channelId="-1" name="Dikh TV" tvg-name="Dikh TV" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Dikh_TV.png",Dikh TV
+http://213.163.13.122:1559/udp/239.1.10.157:2000
+#EXTINF:0 tvg-id="JazzTV.hu" type="stream" channelId="-1" name="Jazz TV" tvg-name="Jazz TV" logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Jazz_TV.png",Jazz TV
+http://213.163.13.122:1559/udp/239.1.10.11:2000
+#EXTINF:-1 tvg-id="besthits" tvg-name="Best Hits" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Best_Hits.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/best-hits.m3u8?utc={utc}&lutc={lutc}",Best Hits
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/best-hits.m3u8
+#EXTINF:-1 tvg-id="twitch-biu_kitsune" tvg-name="Biu_Kitsune" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9d372652-f01c-4f48-84b8-7a4f8408dabc-profile_image-300x300.png",Biu_Kitsune
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-biu_kitsune.mp4
+#EXTINF:-1 tvg-id="twitch-zsotyaplays" tvg-name="ZsotyaPlays" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cf7bb11d-bef4-4d34-8ea5-bff4576cb218-profile_image-300x300.png",ZsotyaPlays
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-zsotyaplays.mp4
+#EXTINF:-1 tvg-id="twitch-moakaash" tvg-name="MoaKaaSH" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/f941de10-20c7-4bf3-b86e-5ec3889ceb97-profile_image-300x300.png",MoaKaaSH
+https://usher.ttvnw.net/api/channel/hls/moakaash.m3u8?allow_source=true&allow_audio_only=true&allow_spectre=true&p=2766337&player_backend=mediaplayer&playlist_include_framerate=true&reassignments_supported=true&sig=11f6a16d9e6b47a27d16179a11027e7127c234ae&supported_codecs=avc1&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22moakaash%22%2C%22channel_id%22%3A64784153%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3Anull%2C%22expires%22%3A1798413980%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22web%22%2C%22player_type%22%3A%22site%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%22104.29.193.196%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D
+#EXTINF:-1 tvg-id="twitch-mogacs" tvg-name="Mogacs" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/36122788-6094-423e-b6b0-e4f834da360b-profile_image-300x300.png",Mogacs
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mogacs.mp4
+#EXTINF:-1 tvg-id="twitch-minnah_mia" tvg-name="Minnah_Mia" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/56e882d1-46f3-458a-a144-42c7fcd49624-profile_image-300x300.png",Minnah_Mia
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-minnah_mia.mp4
+#EXTINF:-1 tvg-id="twitch-kukkoriku" tvg-name="KukkoRiku" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/801a8f73-db9b-49eb-b986-acac7d1ce4fc-profile_image-300x300.png",KukkoRiku
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-kukkoriku.mp4
+#EXTINF:-1 tvg-id="twitch-shyhiruko" tvg-name="shyHiruko" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4ba1b47b-9b2c-42ee-8a72-bcfb20e4220d-profile_image-300x300.png",shyHiruko
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-shyhiruko.mp4
+#EXTINF:-1 tvg-id="twitch-killerbunnyinrage" tvg-name="killerbunnyinrage" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/0854ab52-bbe3-456f-b0f4-80135fa41c73-profile_image-300x300.png",killerbunnyinrage
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-killerbunnyinrage.mp4
+#EXTINF:-1 tvg-id="twitch-barnigameplay" tvg-name="BarniGameplay" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/e6201608d4de9093-profile_image-300x300.png",BarniGameplay
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-barnigameplay.mp4
+#EXTINF:-1 tvg-id="twitch-yeahunter" tvg-name="yeahunter" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a9cc4132-623e-4566-a63d-5aaaf1da9261-profile_image-300x300.png",yeahunter
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-yeahunter.mp4
+#EXTINF:-1 tvg-id="twitch-karabubi" tvg-name="Karabubi" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/bc19cfe8-617b-49be-9eba-5d88c20009eb-profile_image-300x300.png",Karabubi
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-karabubi.mp4
+#EXTINF:-1 tvg-id="twitch-noobmaris" tvg-name="NoobMaris" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a67dbc57-abc6-4565-a5a5-12a17dd6861f-profile_image-300x300.png",NoobMaris
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-noobmaris.mp4
+#EXTINF:-1 tvg-id="twitch-klaudia" tvg-name="Klaudia" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d1426eee-a506-4e39-8dec-bc8ccfbe7c45-profile_image-300x300.png",Klaudia
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-klaudia.mp4
+#EXTINF:-1 tvg-id="twitch-patriotdabeast" tvg-name="PATRIOTdaBEAST" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/0cfd0507-7cee-47ba-81a1-50c46939cb94-profile_image-300x300.png",PATRIOTdaBEAST
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-patriotdabeast.mp4
+#EXTINF:-1 tvg-id="twitch-bennszulottbalna" tvg-name="bennszulottbalna" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ff3c9542-5f7f-4d54-b98c-e6ebd0fa86ad-profile_image-300x300.png",bennszulottbalna
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-bennszulottbalna.mp4
+#EXTINF:-1 tvg-id="twitch-happycherrychan" tvg-name="HappyCherryChan" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/20b8a4b4-591e-4d1c-9923-086b13f86bbd-profile_image-300x300.jpeg",HappyCherryChan
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-happycherrychan.mp4
+#EXTINF:-1 tvg-id="twitch-mannin1337" tvg-name="mannin1337" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/b8f589ba-d46e-4242-8c52-847402a199be-profile_image-300x300.png",mannin1337
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-mannin1337.mp4
+#EXTINF:-1 tvg-id="twitch-chibidoki" tvg-name="chibidoki" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/94c79314-2ea7-46b6-9460-7785ebe98166-profile_image-300x300.png",chibidoki
+https://usher.ttvnw.net/api/channel/hls/chibidoki.m3u8?allow_source=true&allow_audio_only=true&allow_spectre=true&p=3765818&player_backend=mediaplayer&playlist_include_framerate=true&reassignments_supported=true&sig=2b4c37be441390273854218df8111e9938143e35&supported_codecs=avc1&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22chibidoki%22%2C%22channel_id%22%3A632564662%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3Anull%2C%22expires%22%3A1798414012%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22web%22%2C%22player_type%22%3A%22site%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%22104.29.192.131%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D
+#EXTINF:-1 tvg-id="twitch-2okos" tvg-name="2okos" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/78f00116-3894-492b-b08e-510aa3012793-profile_image-300x300.png",2okos
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-2okos.mp4
+#EXTINF:-1 tvg-id="twitch-karthas" tvg-name="Karthas" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6ff05ad7-16b8-47bd-a585-c380849b2a80-profile_image-300x300.png",Karthas
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-karthas.mp4
+#EXTINF:-1 tvg-id="twitch-wearethevr" tvg-name="WeAreTheVR" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/66bb7337-a190-4a9d-a7a3-c5aee6b2c53c-profile_image-300x300.png",WeAreTheVR
+https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-wearethevr.mp4
