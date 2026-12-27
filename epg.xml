@@ -169926,14 +169926,14 @@ Szereplők: Rafael Payare</desc>
     <category lang="hu">Twitch</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/twitch-offline-wearethevr.jpg" />
   </programme>
-  <programme start="20261227084153 +0000" stop="20261227211153 +0000" channel="retro-radio-live">
-    <title lang="hu">Retro Rádió élő adás</title>
+  <programme start="20261227090200 +0000" stop="20261227213200 +0000" channel="retro-radio-live">
+    <title lang="hu">Offline</title>
     <sub-title lang="hu">Rádió</sub-title>
-    <desc lang="hu">Retro Rádió élő adása.</desc>
+    <desc lang="hu">Retro Rádió jelenleg offline.</desc>
     <category lang="hu">Rádió</category>
     <icon src="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/retro-radio-poster.jpg" />
   </programme>
-  <programme start="20261227084153 +0000" stop="20261227211153 +0000" channel="radio1-live">
+  <programme start="20261227090200 +0000" stop="20261227213200 +0000" channel="radio1-live">
     <title lang="hu">Rádió 1 Live</title>
     <sub-title lang="hu">Rádió</sub-title>
     <desc lang="hu">Rádió 1 élő adása.</desc>
