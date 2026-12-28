@@ -22,7 +22,7 @@ https://www.youtube.com/watch?v=WqsZxTh4Hgg
 #EXTINF:0 type="stream" channelId="-1" name="Roofman – A besurranó" tvg-name="Oxygen Music" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Oxygen%20music.png" size="Big",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:0 tvg-id="CanalPlusAction.hu" type="stream" channelId="-1" name="Canal+ Action" tvg-name="Canal+ Action" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Chanel%2B.png" size="Big",Canal+ Action
-http://newserv3.torba.fun/YvXXEc286G/mpegts?token=diL0T5fknLiaY97r
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/154701.ts
 #EXTINF:0 tvg-id="cinemaster" type="stream" channelId="-1" name="Cinemaster" tvg-name="Cinemaster" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster.webp" size="Big",Cinemaster
 http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
 #EXTINF:-1 tvg-id="cinemaster2" tvg-name="Cinemaster 2" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster%202.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8?utc={utc}&lutc={lutc}",Cinemaster 2
