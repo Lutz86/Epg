@@ -40,7 +40,7 @@ http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/5767.ts
 #EXTINF:0 tvg-id="Cinemax.hu" type="stream" channelId="2888" name="Cinemax HD" tvg-name="Cinemax HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax.png" size="Big",Cinemax HD
 http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/73038.ts
 #EXTINF:0 tvg-id="Cinemax2.hu" tvg-name="*Cinemax2*" type="stream" channelId="1547" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemax2.png" size="Big",*Cinemax2*
-http://newserv3.torba.fun/H6YleIePAl/mpegts?token=nOEt4if0zymSWFPa
+http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/73037.ts
 #EXTINF:0 tvg-id="RTLKlub.hu" type="stream" channelId="774" name="RTL" tvg-name="RTL" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/RTL.png" size="Big",RTL
 http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 #EXTINF:0 tvg-id="TV2.hu" type="stream" channelId="-1" name="TV2" tvg-name="TV2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/TV2.png" size="Big",TV2
