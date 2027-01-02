@@ -25,12 +25,15 @@ https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/154701.ts
 #EXTINF:0 tvg-id="cinemaster" type="stream" channelId="-1" name="Cinemaster" tvg-name="Cinemaster" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster.webp" size="Big",Cinemaster
 http://scriptandstream.nhely.hu/streams/cinemaster.m3u8
-#EXTINF:-1 tvg-id="cinemaster2" tvg-name="Cinemaster 2" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster%202.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8?utc={utc}&lutc={lutc}",Cinemaster 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8
 #EXTINF:-1 tvg-id="retrotv" tvg-name="Retro TV" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Retro%20tv.webp" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/retro-tv.m3u8?utc={utc}&lutc={lutc}",Retro TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://scriptandstream.nhely.hu/streams/retro-tv.m3u8
+#EXTINF:-1 tvg-id="cinemaster4k" tvg-name="Cinemaster 4K" tvg-logo="https://raw.githubusercontent.com/Lutz86/Epg/refs/heads/main/logo-Cinemaster_4K.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8?utc={utc}&lutc={lutc}",Cinemaster 4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster-4k.m3u8
+#EXTINF:-1 tvg-id="cinemaster2" tvg-name="Cinemaster 2" tvg-logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/Cinemaster%202.png" catchup="default" catchup-days="3" catchup-source="http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8?utc={utc}&lutc={lutc}",Cinemaster 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://scriptandstream.nhely.hu/streams/cinemaster2.m3u8
 #EXTINF:0 tvg-id="HBO.hu" type="stream" channelId="1330" name="HBO HD" tvg-name="HBO HD" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO.png" size="Big",HBO HD
 http://stream1.tvs24.net:25461//live/Sarempek_Mark2::/BfncgXNeJibG/73.ts
 #EXTINF:0 tvg-id="HBO2.hu" type="stream" channelId="935" name="HBO 2" tvg-name="HBO 2" logo="https://raw.githubusercontent.com/Lutz86/Csatorn-k/refs/heads/main/HBO2.png" size="Big",HBO 2
